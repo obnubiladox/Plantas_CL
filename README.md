@@ -47,7 +47,7 @@ Unas 5.600 especies del *Catálogo de las Plantas Vasculares de Chile*, con nomb
 <td width="50%" valign="top">
 
 ### 🗺️ Mapa de distribución
-Un solo mapa por especie, con relieve, límites regionales, ciudades y recuadros para las islas. Se pueden encender o apagar las capas: **Catálogo**, **iNaturalist**, **Herbario Digital**, **GBIF** y **Mi ubicación**. En pantalla completa se puede acercar, y suma las **cuencas** donde hay registros.
+Un solo mapa por especie, con relieve, límites regionales, ciudades y recuadros para las islas. Se pueden encender o apagar las capas: **Catálogo**, **iNaturalist**, **Herbario Digital**, **GBIF** y **Mi ubicación** (con tu altitud). En pantalla completa se puede acercar, y suma las **cuencas** donde hay registros.
 
 </td>
 </tr>
