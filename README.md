@@ -26,6 +26,8 @@ Catálogo, mapas, fotos y descripciones de unas 5.600 especies, sin cuentas, sin
 <img src="img/mapa.jpg" width="23%" alt="Mapa de distribución con relieve, cuencas y observaciones">
 <img src="img/filtros.jpg" width="23%" alt="Ventana de filtros">
 
+<sub>Capturas con el olivillo (*Aextoxicon punctatum*). Fotos: © sebastian toledo (iNaturalist, CC BY-NC) y Herbario Digital (CC BY-NC-ND).</sub>
+
 </div>
 
 ---
