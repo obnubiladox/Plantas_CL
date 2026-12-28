@@ -1,32 +1,32 @@
 {
   "format": 1,
-  "version": 20261124,
-  "updated": "2026-11-24",
-  "contentSha256": "0f4d451af91bf527edc231af797e89cefdf0c0755674dc67895fefa81087fb81",
-  "rows": 674,
-  "species": 5588,
+  "version": 20261228,
+  "updated": "2026-12-28",
+  "contentSha256": "ece3c96597cb6e04e1ecbd238a9a5483a5bf4dcf9bbd1a0039f04d0796f52598",
+  "rows": 665,
+  "species": 5624,
   "notes": "",
   "full": {
-    "url": "https://github.com/obnubiladox/Plantas_CL/releases/download/descripciones-20261124/completo.json.gz",
-    "sha256": "0f1d018c4d62ee61fc1328e066ebc760f809f47dfa292f50e8e37ffd46933944",
-    "bytes": 677103
+    "url": "https://github.com/obnubiladox/Plantas_CL/releases/download/descripciones-20261228/completo.json.gz",
+    "sha256": "350e25a5be9b947c5cf38c30df3c5404180ea5709b86cc02243261f36bc02f10",
+    "bytes": 674294
   },
   "changes": [
     {
-      "from": "00d0c6a02b42178122519a5d0a325ffa2be8b84ee6448d7329b03453ba97a75a",
+      "from": "0f4d451af91bf527edc231af797e89cefdf0c0755674dc67895fefa81087fb81",
       "version": 20261124,
-      "url": "https://github.com/obnubiladox/Plantas_CL/releases/download/descripciones-20261124/cambios-00d0c6a02b42.json.gz",
-      "sha256": "abdaf2558e5fc93f6cadfd8dd0adf5c73f99e4a6d7d41b6f34ca086a7ec3663a",
-      "bytes": 25521,
-      "entries": 33
+      "url": "https://github.com/obnubiladox/Plantas_CL/releases/download/descripciones-20261228/cambios-0f4d451af91b.json.gz",
+      "sha256": "c838251d2d01856c185e0ab3f68a667c9d8e8707dea23f0260d05c4da199b719",
+      "bytes": 66611,
+      "entries": 318
     },
     {
       "from": "091e54f17aa6e014a017e9aea47d7ef73e321d486b265d8233b982a36e55a960",
       "version": 20261123,
-      "url": "https://github.com/obnubiladox/Plantas_CL/releases/download/descripciones-20261124/cambios-091e54f17aa6.json.gz",
-      "sha256": "97ffd39a2c7186fca60dae20cbfd6f2b69f33424bebca0c4237431382c12d447",
-      "bytes": 593223,
-      "entries": 674
+      "url": "https://github.com/obnubiladox/Plantas_CL/releases/download/descripciones-20261228/cambios-091e54f17aa6.json.gz",
+      "sha256": "543de46992836a5c2ce0969062c01e4c375c4ebaf2fc31c01cd2edcdc4229d8b",
+      "bytes": 591584,
+      "entries": 896
     }
   ]
 }
