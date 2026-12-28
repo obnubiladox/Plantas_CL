@@ -6,7 +6,6 @@ name: Revisar descripciones
 
 on:
   pull_request:
-    # edited: al marcar las casillas de la descripción del PR se vuelve a revisar.
     types: [opened, synchronize, reopened, edited]
 
 permissions:
@@ -45,6 +44,5 @@ jobs:
         env:
           BASE: ${{ github.event.pull_request.base.sha }}
           PR_AUTOR: ${{ github.event.pull_request.user.login }}
-          PR_BODY: ${{ github.event.pull_request.body }}
           DUENO: ${{ github.repository_owner }}
         run: python "$RUNNER_TEMP/descripciones.py" --raiz . revisar --base "$BASE" --autor "$PR_AUTOR" --dueno "$DUENO"

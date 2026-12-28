@@ -61,7 +61,7 @@ La app se conecta solo a estos servicios y solo para lo que se indica:
 | Herbario Digital de la Universidad de Concepción (`www.herbariodigital.cl` e `images.herbariodigital.cl`) | Mostrar y descargar fotos de campo y pliegos de herbario de una especie, cuando lo pides, y abrir la ficha de un ejemplar que tocas en el mapa (los ejemplares de cada especie se descargan juntos desde GitHub) |
 | GBIF (`api.gbif.org`) y los servidores de los herbarios que publican ahí sus imágenes | Mostrar y descargar fotos de ejemplares de herbario de una especie, solo cuando lo pides. GBIF recibe el nombre científico de la especie; la imagen original se baja del servidor del herbario que la publica |
 | Google Firebase (`firestore.googleapis.com`) | Recibir la descripción o el aviso de error que envías, solo cuando tocas **Enviar** (ver "Lo que tú decides compartir") |
-| GitHub (`raw.githubusercontent.com` y `github.com`) | Revisar si hay versiones nuevas de la base de datos, de las descripciones, de las observaciones de iNaturalist y de los ejemplares de Herbario Digital para los mapas, y descargarlas. |
+| GitHub (`raw.githubusercontent.com` y `github.com`) | Revisar si hay versiones nuevas de los datos de la app (catálogo, observaciones de iNaturalist y GBIF, ejemplares de Herbario Digital, pisos, cuencas y demás tablas) y de las descripciones, y descargarlas. |
 
 Salvo lo que tú escribas al enviar una descripción o un aviso de error, en esas conexiones **no se envían datos personales**: ni tus notas, ni tus
 marcas, ni identificadores del teléfono o de la cuenta Google. Lo único que se
@@ -137,5 +137,6 @@ historial del repositorio.
 
 ## 8. Contacto
 
-Puedes hacer preguntas sobre esta política abriendo un *issue* en
+Puedes escribir a plantas.cl.495@gmail.com (también para pedir que se borre algo que hayas enviado) o abrir
+un *issue* en
 https://github.com/obnubiladox/Plantas_CL/issues.

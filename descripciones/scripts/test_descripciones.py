@@ -16,6 +16,15 @@ def text(md):
     return value
 
 
+class AppCreditTest(unittest.TestCase):
+
+    def test_names_from_app_trailers(self):
+        message = ("Descripción de Vachellia caven\n\n"
+                   "Co-authored-by: Ana Pérez <noreply@plantas-cl.invalid>\r\n"
+                   "Co-authored-by: Otra <otra@ejemplo.cl>\n")
+        self.assertEqual(["Ana Pérez"], d.app_names(message))
+
+
 class ConvertTest(unittest.TestCase):
 
     def test_full_example(self):
