@@ -9,7 +9,7 @@ lógica que las lee: lo usan los workflows de `.github/workflows/`
 clonado. Solo librería estándar (Python 3.10+).
 
 Comandos:
-    revisar      revisa un PR (formato, nombres, licencia) y deja anotaciones
+    revisar      revisa un PR (formato y nombres; solo se aceptan los de la persona dueña)
     plantillas   crea las fichas que falten y renombra las que cambiaron de nombre
     indice       rehace descripciones/INDICE.md y descripciones/Familias/
     armar        arma los archivos de una publicación en una carpeta (sin GitHub)
@@ -57,6 +57,8 @@ KEEP = 6                       # publicaciones anteriores con su archivo de camb
 TAG_PREFIX = "descripciones-"
 TAG_RE = re.compile(r"^descripciones-(\d{8})$")
 MAX_BYTES = 50 * 1024          # por ficha
+# Quien escribió desde la app no tiene cuenta: su nombre va en el mensaje del commit.
+APP_TRAILER = re.compile(r"(?im)^Co-authored-by:[ \t]*([^<>\r\n]{1,60}?)[ \t]*<noreply@plantas-cl\.invalid>[ \t]*\r?$")
 CATALOG_MAX_ID = 1_000_000_000_000   # los ids sintéticos (sin URL udec) no tienen ficha
 SAFE = re.compile(r'[<>:"/\\|?*]')
 FILE_RE = re.compile(r"^(\d+) (.+)\.md$")
@@ -74,7 +76,7 @@ def paths(root: Path):
     return {
         "desc": desc, "fichas": desc / "Fichas", "familias": desc / "Familias",
         "indice": desc / "INDICE.md", "manifest": root / "Updates" / "descripciones.json",
-        "catalog_manifest": root / "Updates" / "catalogo.json",
+        "catalog_manifest": root / "Updates" / "datos.json",
     }
 
 
@@ -180,15 +182,16 @@ _DB_CACHE: dict[str, str] = {}
 
 
 def catalog_db(root: Path, db_path: str | None = None) -> str:
-    """La catalogo.db publicada (Updates/catalogo.json → catalogo.db.gz), bajada una vez por ejecución; o una local."""
+    """La catalogo.db publicada (paquete "catalogo" de Updates/datos.json), bajada una vez por ejecución; o una local."""
     if db_path:
         return db_path
     key = str(root)
     if key not in _DB_CACHE:
-        m = json.loads(paths(root)["catalog_manifest"].read_text("utf-8"))
-        data = fetch(m["db"])
-        if m.get("dbSha256") and sha256(data) != m["dbSha256"]:
-            raise SystemExit("La catalogo.db.gz publicada no coincide con su sha256 (Updates/catalogo.json).")
+        manifest = json.loads(paths(root)["catalog_manifest"].read_text("utf-8"))
+        m = next(p for p in manifest["packages"] if p["id"] == "catalogo")
+        data = fetch(m["url"])
+        if sha256(data) != m["sha256"]:
+            raise SystemExit("La catalogo.db.gz publicada no coincide con su sha256 (Updates/datos.json).")
         tmp = Path(tempfile.mkdtemp()) / "catalogo.db"
         tmp.write_bytes(gzip.decompress(data))
         _DB_CACHE[key] = str(tmp)
@@ -522,9 +525,9 @@ def write_index(root: Path, catalog: dict[int, Species], fichas: dict[int, Ficha
     lines = [
         "# Índice de las descripciones", "",
         f"**{es_number(done)} de {es_number(total)} especies** tienen descripción (al {es_date(when)}).", "",
-        "Busca la especie en su familia y toca su nombre; después, el lápiz (✏️) para escribir o mejorar "
-        "la descripción. También puedes buscarla por nombre o número con la tecla `t` en la página del repo. "
-        "Antes de escribir, lee [cómo escribir una descripción](CONTRIBUTING.md).", "",
+        "Busca la especie en su familia y toca su nombre. También puedes buscarla por nombre o número con la "
+        "tecla `t` en la página del repo. Para proponer un texto, lee "
+        "[cómo proponer una descripción](CONTRIBUTING.md).", "",
         "| Familia | Con descripción | Especies |", "|---|---:|---:|", *rows,
     ]
     if orphans:
@@ -605,13 +608,22 @@ def api(path: str) -> object:
     return json.loads(fetch(f"https://api.github.com{path}", headers))
 
 
+def app_names(message: str) -> list[str]:
+    """Los nombres de las líneas `Co-authored-by` que escribe el revisor de propuestas."""
+    return [n.strip() for n in APP_TRAILER.findall(message or "") if n.strip()]
+
+
 def contributors() -> list[dict]:
-    """Quienes hicieron commits en las fichas (los PR unidos con squash quedan a nombre de quien los propuso), sin bots."""
+    """Quienes hicieron commits en las fichas (los PR unidos con squash quedan a nombre de quien los propuso), sin bots,
+    y quienes enviaron su texto desde la app (`Co-authored-by` en el mensaje; sin usuario, "login" vacío)."""
     counts: dict[str, int] = {}
+    from_app: dict[str, list] = {}
     page = 1
     while True:
         batch = api(f"/repos/{REPO}/commits?path=descripciones/Fichas&per_page=100&page={page}")
         for c in batch:
+            for name in app_names((c.get("commit") or {}).get("message", "")):
+                from_app.setdefault(name.lower(), [name, 0])[1] += 1
             author = c.get("author") or {}
             login = author.get("login")
             if login and author.get("type") != "Bot" and not login.endswith("[bot]"):
@@ -623,6 +635,7 @@ def contributors() -> list[dict]:
     for login, n in counts.items():
         name = (api(f"/users/{login}").get("name") or "").strip() or login
         people.append((-n, name.lower(), {"name": name, "login": login}))
+    people += [(-n, key, {"name": name, "login": ""}) for key, (name, n) in from_app.items()]
     return [p for _, _, p in sorted(people, key=lambda x: (x[0], x[1]))]
 
 
@@ -650,24 +663,13 @@ def cmd_revisar(root: Path, base: str | None, autor: str, dueno: str, catalog_db
         errors += 1
         annotate("error", file, line, msg)
 
-    if outside and not owner:
-        for p in outside:
-            error(p, None, "Las propuestas solo pueden cambiar archivos de descripciones/Fichas/.")
+    if not owner:
+        error(None, None, "Las descripciones no se reciben por pull request: se envían desde la app Plantas_CL "
+                          "(pestaña Descripción de cada especie).")
     if not in_fichas:
         summary("### Revisión de descripciones\n\nEste cambio no toca las fichas." +
                 ("" if not errors else f"\n\n**{errors} problemas.**"))
         return 1 if errors else 0
-
-    for status, p in in_fichas:
-        if status == "D" and not owner:
-            error(p, None, "No se borran fichas: para quitar una descripción, deja el archivo solo con su primera línea (# …).")
-
-    if not owner:
-        body = os.environ.get("PR_BODY") or ""
-        checked = len(re.findall(r"^\s*[-*] \[[xX]\]", body, re.M))
-        if checked < 3 or re.search(r"^\s*[-*] \[ \]", body, re.M):
-            error(None, None, "Marca las tres casillas de la descripción del PR (texto propio, licencia CC0 y créditos). "
-                              "Puedes editar la descripción del PR y la revisión se vuelve a correr sola.")
 
     catalog = load_catalog(root, catalog_db)
     listing: list = []

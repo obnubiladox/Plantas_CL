@@ -1,0 +1,103 @@
+{
+  "format": 1,
+  "version": 20261228,
+  "updated": "2026-12-28",
+  "notes": "",
+  "packages": [
+    {
+      "id": "catalogo",
+      "format": 11,
+      "content": "ce9975e14db38a5fc2a4c8c5fbe484e3321b06570f4ddf1bf575fb34d4b06049",
+      "sha256": "c25f68aeb6d1bdcdf224c0e48f14b5980f1b0d32057add5304262c63a0b2f719",
+      "bytes": 3954037,
+      "size": 33546240,
+      "version": 20261228,
+      "url": "https://github.com/obnubiladox/Plantas_CL/releases/download/datos-20261228/catalogo.db.gz",
+      "rows": 5624
+    },
+    {
+      "id": "inaturalist",
+      "format": 1,
+      "content": "fd38a0d37fab78a8406a961215446624938f7ed544b7f55cb03d8de128a5e162",
+      "sha256": "bc73bf875f2a956273424af25d54d7503541ab55c5a5ce89c37ebd24fb5a2a8e",
+      "bytes": 418504,
+      "size": 1314816,
+      "version": 20261228,
+      "url": "https://github.com/obnubiladox/Plantas_CL/releases/download/datos-20261228/inaturalist.db.gz",
+      "rows": 5149
+    },
+    {
+      "id": "puntos",
+      "format": 1,
+      "content": "83b499de6fb5a47b53d55188af48e060bd4d30a90391cac689c4065d962f8b6b",
+      "sha256": "658d4dbdf9d3985d9e19df866a82a951d29210cfb17d7b72d11073049fc01063",
+      "bytes": 2677586,
+      "size": 5292032,
+      "version": 20261228,
+      "url": "https://github.com/obnubiladox/Plantas_CL/releases/download/datos-20261228/puntos_app.db.gz",
+      "rows": 5267
+    },
+    {
+      "id": "herbariodigital",
+      "format": 1,
+      "content": "374bd7f5f2db2c0216619cd976ea035726563c30383ea26e2c79c4fdb072a175",
+      "sha256": "cb7920f7872e526bc472c8acc87cc8af6437474b9f2420d628420bbcc796e8ce",
+      "bytes": 1322413,
+      "size": 3866624,
+      "version": 20261228,
+      "url": "https://github.com/obnubiladox/Plantas_CL/releases/download/datos-20261228/herbariodigital.db.gz",
+      "rows": 5623
+    },
+    {
+      "id": "gbif",
+      "format": 1,
+      "content": "d044167f4c563dbe86b37638f4a93ecd70a43fd27aaf0e33bb08f2f298e54ec1",
+      "sha256": "034a4c902a458e1b52840e9975abb0bda92fecc706acde5a1e18ab7dfc3f24ed",
+      "bytes": 938547,
+      "size": 2064384,
+      "version": 20261228,
+      "url": "https://github.com/obnubiladox/Plantas_CL/releases/download/datos-20261228/gbif_app.db.gz",
+      "rows": 4746
+    },
+    {
+      "id": "pisos",
+      "format": 2,
+      "content": "0e02cbacef4243eea3e0889445786cc149c7796d46f397c77e7f1e7daa89b8ca",
+      "sha256": "2d725a0f3ac322c6475b153c1f546b305df78feb018a022ea0b661a2f7f4fc23",
+      "bytes": 1719680,
+      "size": 2087342,
+      "version": 20261228,
+      "url": "https://github.com/obnubiladox/Plantas_CL/releases/download/datos-20261228/pisos.bin.gz"
+    },
+    {
+      "id": "cuencas",
+      "format": 1,
+      "content": "932d566e2d4a23d21d719303567b33eff237c1fecd33b84b05b0346436dfc448",
+      "sha256": "0aad87ae6a3dd6331360f81d9b465f1ce4415b016f8e9f0d7579e12da17710ea",
+      "bytes": 159667,
+      "size": 231008,
+      "version": 20261228,
+      "url": "https://github.com/obnubiladox/Plantas_CL/releases/download/datos-20261228/cuencas.bin.gz"
+    },
+    {
+      "id": "humedales",
+      "format": 1,
+      "content": "d7badcac1375c74156af711159113461f069f499d2421379fe0c27b2d4c6c0c3",
+      "sha256": "15115f0143eb3b5e6d8a00e1e8196da9f076504010ff9e93ac17c8373277bc27",
+      "bytes": 5439,
+      "size": 19916,
+      "version": 20261228,
+      "url": "https://github.com/obnubiladox/Plantas_CL/releases/download/datos-20261228/humedales.txt.gz"
+    },
+    {
+      "id": "sinpar",
+      "format": 1,
+      "content": "d8a6634abfa0f57030990a417a4122813a1337f987668ef8ef4a2b2e34f71ab8",
+      "sha256": "216cf0d45b324f781d8f5dc9b16f15c705134dd208ef70e4d6de76c630c1cfae",
+      "bytes": 1060,
+      "size": 2685,
+      "version": 20261228,
+      "url": "https://github.com/obnubiladox/Plantas_CL/releases/download/datos-20261228/sinpar.tsv.gz"
+    }
+  ]
+}

@@ -41,7 +41,7 @@ Plantas_CL reúne en una sola app lo que está repartido en muchos sitios: el ca
 <td width="50%" valign="top">
 
 ### 📚 Catálogo completo
-Unas 5.600 especies del *Catálogo de las Plantas Vasculares de Chile*, con nombre científico y común, sinónimos, familia, hábito, origen (nativa, endémica o introducida), distribución por región y rango altitudinal. Las especies que el catálogo retiró siguen visibles, con el nombre tachado.
+Unas 5.600 especies del *Catálogo de las Plantas Vasculares de Chile*, con nombre científico y común, sinónimos, familia, hábito, origen (nativa, endémica o introducida), distribución por región y rango altitudinal.
 
 </td>
 <td width="50%" valign="top">
@@ -75,7 +75,7 @@ Baja fotos de **iNaturalist**, del **Catálogo**, de **Herbario Digital** (campo
 <td valign="top">
 
 ### 🗂️ Tus galerías
-Arma listas de especies, agrúpalas en colecciones, marca avistadas y favoritas y escribe notas. Importa una lista o una búsqueda de iNaturalist, y comparte o respalda todo en un archivo `.pvch`.
+Arma listas de especies, marca avistadas y favoritas y escribe notas. Importa una lista o una búsqueda de iNaturalist, y comparte o respalda todo en un archivo `.pvch`.
 
 </td>
 </tr>
@@ -83,7 +83,7 @@ Arma listas de especies, agrúpalas en colecciones, marca avistadas y favoritas 
 
 ### 📖 Descripciones escritas por la comunidad
 
-Cada especie tiene una ficha de **descripción morfológica** que escribe y revisa gente que conoce la flora de Chile, en este mismo repositorio, y que la app descarga sola. Son de **dominio público (CC0)**: se pueden copiar y reutilizar sin pedir permiso. [¿Quieres escribir una?](#-colaborar)
+Cada especie tiene una ficha de **descripción morfológica** que escribe y revisa gente que conoce la flora de Chile, que se publica en este repositorio y que la app descarga sola. Son de **dominio público (CC0)**: se pueden copiar y reutilizar sin pedir permiso. [¿Quieres escribir una?](#-colaborar)
 
 ---
 
@@ -117,12 +117,10 @@ Pestañas que puedes reordenar con un toque largo, y que se apagan solas cuando 
 
 ## 🤝 Colaborar
 
-Este repositorio es el hogar de las **descripciones**. Cualquiera puede escribirlas o mejorarlas.
+Este repositorio es el hogar de las **descripciones**. Cualquiera puede proponerlas desde la app.
 
-- **Escribir o mejorar una descripción:** busca la especie en el [índice](descripciones/INDICE.md), toca el lápiz y propone el cambio. Una revisión automática comprueba el formato y cada propuesta la revisa una persona antes de llegar a la app. Paso a paso en [cómo escribir una descripción](descripciones/CONTRIBUTING.md).
-- **Informar un error en una especie:** desde su ficha en la app, **⋮ → Informar error** (abre un formulario aquí, ya con la especie), o [directamente](https://github.com/obnubiladox/Plantas_CL/issues/new/choose).
-
-Necesitas una cuenta de GitHub (es gratis). No hace falta instalar nada. Si te basas en una obra, **cítala** en la ficha (`> Fuente: …`).
+- **Proponer una descripción:** en la ficha de la especie, pestaña **Descripción**, toca **Enviar descripción** o **Proponer otra descripción**. No necesitas cuenta; cada propuesta la revisa una persona antes de publicarla. Más en [cómo proponer una descripción](descripciones/CONTRIBUTING.md).
+- **Informar un error en una especie:** desde su ficha en la app, **⋮ → Informar un error**. No necesitas cuenta.
 
 > `Updates/` y los [Releases](https://github.com/obnubiladox/Plantas_CL/releases) son los datos que descarga la app. No se editan a mano.
 
@@ -139,7 +137,7 @@ GBIF · WFO ─────┘
 Descripciones (este repo, CC0) ───────────────────────────────────────────────────► Plantas_CL
 ```
 
-Las fuentes se cruzan especie por especie y cada cruce queda registrado con su método: coincidencia exacta, sinónimo, nombre aceptado según WFO o POWO, o revisión manual. Lo que no se pudo enlazar con seguridad **no se asigna**. Las fuentes que se actualizan (catálogo, descripciones, iNaturalist y Herbario Digital) llevan como versión la fecha de su publicación y se verifican con una huella antes de instalarse.
+Las fuentes se cruzan especie por especie y cada cruce queda registrado con su método: coincidencia exacta, sinónimo, nombre aceptado según WFO o POWO, o revisión manual. Lo que no se pudo enlazar con seguridad **no se asigna**. Los datos que descarga la app llevan como versión la fecha de su publicación y se verifican con una huella antes de instalarse. Cada uno conserva la licencia de su fuente: ver [LICENCIAS.md](LICENCIAS.md).
 
 ---
 
@@ -172,13 +170,13 @@ El trabajo científico y las fotografías son de las personas e instituciones qu
 
 ## 🔒 Privacidad
 
-**La app no recopila, no vende ni comparte datos personales.** No tiene cuentas, anuncios, analítica ni rastreo.
+**La app no vende ni comparte datos personales.** No tiene cuentas, anuncios, analítica ni rastreo.
 
 - Tus marcas, notas y galerías viven en tu teléfono y en la carpeta que tú elijas.
-- Las conexiones a internet son solo a las fuentes de arriba y a GitHub (para revisar si hay datos nuevos), y **no llevan datos tuyos**.
+- Las conexiones a internet son solo a las fuentes de arriba y a GitHub (para revisar si hay datos nuevos), y **no llevan datos tuyos**, salvo la descripción que tú decidas enviar.
 - Tu ubicación se usa únicamente si tú pides **Mi ubicación** o filtrar por distancia; se resuelve dentro del teléfono y no se guarda ni se envía.
 - Al exportar una galería, las fotos que tomaste con tu teléfono salen **sin su ubicación GPS**.
-- Lo que escribes en GitHub (descripciones o errores) es público.
+- Las descripciones que se aceptan son públicas. Los errores que informas los revisa solo quien mantiene la app.
 
 Lee la [política de privacidad completa](PRIVACIDAD.md).
 
@@ -196,12 +194,6 @@ Para instalar los datos la primera vez, sí. Después, el catálogo, las fichas,
 <summary><b>¿Cuesta algo? ¿Tiene anuncios?</b></summary>
 
 Es gratis, sin anuncios, sin pagos ni donaciones dentro de la app.
-</details>
-
-<details>
-<summary><b>¿Por qué una especie aparece tachada?</b></summary>
-
-El Catálogo de la UdeC retiró esa ficha (por ejemplo, porque se unió con otra). La app la conserva para que tus marcas, notas y galerías no se pierdan.
 </details>
 
 <details>
@@ -228,6 +220,6 @@ Avísanos desde la ficha: **⋮ → Informar un error**. Pueden existir errores 
 
 Hecho en Chile 🇨🇱 · Los textos de las descripciones son de dominio público ([CC0 1.0](descripciones/LICENSE))
 
-[Google Play](https://play.google.com/store/apps/details?id=cl.obnubilado.plantascl) · [Privacidad](PRIVACIDAD.md) · [Índice de descripciones](descripciones/INDICE.md) · [Informar un error](https://github.com/obnubiladox/Plantas_CL/issues/new/choose)
+[Google Play](https://play.google.com/store/apps/details?id=cl.obnubilado.plantascl) · [Privacidad](PRIVACIDAD.md) · [Índice de descripciones](descripciones/INDICE.md) · [Licencias](LICENCIAS.md)
 
 </div>
