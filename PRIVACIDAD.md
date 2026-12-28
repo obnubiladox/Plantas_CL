@@ -14,7 +14,7 @@ la carpeta que tú elijas.
 La app guarda, solo en el teléfono:
 
 - tus marcas de especies (avistada, favorita) y tus notas;
-- tus galerías, colecciones y las especies de iNaturalist que agregues a ellas;
+- tus galerías y las especies de iNaturalist que agregues a ellas;
 - tus preferencias (orden, filtros, colores del tema) y, si los escribes en
   Configuración, el nombre de autor, la licencia y el enlace que quieres
   que acompañen a las fotos que agregas desde tu teléfono;
@@ -34,9 +34,8 @@ copia de seguridad automática de Android.
 Si eliges una carpeta para fotos y respaldo, la app guarda en ella:
 
 - las fotos que descargas o importas desde tu galería;
-- un respaldo de tus marcas y notas (`plantas_datos_usuario.json`), de tus
-  colecciones (`plantas_colecciones.json`) y de cada galería (carpeta
-  `galerias`);
+- un respaldo de tus marcas y notas (`plantas_datos_usuario.json`) y
+  de cada galería (carpeta `galerias`);
 - junto a las fotos, de dónde viene cada una, su autor y su licencia
   (`fotos.json` en la carpeta de cada especie), para mostrar el crédito; en
   las que agregas desde tu teléfono, el modelo de la cámara y la fecha de
@@ -72,7 +71,7 @@ o la lista que pegaste) y un identificador de la app
 servicios pueden ver tu dirección IP. Cada uno tiene su propia política de
 privacidad.
 
-La app no usa servicios de analítica, publicidad, informes de errores ni
+La app no usa servicios de analítica, publicidad, informes de errores automáticos ni
 rastreo de ningún tipo.
 
 ## 4. Lo que tú decides compartir
