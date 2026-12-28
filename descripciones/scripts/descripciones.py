@@ -728,7 +728,7 @@ def move_renumbered(root: Path, catalog: dict, renumbered: dict[int, int], ficha
                              f"La especie pasó al N.° {new} y las dos fichas tienen texto: júntalas a mano en {current.path}.")
                 continue
             if in_git:
-                git(root, "rm", "-q", current.file.relative_to(root).as_posix())
+                git(root, "rm", "-q", "-f", current.file.relative_to(root).as_posix())   # -f: puede venir recién movida
             else:
                 current.file.unlink()
         target = paths(root)["fichas"] / expected_name(sp)

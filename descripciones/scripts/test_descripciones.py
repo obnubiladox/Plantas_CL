@@ -132,6 +132,22 @@ class RenumberTest(unittest.TestCase):
             self.assertEqual("# Dd ff\n\nDos.\n", (fichas / "40 Dd ff.md").read_text("utf-8"))
 
 
+    def test_two_old_numbers_into_one_with_git(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            fichas = root / "descripciones" / "Fichas"
+            fichas.mkdir(parents=True)
+            (fichas / "10 Aa bb.md").write_text("# Aa bb\n", encoding="utf-8")
+            (fichas / "11 Aa dd.md").write_text("# Aa dd\n\nTexto escrito.\n", encoding="utf-8")
+            d.git(root, "init", "-q")
+            d.git(root, "add", "-A")
+            d.git(root, "-c", "user.name=t", "-c", "user.email=t@t", "commit", "-q", "-m", "t")
+            catalog = {20: d.Species(20, "Aa cc", "F")}
+            d.move_renumbered(root, catalog, {10: 20, 11: 20}, d.list_fichas(root, []), in_git=True)
+            self.assertEqual(["20 Aa cc.md"], [f.name for f in fichas.iterdir()])
+            self.assertEqual("# Aa cc\n\nTexto escrito.\n", (fichas / "20 Aa cc.md").read_text("utf-8"))
+
+
 class ReleaseTest(unittest.TestCase):
 
     def test_hash_is_stable(self):
