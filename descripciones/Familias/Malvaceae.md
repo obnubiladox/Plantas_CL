@@ -104,5 +104,5 @@
 - ⬜ [Thespesia populnea](../Fichas/4531%20Thespesia%20populnea.md) · 4531
 - ⬜ [Triumfetta semitriloba](../Fichas/4532%20Triumfetta%20semitriloba.md) · 4532
 - ⬜ [Urocarpidium albiflorum](../Fichas/4533%20Urocarpidium%20albiflorum.md) · 4533
-- ⬜ [Urocarpidium mathewsii](../Fichas/4535%20Urocarpidium%20mathewsii.md) · 4535
 - ⬜ [Waltheria indica](../Fichas/4538%20Waltheria%20indica.md) · 4538
+- ⬜ [Waltheria ovata](../Fichas/6486%20Waltheria%20ovata.md) · 6486

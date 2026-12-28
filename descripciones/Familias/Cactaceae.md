@@ -1,134 +1,173 @@
 # Cactaceae
 
-[← Índice](../INDICE.md) · 96 de 130 especies con descripción.
+[← Índice](../INDICE.md) · 87 de 169 especies con descripción.
 
-- ✅ [Austrocactus patagonicus](../Fichas/3164%20Austrocactus%20patagonicus.md) · 3164
-- ✅ [Austrocactus philippii](../Fichas/3165%20Austrocactus%20philippii.md) · 3165
-- ✅ [Austrocactus spiniflorus](../Fichas/3166%20Austrocactus%20spiniflorus.md) · 3166
-- ✅ [Browningia candelaris](../Fichas/3167%20Browningia%20candelaris.md) · 3167
-- ✅ [Copiapoa ahremephiana](../Fichas/3168%20Copiapoa%20ahremephiana.md) · 3168
-- ✅ [Copiapoa angustiflora](../Fichas/5886%20Copiapoa%20angustiflora.md) · 5886
-- ✅ [Copiapoa aphanes](../Fichas/5887%20Copiapoa%20aphanes.md) · 5887
-- ⬜ [Copiapoa boliviana](../Fichas/3169%20Copiapoa%20boliviana.md) · 3169
-- ⬜ [Copiapoa calderana](../Fichas/3170%20Copiapoa%20calderana.md) · 3170
-- ✅ [Copiapoa cinerascens](../Fichas/3171%20Copiapoa%20cinerascens.md) · 3171
-- ✅ [Copiapoa cinerea var. cinerea](../Fichas/3172%20Copiapoa%20cinerea%20var.%20cinerea.md) · 3172
-- ✅ [Copiapoa cinerea var. columna-alba](../Fichas/3173%20Copiapoa%20cinerea%20var.%20columna-alba.md) · 3173
-- ⬜ [Copiapoa cinerea var. gigantea](../Fichas/3174%20Copiapoa%20cinerea%20var.%20gigantea.md) · 3174
-- ✅ [Copiapoa coquimbana var. coquimbana](../Fichas/3175%20Copiapoa%20coquimbana%20var.%20coquimbana.md) · 3175
-- ✅ [Copiapoa coquimbana var. fiedleriana](../Fichas/3176%20Copiapoa%20coquimbana%20var.%20fiedleriana.md) · 3176
-- ✅ [Copiapoa dealbata](../Fichas/3177%20Copiapoa%20dealbata.md) · 3177
-- ✅ [Copiapoa decorticans](../Fichas/3178%20Copiapoa%20decorticans.md) · 3178
-- ✅ [Copiapoa echinata](../Fichas/3179%20Copiapoa%20echinata.md) · 3179
-- ✅ [Copiapoa echinoides](../Fichas/3180%20Copiapoa%20echinoides.md) · 3180
-- ⬜ [Copiapoa eremophila](../Fichas/3181%20Copiapoa%20eremophila.md) · 3181
-- ✅ [Copiapoa grandiflora](../Fichas/3182%20Copiapoa%20grandiflora.md) · 3182
-- ✅ [Copiapoa humilis var. esmeraldana](../Fichas/3183%20Copiapoa%20humilis%20var.%20esmeraldana.md) · 3183
-- ✅ [Copiapoa humilis var. humilis](../Fichas/3184%20Copiapoa%20humilis%20var.%20humilis.md) · 3184
-- ✅ [Copiapoa humilis var. longispina](../Fichas/3185%20Copiapoa%20humilis%20var.%20longispina.md) · 3185
-- ✅ [Copiapoa humilis var. taltalensis](../Fichas/3186%20Copiapoa%20humilis%20var.%20taltalensis.md) · 3186
-- ✅ [Copiapoa humilis var. tenuissima](../Fichas/3187%20Copiapoa%20humilis%20var.%20tenuissima.md) · 3187
-- ✅ [Copiapoa humilis var. tocopillana](../Fichas/3188%20Copiapoa%20humilis%20var.%20tocopillana.md) · 3188
-- ✅ [Copiapoa humilis var. varispinata](../Fichas/3189%20Copiapoa%20humilis%20var.%20varispinata.md) · 3189
-- ⬜ [Copiapoa hypogaea var. hypogaea](../Fichas/3190%20Copiapoa%20hypogaea%20var.%20hypogaea.md) · 3190
-- ✅ [Copiapoa hypogaea var. montana](../Fichas/3191%20Copiapoa%20hypogaea%20var.%20montana.md) · 3191
-- ✅ [Copiapoa krainziana](../Fichas/3192%20Copiapoa%20krainziana.md) · 3192
-- ✅ [Copiapoa laui](../Fichas/3193%20Copiapoa%20laui.md) · 3193
-- ✅ [Copiapoa longistaminea](../Fichas/3194%20Copiapoa%20longistaminea.md) · 3194
-- ⬜ [Copiapoa marginata var. bridgesii](../Fichas/3195%20Copiapoa%20marginata%20var.%20bridgesii.md) · 3195
-- ✅ [Copiapoa marginata var. marginata](../Fichas/3196%20Copiapoa%20marginata%20var.%20marginata.md) · 3196
-- ✅ [Copiapoa megarhiza](../Fichas/3197%20Copiapoa%20megarhiza.md) · 3197
-- ⬜ [Copiapoa rarissima](../Fichas/3198%20Copiapoa%20rarissima.md) · 3198
-- ⬜ [Copiapoa rupestris](../Fichas/3199%20Copiapoa%20rupestris.md) · 3199
-- ✅ [Copiapoa serpentisulcata](../Fichas/3200%20Copiapoa%20serpentisulcata.md) · 3200
-- ✅ [Copiapoa solaris](../Fichas/3201%20Copiapoa%20solaris.md) · 3201
-- ✅ [Corryocactus brevistylus](../Fichas/3202%20Corryocactus%20brevistylus.md) · 3202
-- ⬜ [Cumulopuntia dactylifera](../Fichas/3203%20Cumulopuntia%20dactylifera.md) · 3203
-- ⬜ [Cumulopuntia echinacea](../Fichas/3204%20Cumulopuntia%20echinacea.md) · 3204
-- ⬜ [Cumulopuntia ignescens](../Fichas/3205%20Cumulopuntia%20ignescens.md) · 3205
-- ✅ [Cumulopuntia sphaerica](../Fichas/3206%20Cumulopuntia%20sphaerica.md) · 3206
-- ✅ [Cylindropuntia tunicata](../Fichas/3207%20Cylindropuntia%20tunicata.md) · 3207
-- ✅ [Echinopsis atacamensis](../Fichas/3208%20Echinopsis%20atacamensis.md) · 3208
-- ⬜ [Echinopsis chiloensis subsp. chiloensis](../Fichas/3209%20Echinopsis%20chiloensis%20subsp.%20chiloensis.md) · 3209
-- ⬜ [Echinopsis chiloensis subsp. litoralis](../Fichas/3210%20Echinopsis%20chiloensis%20subsp.%20litoralis.md) · 3210
-- ⬜ [Echinopsis coquimbana](../Fichas/3211%20Echinopsis%20coquimbana.md) · 3211
-- ✅ [Echinopsis deserticola](../Fichas/3212%20Echinopsis%20deserticola.md) · 3212
-- ✅ [Echinopsis ferox](../Fichas/3213%20Echinopsis%20ferox.md) · 3213
-- ⬜ [Echinopsis formosa](../Fichas/3214%20Echinopsis%20formosa.md) · 3214
-- ✅ [Echinopsis glauca](../Fichas/3215%20Echinopsis%20glauca.md) · 3215
-- ⬜ [Echinopsis nigripilis](../Fichas/3216%20Echinopsis%20nigripilis.md) · 3216
-- ✅ [Echinopsis skottsbergii](../Fichas/3217%20Echinopsis%20skottsbergii.md) · 3217
-- ✅ [Eriosyce aspillagae](../Fichas/3218%20Eriosyce%20aspillagae.md) · 3218
-- ✅ [Eriosyce aurata var. aurata](../Fichas/3219%20Eriosyce%20aurata%20var.%20aurata.md) · 3219
-- ✅ [Eriosyce aurata var. spinibarbis](../Fichas/3220%20Eriosyce%20aurata%20var.%20spinibarbis.md) · 3220
-- ⬜ [Eriosyce caligophila](../Fichas/3221%20Eriosyce%20caligophila.md) · 3221
-- ✅ [Eriosyce chilensis var. albidiflorus](../Fichas/3222%20Eriosyce%20chilensis%20var.%20albidiflorus.md) · 3222
-- ✅ [Eriosyce chilensis var. chilensis](../Fichas/3223%20Eriosyce%20chilensis%20var.%20chilensis.md) · 3223
-- ✅ [Eriosyce confinis](../Fichas/3224%20Eriosyce%20confinis.md) · 3224
-- ✅ [Eriosyce crispa](../Fichas/3225%20Eriosyce%20crispa.md) · 3225
-- ✅ [Eriosyce curvispina subsp. curvispina var. curvispina](../Fichas/3226%20Eriosyce%20curvispina%20subsp.%20curvispina%20var.%20curvispina.md) · 3226
-- ✅ [Eriosyce curvispina subsp. curvispina var. tuberisulcata](../Fichas/3227%20Eriosyce%20curvispina%20subsp.%20curvispina%20var.%20tuberisulcata.md) · 3227
-- ✅ [Eriosyce curvispina subsp. marksiana](../Fichas/3228%20Eriosyce%20curvispina%20subsp.%20marksiana.md) · 3228
-- ⬜ [Eriosyce engleri](../Fichas/3229%20Eriosyce%20engleri.md) · 3229
-- ✅ [Eriosyce eriosyzoides](../Fichas/3230%20Eriosyce%20eriosyzoides.md) · 3230
-- ✅ [Eriosyce esmeraldana](../Fichas/3231%20Eriosyce%20esmeraldana.md) · 3231
-- ⬜ [Eriosyce garaventae](../Fichas/3232%20Eriosyce%20garaventae.md) · 3232
-- ✅ [Eriosyce heinrichiana](../Fichas/3233%20Eriosyce%20heinrichiana.md) · 3233
-- ⬜ [Eriosyce ihotzkyana](../Fichas/3234%20Eriosyce%20ihotzkyana.md) · 3234
-- ✅ [Eriosyce iquiquensis](../Fichas/3235%20Eriosyce%20iquiquensis.md) · 3235
-- ✅ [Eriosyce islayensis](../Fichas/3236%20Eriosyce%20islayensis.md) · 3236
-- ⬜ [Eriosyce krausii](../Fichas/3237%20Eriosyce%20krausii.md) · 3237
-- ⬜ [Eriosyce lapampaensis](../Fichas/3238%20Eriosyce%20lapampaensis.md) · 3238
-- ✅ [Eriosyce laui](../Fichas/3239%20Eriosyce%20laui.md) · 3239
-- ✅ [Eriosyce megacarpa](../Fichas/3240%20Eriosyce%20megacarpa.md) · 3240
-- ✅ [Eriosyce napina](../Fichas/3242%20Eriosyce%20napina.md) · 3242
-- ✅ [Eriosyce occulta](../Fichas/3243%20Eriosyce%20occulta.md) · 3243
-- ⬜ [Eriosyce odieri subsp. glabrescens](../Fichas/3244%20Eriosyce%20odieri%20subsp.%20glabrescens.md) · 3244
-- ⬜ [Eriosyce odieri subsp. malleolata var. weisseri](../Fichas/3245%20Eriosyce%20odieri%20subsp.%20malleolata%20var.%20weisseri.md) · 3245
-- ✅ [Eriosyce odieri subsp. odieri](../Fichas/3246%20Eriosyce%20odieri%20subsp.%20odieri.md) · 3246
-- ⬜ [Eriosyce paucicostata subsp. echinus](../Fichas/3247%20Eriosyce%20paucicostata%20subsp.%20echinus.md) · 3247
-- ⬜ [Eriosyce paucicostata subsp. floccosa](../Fichas/3248%20Eriosyce%20paucicostata%20subsp.%20floccosa.md) · 3248
-- ✅ [Eriosyce paucicostata subsp. paucicostata](../Fichas/3249%20Eriosyce%20paucicostata%20subsp.%20paucicostata.md) · 3249
-- ✅ [Eriosyce recondita](../Fichas/3250%20Eriosyce%20recondita.md) · 3250
-- ✅ [Eriosyce rodentiophila](../Fichas/3251%20Eriosyce%20rodentiophila.md) · 3251
-- ⬜ [Eriosyce senilis](../Fichas/3252%20Eriosyce%20senilis.md) · 3252
-- ✅ [Eriosyce simulans](../Fichas/3253%20Eriosyce%20simulans.md) · 3253
-- ✅ [Eriosyce sociabilis](../Fichas/3254%20Eriosyce%20sociabilis.md) · 3254
-- ✅ [Eriosyce subgibbosa subsp. clavata](../Fichas/3255%20Eriosyce%20subgibbosa%20subsp.%20clavata.md) · 3255
-- ✅ [Eriosyce subgibbosa subsp. subgibbosa var. castanea](../Fichas/3256%20Eriosyce%20subgibbosa%20subsp.%20subgibbosa%20var.%20castanea.md) · 3256
-- ✅ [Eriosyce subgibbosa subsp. subgibbosa var. subgibbosa](../Fichas/3257%20Eriosyce%20subgibbosa%20subsp.%20subgibbosa%20var.%20subgibbosa.md) · 3257
-- ⬜ [Eriosyce taltalensis subsp. pilispina](../Fichas/3258%20Eriosyce%20taltalensis%20subsp.%20pilispina.md) · 3258
-- ⬜ [Eriosyce taltalensis subsp. pygmaea](../Fichas/3259%20Eriosyce%20taltalensis%20subsp.%20pygmaea.md) · 3259
-- ✅ [Eriosyce taltalensis subsp. taltalensis](../Fichas/3260%20Eriosyce%20taltalensis%20subsp.%20taltalensis.md) · 3260
-- ⬜ [Eriosyce tenebrica](../Fichas/3261%20Eriosyce%20tenebrica.md) · 3261
-- ✅ [Eriosyce villosa](../Fichas/3262%20Eriosyce%20villosa.md) · 3262
-- ✅ [Eulychnia acida](../Fichas/3263%20Eulychnia%20acida.md) · 3263
-- ✅ [Eulychnia aricensis](../Fichas/3264%20Eulychnia%20aricensis.md) · 3264
-- ✅ [Eulychnia breviflora](../Fichas/3265%20Eulychnia%20breviflora.md) · 3265
-- ✅ [Eulychnia castanea](../Fichas/3266%20Eulychnia%20castanea.md) · 3266
-- ✅ [Eulychnia iquiquensis](../Fichas/3267%20Eulychnia%20iquiquensis.md) · 3267
-- ✅ [Eulychnia saint-pieana](../Fichas/3268%20Eulychnia%20saint-pieana.md) · 3268
-- ✅ [Haageocereus australis](../Fichas/3269%20Haageocereus%20australis.md) · 3269
-- ✅ [Haageocereus fascicularis](../Fichas/3270%20Haageocereus%20fascicularis.md) · 3270
-- ✅ [Maihuenia patagonica](../Fichas/3271%20Maihuenia%20patagonica.md) · 3271
-- ✅ [Maihuenia poeppigii](../Fichas/3272%20Maihuenia%20poeppigii.md) · 3272
-- ⬜ [Maihueniopsis archiconoidea](../Fichas/3273%20Maihueniopsis%20archiconoidea.md) · 3273
-- ✅ [Maihueniopsis atacamensis](../Fichas/3274%20Maihueniopsis%20atacamensis.md) · 3274
-- ⬜ [Maihueniopsis camachoi](../Fichas/3275%20Maihueniopsis%20camachoi.md) · 3275
-- ✅ [Maihueniopsis colorea](../Fichas/3276%20Maihueniopsis%20colorea.md) · 3276
-- ✅ [Maihueniopsis crassispina](../Fichas/3277%20Maihueniopsis%20crassispina.md) · 3277
-- ✅ [Maihueniopsis darwinii](../Fichas/3278%20Maihueniopsis%20darwinii.md) · 3278
-- ✅ [Maihueniopsis domeykoensis](../Fichas/3279%20Maihueniopsis%20domeykoensis.md) · 3279
-- ✅ [Maihueniopsis glomerata](../Fichas/3280%20Maihueniopsis%20glomerata.md) · 3280
-- ✅ [Maihueniopsis grandiflora](../Fichas/3281%20Maihueniopsis%20grandiflora.md) · 3281
-- ✅ [Maihueniopsis nigrispina](../Fichas/3282%20Maihueniopsis%20nigrispina.md) · 3282
-- ✅ [Maihueniopsis ovata](../Fichas/3283%20Maihueniopsis%20ovata.md) · 3283
-- ⬜ [Maihueniopsis rahmeri](../Fichas/3284%20Maihueniopsis%20rahmeri.md) · 3284
-- ✅ [Maihueniopsis wagenknechtii](../Fichas/3285%20Maihueniopsis%20wagenknechtii.md) · 3285
-- ✅ [Miqueliopuntia miquelii](../Fichas/3286%20Miqueliopuntia%20miquelii.md) · 3286
-- ✅ [Neowerdermannia chilensis](../Fichas/3287%20Neowerdermannia%20chilensis.md) · 3287
-- ✅ [Oreocereus hempelianus](../Fichas/3288%20Oreocereus%20hempelianus.md) · 3288
-- ✅ [Oreocereus leucotrichus](../Fichas/3289%20Oreocereus%20leucotrichus.md) · 3289
-- ✅ [Pterocactus australis](../Fichas/3290%20Pterocactus%20australis.md) · 3290
-- ✅ [Pterocactus hickenii](../Fichas/3291%20Pterocactus%20hickenii.md) · 3291
-- ⬜ [Tunilla soehrensii](../Fichas/3292%20Tunilla%20soehrensii.md) · 3292
+- ⬜ [Austrocactus coxii](../Fichas/6316%20Austrocactus%20coxii.md) · 6316
+- ⬜ [Austrocactus hibernus](../Fichas/6317%20Austrocactus%20hibernus.md) · 6317
+- ✅ [Austrocactus spiniflorus](../Fichas/6318%20Austrocactus%20spiniflorus.md) · 6318
+- ✅ [Browningia candelaris](../Fichas/6319%20Browningia%20candelaris.md) · 6319
+- ✅ [Copiapoa angustiflora](../Fichas/6320%20Copiapoa%20angustiflora.md) · 6320
+- ✅ [Copiapoa aphanes](../Fichas/6321%20Copiapoa%20aphanes.md) · 6321
+- ⬜ [Copiapoa armata](../Fichas/6322%20Copiapoa%20armata.md) · 6322
+- ⬜ [Copiapoa atacamensis](../Fichas/6323%20Copiapoa%20atacamensis.md) · 6323
+- ⬜ [Copiapoa australis](../Fichas/6324%20Copiapoa%20australis.md) · 6324
+- ⬜ [Copiapoa calderana](../Fichas/6325%20Copiapoa%20calderana.md) · 6325
+- ✅ [Copiapoa cinerascens](../Fichas/6326%20Copiapoa%20cinerascens.md) · 6326
+- ⬜ [Copiapoa cinerea](../Fichas/6329%20Copiapoa%20cinerea.md) · 6329
+- ✅ [Copiapoa cinerea subsp. cinerea](../Fichas/6330%20Copiapoa%20cinerea%20subsp.%20cinerea.md) · 6330
+- ✅ [Copiapoa cinerea subsp. columna-alba](../Fichas/6327%20Copiapoa%20cinerea%20subsp.%20columna-alba.md) · 6327
+- ✅ [Copiapoa cinerea subsp. krainziana](../Fichas/6328%20Copiapoa%20cinerea%20subsp.%20krainziana.md) · 6328
+- ✅ [Copiapoa conglomerata](../Fichas/6331%20Copiapoa%20conglomerata.md) · 6331
+- ✅ [Copiapoa coquimbana](../Fichas/6332%20Copiapoa%20coquimbana.md) · 6332
+- ✅ [Copiapoa dealbata](../Fichas/6333%20Copiapoa%20dealbata.md) · 6333
+- ✅ [Copiapoa decorticans](../Fichas/6334%20Copiapoa%20decorticans.md) · 6334
+- ⬜ [Copiapoa desertorum](../Fichas/6335%20Copiapoa%20desertorum.md) · 6335
+- ✅ [Copiapoa echinoides](../Fichas/6336%20Copiapoa%20echinoides.md) · 6336
+- ✅ [Copiapoa esmeraldana](../Fichas/6337%20Copiapoa%20esmeraldana.md) · 6337
+- ✅ [Copiapoa fiedleriana](../Fichas/6338%20Copiapoa%20fiedleriana.md) · 6338
+- ⬜ [Copiapoa gigantea](../Fichas/6339%20Copiapoa%20gigantea.md) · 6339
+- ✅ [Copiapoa grandiflora](../Fichas/6340%20Copiapoa%20grandiflora.md) · 6340
+- ⬜ [Copiapoa humilis](../Fichas/6344%20Copiapoa%20humilis.md) · 6344
+- ✅ [Copiapoa humilis subsp. humilis](../Fichas/6345%20Copiapoa%20humilis%20subsp.%20humilis.md) · 6345
+- ✅ [Copiapoa humilis subsp. tenuissima](../Fichas/6341%20Copiapoa%20humilis%20subsp.%20tenuissima.md) · 6341
+- ✅ [Copiapoa humilis subsp. tocopillana](../Fichas/6342%20Copiapoa%20humilis%20subsp.%20tocopillana.md) · 6342
+- ✅ [Copiapoa humilis subsp. variispinata](../Fichas/6343%20Copiapoa%20humilis%20subsp.%20variispinata.md) · 6343
+- ⬜ [Copiapoa hypogaea](../Fichas/6346%20Copiapoa%20hypogaea.md) · 6346
+- ✅ [Copiapoa laui](../Fichas/6347%20Copiapoa%20laui.md) · 6347
+- ⬜ [Copiapoa leonensis](../Fichas/6348%20Copiapoa%20leonensis.md) · 6348
+- ✅ [Copiapoa longispina](../Fichas/6349%20Copiapoa%20longispina.md) · 6349
+- ✅ [Copiapoa longistaminea](../Fichas/6350%20Copiapoa%20longistaminea.md) · 6350
+- ✅ [Copiapoa marginata](../Fichas/6351%20Copiapoa%20marginata.md) · 6351
+- ✅ [Copiapoa megarhiza](../Fichas/6352%20Copiapoa%20megarhiza.md) · 6352
+- ⬜ [Copiapoa mollicula](../Fichas/6353%20Copiapoa%20mollicula.md) · 6353
+- ✅ [Copiapoa montana](../Fichas/6354%20Copiapoa%20montana.md) · 6354
+- ⬜ [Copiapoa rupestris](../Fichas/6355%20Copiapoa%20rupestris.md) · 6355
+- ✅ [Copiapoa serpentisulcata](../Fichas/6356%20Copiapoa%20serpentisulcata.md) · 6356
+- ✅ [Copiapoa solaris](../Fichas/6357%20Copiapoa%20solaris.md) · 6357
+- ✅ [Copiapoa taltalensis](../Fichas/6358%20Copiapoa%20taltalensis.md) · 6358
+- ✅ [Corryocactus brevistylus](../Fichas/6359%20Corryocactus%20brevistylus.md) · 6359
+- ⬜ [Cumulopuntia dactylifera](../Fichas/6360%20Cumulopuntia%20dactylifera.md) · 6360
+- ⬜ [Cumulopuntia echinacea](../Fichas/6361%20Cumulopuntia%20echinacea.md) · 6361
+- ⬜ [Cumulopuntia ignescens](../Fichas/6362%20Cumulopuntia%20ignescens.md) · 6362
+- ✅ [Cylindropuntia tunicata](../Fichas/6363%20Cylindropuntia%20tunicata.md) · 6363
+- ⬜ [Eriosyce aconcaguensis](../Fichas/6364%20Eriosyce%20aconcaguensis.md) · 6364
+- ⬜ [Eriosyce aerocarpa](../Fichas/6365%20Eriosyce%20aerocarpa.md) · 6365
+- ⬜ [Eriosyce andicola](../Fichas/6366%20Eriosyce%20andicola.md) · 6366
+- ⬜ [Eriosyce armata](../Fichas/6367%20Eriosyce%20armata.md) · 6367
+- ✅ [Eriosyce aspillagae](../Fichas/6369%20Eriosyce%20aspillagae.md) · 6369
+- ⬜ [Eriosyce aspillagae subsp. aspillagae](../Fichas/6370%20Eriosyce%20aspillagae%20subsp.%20aspillagae.md) · 6370
+- ⬜ [Eriosyce aspillagae subsp. maechlerorum](../Fichas/6368%20Eriosyce%20aspillagae%20subsp.%20maechlerorum.md) · 6368
+- ⬜ [Eriosyce atroviridis](../Fichas/6371%20Eriosyce%20atroviridis.md) · 6371
+- ⬜ [Eriosyce aurata](../Fichas/6373%20Eriosyce%20aurata.md) · 6373
+- ✅ [Eriosyce aurata var. aurata](../Fichas/6374%20Eriosyce%20aurata%20var.%20aurata.md) · 6374
+- ✅ [Eriosyce aurata var. spinibarbis](../Fichas/6372%20Eriosyce%20aurata%20var.%20spinibarbis.md) · 6372
+- ⬜ [Eriosyce calderana](../Fichas/6375%20Eriosyce%20calderana.md) · 6375
+- ⬜ [Eriosyce caligophila](../Fichas/6376%20Eriosyce%20caligophila.md) · 6376
+- ⬜ [Eriosyce castanea](../Fichas/6377%20Eriosyce%20castanea.md) · 6377
+- ⬜ [Eriosyce chilensis](../Fichas/6379%20Eriosyce%20chilensis.md) · 6379
+- ✅ [Eriosyce chilensis var. albidiflora](../Fichas/6378%20Eriosyce%20chilensis%20var.%20albidiflora.md) · 6378
+- ✅ [Eriosyce chilensis var. chilensis](../Fichas/6380%20Eriosyce%20chilensis%20var.%20chilensis.md) · 6380
+- ⬜ [Eriosyce choapensis](../Fichas/6381%20Eriosyce%20choapensis.md) · 6381
+- ✅ [Eriosyce clavata](../Fichas/6382%20Eriosyce%20clavata.md) · 6382
+- ⬜ [Eriosyce coimasensis](../Fichas/6383%20Eriosyce%20coimasensis.md) · 6383
+- ✅ [Eriosyce crispa](../Fichas/6384%20Eriosyce%20crispa.md) · 6384
+- ⬜ [Eriosyce crispa subsp. crispa](../Fichas/6386%20Eriosyce%20crispa%20subsp.%20crispa.md) · 6386
+- ⬜ [Eriosyce crispa subsp. totoralensis](../Fichas/6385%20Eriosyce%20crispa%20subsp.%20totoralensis.md) · 6385
+- ✅ [Eriosyce curvispina](../Fichas/6387%20Eriosyce%20curvispina.md) · 6387
+- ⬜ [Eriosyce duripulpa](../Fichas/6388%20Eriosyce%20duripulpa.md) · 6388
+- ⬜ [Eriosyce elquiensis](../Fichas/6389%20Eriosyce%20elquiensis.md) · 6389
+- ⬜ [Eriosyce engleri](../Fichas/6390%20Eriosyce%20engleri.md) · 6390
+- ✅ [Eriosyce eriosyzoides](../Fichas/6391%20Eriosyce%20eriosyzoides.md) · 6391
+- ✅ [Eriosyce esmeraldana](../Fichas/6392%20Eriosyce%20esmeraldana.md) · 6392
+- ⬜ [Eriosyce fankhauseri](../Fichas/6393%20Eriosyce%20fankhauseri.md) · 6393
+- ⬜ [Eriosyce fulva](../Fichas/6394%20Eriosyce%20fulva.md) · 6394
+- ⬜ [Eriosyce garaventae](../Fichas/6395%20Eriosyce%20garaventae.md) · 6395
+- ⬜ [Eriosyce glabrescens](../Fichas/6396%20Eriosyce%20glabrescens.md) · 6396
+- ⬜ [Eriosyce grandiflora](../Fichas/6487%20Eriosyce%20grandiflora.md) · 6487
+- ✅ [Eriosyce heinrichiana](../Fichas/6398%20Eriosyce%20heinrichiana.md) · 6398
+- ⬜ [Eriosyce heinrichiana var. heinrichiana](../Fichas/6400%20Eriosyce%20heinrichiana%20var.%20heinrichiana.md) · 6400
+- ⬜ [Eriosyce heinrichiana var. setosiflora](../Fichas/6399%20Eriosyce%20heinrichiana%20var.%20setosiflora.md) · 6399
+- ⬜ [Eriosyce horrida](../Fichas/6401%20Eriosyce%20horrida.md) · 6401
+- ✅ [Eriosyce iquiquensis](../Fichas/6402%20Eriosyce%20iquiquensis.md) · 6402
+- ✅ [Eriosyce islayensis](../Fichas/6403%20Eriosyce%20islayensis.md) · 6403
+- ⬜ [Eriosyce jussieui](../Fichas/6404%20Eriosyce%20jussieui.md) · 6404
+- ⬜ [Eriosyce krausii](../Fichas/6405%20Eriosyce%20krausii.md) · 6405
+- ✅ [Eriosyce kunzei](../Fichas/6406%20Eriosyce%20kunzei.md) · 6406
+- ⬜ [Eriosyce limariensis](../Fichas/6407%20Eriosyce%20limariensis.md) · 6407
+- ⬜ [Eriosyce litoralis](../Fichas/6408%20Eriosyce%20litoralis.md) · 6408
+- ⬜ [Eriosyce malleolata](../Fichas/6409%20Eriosyce%20malleolata.md) · 6409
+- ⬜ [Eriosyce marksiana](../Fichas/6410%20Eriosyce%20marksiana.md) · 6410
+- ⬜ [Eriosyce marksiana var. lissocarpa](../Fichas/6411%20Eriosyce%20marksiana%20var.%20lissocarpa.md) · 6411
+- ✅ [Eriosyce marksiana var. marksiana](../Fichas/6412%20Eriosyce%20marksiana%20var.%20marksiana.md) · 6412
+- ⬜ [Eriosyce mutabilis](../Fichas/6413%20Eriosyce%20mutabilis.md) · 6413
+- ✅ [Eriosyce napina](../Fichas/6415%20Eriosyce%20napina.md) · 6415
+- ⬜ [Eriosyce napina subsp. lembckei](../Fichas/6414%20Eriosyce%20napina%20subsp.%20lembckei.md) · 6414
+- ⬜ [Eriosyce napina subsp. napina](../Fichas/6416%20Eriosyce%20napina%20subsp.%20napina.md) · 6416
+- ⬜ [Eriosyce nigrihorrida](../Fichas/6417%20Eriosyce%20nigrihorrida.md) · 6417
+- ✅ [Eriosyce occulta](../Fichas/6418%20Eriosyce%20occulta.md) · 6418
+- ✅ [Eriosyce odieri](../Fichas/6419%20Eriosyce%20odieri.md) · 6419
+- ⬜ [Eriosyce orientalis](../Fichas/6420%20Eriosyce%20orientalis.md) · 6420
+- ⬜ [Eriosyce paucicostata](../Fichas/6421%20Eriosyce%20paucicostata.md) · 6421
+- ⬜ [Eriosyce paucicostata subsp. echinus](../Fichas/6422%20Eriosyce%20paucicostata%20subsp.%20echinus.md) · 6422
+- ⬜ [Eriosyce paucicostata subsp. floccosa](../Fichas/6423%20Eriosyce%20paucicostata%20subsp.%20floccosa.md) · 6423
+- ✅ [Eriosyce paucicostata subsp. paucicostata](../Fichas/6424%20Eriosyce%20paucicostata%20subsp.%20paucicostata.md) · 6424
+- ✅ [Eriosyce recondita](../Fichas/6425%20Eriosyce%20recondita.md) · 6425
+- ⬜ [Eriosyce riparia](../Fichas/6426%20Eriosyce%20riparia.md) · 6426
+- ⬜ [Eriosyce robusta](../Fichas/6427%20Eriosyce%20robusta.md) · 6427
+- ✅ [Eriosyce rodentiophila](../Fichas/6428%20Eriosyce%20rodentiophila.md) · 6428
+- ⬜ [Eriosyce senilis](../Fichas/6429%20Eriosyce%20senilis.md) · 6429
+- ✅ [Eriosyce simulans](../Fichas/6430%20Eriosyce%20simulans.md) · 6430
+- ✅ [Eriosyce sociabilis](../Fichas/6431%20Eriosyce%20sociabilis.md) · 6431
+- ⬜ [Eriosyce spectabilis](../Fichas/6432%20Eriosyce%20spectabilis.md) · 6432
+- ✅ [Eriosyce subgibbosa](../Fichas/6433%20Eriosyce%20subgibbosa.md) · 6433
+- ⬜ [Eriosyce taltalensis](../Fichas/6435%20Eriosyce%20taltalensis.md) · 6435
+- ⬜ [Eriosyce taltalensis subsp. pygmaea](../Fichas/6434%20Eriosyce%20taltalensis%20subsp.%20pygmaea.md) · 6434
+- ✅ [Eriosyce taltalensis subsp. taltalensis](../Fichas/6436%20Eriosyce%20taltalensis%20subsp.%20taltalensis.md) · 6436
+- ⬜ [Eriosyce tenebrica](../Fichas/6437%20Eriosyce%20tenebrica.md) · 6437
+- ⬜ [Eriosyce tuberculosa](../Fichas/6438%20Eriosyce%20tuberculosa.md) · 6438
+- ⬜ [Eriosyce vallenarensis](../Fichas/6439%20Eriosyce%20vallenarensis.md) · 6439
+- ✅ [Eriosyce villosa](../Fichas/6440%20Eriosyce%20villosa.md) · 6440
+- ⬜ [Eriosyce wagenknechtii](../Fichas/6441%20Eriosyce%20wagenknechtii.md) · 6441
+- ✅ [Eulychnia acida](../Fichas/6442%20Eulychnia%20acida.md) · 6442
+- ⬜ [Eulychnia barquitensis](../Fichas/6443%20Eulychnia%20barquitensis.md) · 6443
+- ✅ [Eulychnia breviflora](../Fichas/6444%20Eulychnia%20breviflora.md) · 6444
+- ✅ [Eulychnia castanea](../Fichas/6445%20Eulychnia%20castanea.md) · 6445
+- ⬜ [Eulychnia chorosensis](../Fichas/6446%20Eulychnia%20chorosensis.md) · 6446
+- ✅ [Eulychnia iquiquensis](../Fichas/6447%20Eulychnia%20iquiquensis.md) · 6447
+- ✅ [Eulychnia saint-pieana](../Fichas/6448%20Eulychnia%20saint-pieana.md) · 6448
+- ⬜ [Eulychnia taltalensis](../Fichas/6449%20Eulychnia%20taltalensis.md) · 6449
+- ⬜ [Eulychnia vallenarensis](../Fichas/6450%20Eulychnia%20vallenarensis.md) · 6450
+- ✅ [Haageocereus chilensis](../Fichas/6451%20Haageocereus%20chilensis.md) · 6451
+- ✅ [Haageocereus decumbens](../Fichas/6452%20Haageocereus%20decumbens.md) · 6452
+- ✅ [Leucostele atacamensis](../Fichas/6453%20Leucostele%20atacamensis.md) · 6453
+- ⬜ [Leucostele bolligeriana](../Fichas/6454%20Leucostele%20bolligeriana.md) · 6454
+- ⬜ [Leucostele chiloensis](../Fichas/6455%20Leucostele%20chiloensis.md) · 6455
+- ⬜ [Leucostele litoralis](../Fichas/6456%20Leucostele%20litoralis.md) · 6456
+- ✅ [Leucostele nigripilis](../Fichas/6457%20Leucostele%20nigripilis.md) · 6457
+- ✅ [Leucostele skottsbergii](../Fichas/6458%20Leucostele%20skottsbergii.md) · 6458
+- ✅ [Lobivia ferox](../Fichas/6459%20Lobivia%20ferox.md) · 6459
+- ✅ [Maihuenia patagonica](../Fichas/6460%20Maihuenia%20patagonica.md) · 6460
+- ✅ [Maihuenia poeppigii](../Fichas/6461%20Maihuenia%20poeppigii.md) · 6461
+- ⬜ [Maihueniopsis archiconoidea](../Fichas/6462%20Maihueniopsis%20archiconoidea.md) · 6462
+- ✅ [Maihueniopsis atacamensis](../Fichas/6463%20Maihueniopsis%20atacamensis.md) · 6463
+- ⬜ [Maihueniopsis camachoi](../Fichas/6464%20Maihueniopsis%20camachoi.md) · 6464
+- ✅ [Maihueniopsis colorea](../Fichas/6465%20Maihueniopsis%20colorea.md) · 6465
+- ⬜ [Maihueniopsis conoidea](../Fichas/6466%20Maihueniopsis%20conoidea.md) · 6466
+- ✅ [Maihueniopsis crassispina](../Fichas/6467%20Maihueniopsis%20crassispina.md) · 6467
+- ✅ [Maihueniopsis darwinii](../Fichas/6468%20Maihueniopsis%20darwinii.md) · 6468
+- ✅ [Maihueniopsis domeykoensis](../Fichas/6469%20Maihueniopsis%20domeykoensis.md) · 6469
+- ✅ [Maihueniopsis grandiflora](../Fichas/6470%20Maihueniopsis%20grandiflora.md) · 6470
+- ⬜ [Maihueniopsis leoncito](../Fichas/6471%20Maihueniopsis%20leoncito.md) · 6471
+- ✅ [Maihueniopsis ovata](../Fichas/6472%20Maihueniopsis%20ovata.md) · 6472
+- ✅ [Maihueniopsis wagenknechtii](../Fichas/6473%20Maihueniopsis%20wagenknechtii.md) · 6473
+- ✅ [Miqueliopuntia miquelii](../Fichas/6474%20Miqueliopuntia%20miquelii.md) · 6474
+- ✅ [Neowerdermannia chilensis](../Fichas/6475%20Neowerdermannia%20chilensis.md) · 6475
+- ✅ [Oreocereus hempelianus](../Fichas/6476%20Oreocereus%20hempelianus.md) · 6476
+- ✅ [Oreocereus leucotrichus](../Fichas/6477%20Oreocereus%20leucotrichus.md) · 6477
+- ✅ [Pterocactus australis](../Fichas/6478%20Pterocactus%20australis.md) · 6478
+- ✅ [Pterocactus hickenii](../Fichas/6479%20Pterocactus%20hickenii.md) · 6479
+- ✅ [Rimacactus laui](../Fichas/6480%20Rimacactus%20laui.md) · 6480
+- ⬜ [Soehrensia formosa](../Fichas/6481%20Soehrensia%20formosa.md) · 6481
+- ✅ [Sphaeropuntia sphaerica](../Fichas/6482%20Sphaeropuntia%20sphaerica.md) · 6482
+- ✅ [Tephrocactus nigrispinus](../Fichas/6483%20Tephrocactus%20nigrispinus.md) · 6483
+- ⬜ [Tunilla soehrensii](../Fichas/6484%20Tunilla%20soehrensii.md) · 6484

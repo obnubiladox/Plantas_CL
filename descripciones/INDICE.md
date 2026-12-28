@@ -1,8 +1,8 @@
 # Índice de las descripciones
 
-**674 de 5.588 especies** tienen descripción (al 24 de noviembre de 2026).
+**665 de 5.624 especies** tienen descripción (al 28 de diciembre de 2026).
 
-Busca la especie en su familia y toca su nombre; después, el lápiz (✏️) para escribir o mejorar la descripción. También puedes buscarla por nombre o número con la tecla `t` en la página del repo. Antes de escribir, lee [cómo escribir una descripción](CONTRIBUTING.md).
+Busca la especie en su familia y toca su nombre. También puedes buscarla por nombre o número con la tecla `t` en la página del repo. Para proponer un texto, lee [cómo proponer una descripción](CONTRIBUTING.md).
 
 | Familia | Con descripción | Especies |
 |---|---:|---:|
@@ -10,8 +10,7 @@ Busca la especie en su familia y toca su nombre; después, el lápiz (✏️) pa
 | [Aextoxicaceae](Familias/Aextoxicaceae.md) | 1 | 1 |
 | [Aizoaceae](Familias/Aizoaceae.md) | 1 | 19 |
 | [Alismataceae](Familias/Alismataceae.md) | 0 | 4 |
-| [Alstroemeriaceae](Familias/Alstroemeriaceae.md) | 39 | 61 |
-| [Alstromeriaceae](Familias/Alstromeriaceae.md) | 1 | 1 |
+| [Alstroemeriaceae](Familias/Alstroemeriaceae.md) | 40 | 62 |
 | [Amaranthaceae](Familias/Amaranthaceae.md) | 0 | 14 |
 | [Amaryllidaceae](Familias/Amaryllidaceae.md) | 19 | 97 |
 | [Anacardiaceae](Familias/Anacardiaceae.md) | 2 | 10 |
@@ -42,7 +41,7 @@ Busca la especie en su familia y toca su nombre; después, el lápiz (✏️) pa
 | [Brassicaceae](Familias/Brassicaceae.md) | 11 | 193 |
 | [Bromeliaceae](Familias/Bromeliaceae.md) | 9 | 29 |
 | [Butomaceae](Familias/Butomaceae.md) | 0 | 1 |
-| [Cactaceae](Familias/Cactaceae.md) | 96 | 130 |
+| [Cactaceae](Familias/Cactaceae.md) | 87 | 169 |
 | [Calceolariaceae](Familias/Calceolariaceae.md) | 8 | 88 |
 | [Calyceraceae](Familias/Calyceraceae.md) | 0 | 27 |
 | [Campanulaceae](Familias/Campanulaceae.md) | 6 | 20 |
@@ -63,7 +62,7 @@ Busca la especie en su familia y toca su nombre; después, el lápiz (✏️) pa
 | [Cucurbitaceae](Familias/Cucurbitaceae.md) | 0 | 2 |
 | [Cunoniaceae](Familias/Cunoniaceae.md) | 1 | 4 |
 | [Cupressaceae](Familias/Cupressaceae.md) | 2 | 3 |
-| [Cyperaceae](Familias/Cyperaceae.md) | 4 | 181 |
+| [Cyperaceae](Familias/Cyperaceae.md) | 4 | 180 |
 | [Cystopteridaceae](Familias/Cystopteridaceae.md) | 0 | 1 |
 | [Davalliaceae](Familias/Davalliaceae.md) | 1 | 1 |
 | [Dennstaedtiaceae](Familias/Dennstaedtiaceae.md) | 4 | 5 |
@@ -92,7 +91,7 @@ Busca la especie en su familia y toca su nombre; después, el lápiz (✏️) pa
 | [Grossulariaceae](Familias/Grossulariaceae.md) | 1 | 10 |
 | [Gunneraceae](Familias/Gunneraceae.md) | 3 | 9 |
 | [Haloragaceae](Familias/Haloragaceae.md) | 5 | 7 |
-| [Heliotropiaceae](Familias/Heliotropiaceae.md) | 4 | 23 |
+| [Heliotropiaceae](Familias/Heliotropiaceae.md) | 4 | 24 |
 | [Hydrangeaceae](Familias/Hydrangeaceae.md) | 0 | 1 |
 | [Hydrocharitaceae](Familias/Hydrocharitaceae.md) | 0 | 3 |
 | [Hymenophyllaceae](Familias/Hymenophyllaceae.md) | 22 | 25 |
@@ -108,7 +107,7 @@ Busca la especie en su familia y toca su nombre; después, el lápiz (✏️) pa
 | [Lentibulariaceae](Familias/Lentibulariaceae.md) | 0 | 4 |
 | [Linaceae](Familias/Linaceae.md) | 0 | 10 |
 | [Linderniaceae](Familias/Linderniaceae.md) | 0 | 1 |
-| [Loasaceae](Familias/Loasaceae.md) | 3 | 55 |
+| [Loasaceae](Familias/Loasaceae.md) | 3 | 56 |
 | [Loranthaceae](Familias/Loranthaceae.md) | 0 | 6 |
 | [Luzuriagaceae](Familias/Luzuriagaceae.md) | 0 | 3 |
 | [Lycopodiaceae](Familias/Lycopodiaceae.md) | 3 | 7 |
@@ -131,8 +130,8 @@ Busca la especie en su familia y toca su nombre; después, el lápiz (✏️) pa
 | [Oleandraceae](Familias/Oleandraceae.md) | 1 | 1 |
 | [Onagraceae](Familias/Onagraceae.md) | 1 | 47 |
 | [Ophioglossaceae](Familias/Ophioglossaceae.md) | 5 | 6 |
-| [Orchidaceae](Familias/Orchidaceae.md) | 23 | 58 |
-| [Orobanchaceae](Familias/Orobanchaceae.md) | 2 | 33 |
+| [Orchidaceae](Familias/Orchidaceae.md) | 23 | 59 |
+| [Orobanchaceae](Familias/Orobanchaceae.md) | 2 | 26 |
 | [Oxalidaceae](Familias/Oxalidaceae.md) | 4 | 63 |
 | [Papaveraceae](Familias/Papaveraceae.md) | 1 | 14 |
 | [Passifloraceae](Familias/Passifloraceae.md) | 7 | 27 |
@@ -190,9 +189,34 @@ Busca la especie en su familia y toca su nombre; después, el lápiz (✏️) pa
 | [Ulmaceae](Familias/Ulmaceae.md) | 0 | 1 |
 | [Urticaceae](Familias/Urticaceae.md) | 4 | 19 |
 | [Verbenaceae](Familias/Verbenaceae.md) | 4 | 68 |
-| [Violaceae](Familias/Violaceae.md) | 3 | 89 |
+| [Violaceae](Familias/Violaceae.md) | 3 | 91 |
 | [Vitaceae](Familias/Vitaceae.md) | 0 | 2 |
 | [Winteraceae](Familias/Winteraceae.md) | 3 | 4 |
 | [Woodsiaceae](Familias/Woodsiaceae.md) | 0 | 1 |
 | [Zosteraceae](Familias/Zosteraceae.md) | 1 | 1 |
 | [Zygophyllaceae](Familias/Zygophyllaceae.md) | 3 | 8 |
+
+## Fichas de especies que ya no están en el catálogo
+
+- [3164 Austrocactus patagonicus.md](Fichas/3164%20Austrocactus%20patagonicus.md)
+- [3165 Austrocactus philippii.md](Fichas/3165%20Austrocactus%20philippii.md)
+- [3179 Copiapoa echinata.md](Fichas/3179%20Copiapoa%20echinata.md)
+- [3198 Copiapoa rarissima.md](Fichas/3198%20Copiapoa%20rarissima.md)
+- [3211 Echinopsis coquimbana.md](Fichas/3211%20Echinopsis%20coquimbana.md)
+- [3215 Echinopsis glauca.md](Fichas/3215%20Echinopsis%20glauca.md)
+- [3216 Echinopsis nigripilis.md](Fichas/3216%20Echinopsis%20nigripilis.md)
+- [3227 Eriosyce curvispina subsp. curvispina var. tuberisulcata.md](Fichas/3227%20Eriosyce%20curvispina%20subsp.%20curvispina%20var.%20tuberisulcata.md)
+- [3251 Eriosyce rodentiophila.md](Fichas/3251%20Eriosyce%20rodentiophila.md)
+- [3257 Eriosyce subgibbosa subsp. subgibbosa var. subgibbosa.md](Fichas/3257%20Eriosyce%20subgibbosa%20subsp.%20subgibbosa%20var.%20subgibbosa.md)
+- [3267 Eulychnia iquiquensis.md](Fichas/3267%20Eulychnia%20iquiquensis.md)
+- [3280 Maihueniopsis glomerata.md](Fichas/3280%20Maihueniopsis%20glomerata.md)
+- [3284 Maihueniopsis rahmeri.md](Fichas/3284%20Maihueniopsis%20rahmeri.md)
+- [4535 Urocarpidium mathewsii.md](Fichas/4535%20Urocarpidium%20mathewsii.md)
+- [4721 Euphrasia chrysantha.md](Fichas/4721%20Euphrasia%20chrysantha.md)
+- [4722 Euphrasia cockayniana.md](Fichas/4722%20Euphrasia%20cockayniana.md)
+- [4723 Euphrasia flavicans.md](Fichas/4723%20Euphrasia%20flavicans.md)
+- [4725 Euphrasia intricata.md](Fichas/4725%20Euphrasia%20intricata.md)
+- [4726 Euphrasia meiantha.md](Fichas/4726%20Euphrasia%20meiantha.md)
+- [4728 Euphrasia perpusilla.md](Fichas/4728%20Euphrasia%20perpusilla.md)
+- [4729 Euphrasia philippii.md](Fichas/4729%20Euphrasia%20philippii.md)
+- [4732 Euphrasia villaricensis.md](Fichas/4732%20Euphrasia%20villaricensis.md)

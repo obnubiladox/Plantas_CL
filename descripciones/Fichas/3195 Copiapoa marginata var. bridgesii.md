@@ -1,1 +1,0 @@
-# Copiapoa marginata var. bridgesii

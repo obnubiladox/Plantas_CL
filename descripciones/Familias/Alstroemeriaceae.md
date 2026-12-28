@@ -1,6 +1,6 @@
 # Alstroemeriaceae
 
-[← Índice](../INDICE.md) · 39 de 61 especies con descripción.
+[← Índice](../INDICE.md) · 40 de 62 especies con descripción.
 
 - ✅ [Alstroemeria achirae](../Fichas/425%20Alstroemeria%20achirae.md) · 425
 - ✅ [Alstroemeria andina var. andina](../Fichas/426%20Alstroemeria%20andina%20var.%20andina.md) · 426
@@ -16,6 +16,7 @@
 - ⬜ [Alstroemeria esteparica](../Fichas/5698%20Alstroemeria%20esteparica.md) · 5698
 - ⬜ [Alstroemeria exerens](../Fichas/436%20Alstroemeria%20exerens.md) · 436
 - ✅ [Alstroemeria garaventae subsp. garaventae](../Fichas/437%20Alstroemeria%20garaventae%20subsp.%20garaventae.md) · 437
+- ✅ [Alstroemeria garaventae subsp. longaviensis](../Fichas/5807%20Alstroemeria%20garaventae%20subsp.%20longaviensis.md) · 5807
 - ✅ [Alstroemeria graminea](../Fichas/438%20Alstroemeria%20graminea.md) · 438
 - ✅ [Alstroemeria hookeri subsp. hookeri](../Fichas/439%20Alstroemeria%20hookeri%20subsp.%20hookeri.md) · 439
 - ✅ [Alstroemeria hookeri subsp. maculata](../Fichas/440%20Alstroemeria%20hookeri%20subsp.%20maculata.md) · 440

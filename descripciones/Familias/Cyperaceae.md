@@ -1,6 +1,6 @@
 # Cyperaceae
 
-[← Índice](../INDICE.md) · 4 de 181 especies con descripción.
+[← Índice](../INDICE.md) · 4 de 180 especies con descripción.
 
 - ⬜ [Amphiscirpus nevadensis](../Fichas/631%20Amphiscirpus%20nevadensis.md) · 631
 - ⬜ [Bolboschoenus maritimus](../Fichas/632%20Bolboschoenus%20maritimus.md) · 632
@@ -11,7 +11,6 @@
 - ⬜ [Carex andina](../Fichas/638%20Carex%20andina.md) · 638
 - ⬜ [Carex antucensis](../Fichas/658%20Carex%20antucensis.md) · 658
 - ⬜ [Carex aphylla](../Fichas/639%20Carex%20aphylla.md) · 639
-- ⬜ [Carex arctogena](../Fichas/655%20Carex%20arctogena.md) · 655
 - ⬜ [Carex arctogena](../Fichas/5885%20Carex%20arctogena.md) · 5885
 - ⬜ [Carex argentina](../Fichas/641%20Carex%20argentina.md) · 641
 - ⬜ [Carex aspericaulis](../Fichas/792%20Carex%20aspericaulis.md) · 792

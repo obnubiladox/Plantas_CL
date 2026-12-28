@@ -1,1 +1,0 @@
-# Copiapoa hypogaea var. hypogaea

@@ -44,7 +44,7 @@
 - ⬜ [Ourisia muscosa](../Fichas/4900%20Ourisia%20muscosa.md) · 4900
 - ⬜ [Ourisia polyantha](../Fichas/4901%20Ourisia%20polyantha.md) · 4901
 - ⬜ [Ourisia pygmaea](../Fichas/4902%20Ourisia%20pygmaea.md) · 4902
-- ⬜ [Ourisia ruelloides](../Fichas/4903%20Ourisia%20ruelloides.md) · 4903
+- ⬜ [Ourisia ruellioides](../Fichas/4903%20Ourisia%20ruellioides.md) · 4903
 - ⬜ [Ourisia serpyllifolia](../Fichas/4904%20Ourisia%20serpyllifolia.md) · 4904
 - ⬜ [Plantago australis subsp. australis](../Fichas/4905%20Plantago%20australis%20subsp.%20australis.md) · 4905
 - ⬜ [Plantago australis subsp. cumingiana](../Fichas/4906%20Plantago%20australis%20subsp.%20cumingiana.md) · 4906

@@ -1,10 +1,11 @@
 # Heliotropiaceae
 
-[← Índice](../INDICE.md) · 4 de 23 especies con descripción.
+[← Índice](../INDICE.md) · 4 de 24 especies con descripción.
 
 - ⬜ [Heliotropium amplexicaule](../Fichas/4274%20Heliotropium%20amplexicaule.md) · 4274
 - ⬜ [Heliotropium angiospermum](../Fichas/4275%20Heliotropium%20angiospermum.md) · 4275
 - ⬜ [Heliotropium chenopodiaceum](../Fichas/4276%20Heliotropium%20chenopodiaceum.md) · 4276
+- ⬜ [Heliotropium corymbosum var. grisellum](../Fichas/6485%20Heliotropium%20corymbosum%20var.%20grisellum.md) · 6485
 - ⬜ [Heliotropium curassavicum var. curassavicum](../Fichas/4278%20Heliotropium%20curassavicum%20var.%20curassavicum.md) · 4278
 - ⬜ [Heliotropium eremogenum](../Fichas/4279%20Heliotropium%20eremogenum.md) · 4279
 - ✅ [Heliotropium filifolium](../Fichas/4280%20Heliotropium%20filifolium.md) · 4280

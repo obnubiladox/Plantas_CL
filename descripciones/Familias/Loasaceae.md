@@ -1,6 +1,6 @@
 # Loasaceae
 
-[← Índice](../INDICE.md) · 3 de 55 especies con descripción.
+[← Índice](../INDICE.md) · 3 de 56 especies con descripción.
 
 - ⬜ [Blumenbachia dissecta](../Fichas/4370%20Blumenbachia%20dissecta.md) · 4370
 - ⬜ [Blumenbachia prietea](../Fichas/4371%20Blumenbachia%20prietea.md) · 4371
@@ -43,6 +43,7 @@
 - ⬜ [Loasa sigmoidea](../Fichas/4405%20Loasa%20sigmoidea.md) · 4405
 - ⬜ [Loasa tricolor](../Fichas/4406%20Loasa%20tricolor.md) · 4406
 - ⬜ [Loasa triloba](../Fichas/4407%20Loasa%20triloba.md) · 4407
+- ⬜ [Loasa zygomorpha](../Fichas/6492%20Loasa%20zygomorpha.md) · 6492
 - ⬜ [Mentzelia albescens](../Fichas/4408%20Mentzelia%20albescens.md) · 4408
 - ⬜ [Mentzelia scabra subsp. atacamensis](../Fichas/4410%20Mentzelia%20scabra%20subsp.%20atacamensis.md) · 4410
 - ⬜ [Mentzelia scabra subsp. chilensis](../Fichas/4411%20Mentzelia%20scabra%20subsp.%20chilensis.md) · 4411
