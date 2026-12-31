@@ -6,8 +6,6 @@
 
 Florece de noviembre a febrero (enero y febrero según Hoffmann 2012), con una abundancia que varía de un año a otro, y fructifica de febrero a abril (Navas 1976, Rodríguez et al. 1983, León 1993, Parque Cordillera 2017). Según la temperatura, la germinación ocurre desde junio-julio hasta octubre (Peñaloza et al. 2001). Uslar (1982) la describe como entomófila, y al menos 32 especies de insectos autóctonos visitan sus flores (Peñaloza et al. 2001).
 
-> Fuente: Ficha de clasificación de especies, 17.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Hábitat
 
 Vive de preferencia en laderas soleadas de la precordillera andina, quebradas y faldeos cordilleranos de las provincias centrales (García y Ormazábal 2008, Jaime 2017). En la cordillera de la Costa hay ejemplares aislados a menor altura en los cerros (Rodríguez et al. 1983, García y Ormazábal 2008, Flores 2012, Naturalis Biodiversity Center 2020). Estaría presente en la cordillera El Melón (donde algunos cerros superan los 2.000 m), con comunidades de matorral alto en el límite arbóreo (Corporación Laguna Verde 2008). Ocupa una posición de ecotono entre el bosque montano y la vegetación altoandina, y define el límite arbóreo de los Andes mediterráneos entre los 32° y 33° S (Muñoz-Schick et al. 2000, Peñaloza et al. 2001, García y Ormazábal 2008, Teillier et al. 2011, Trivelli 2014).
@@ -24,15 +22,11 @@ Según el Catastro de Bosque Nativo actualizado, la especie ocupa 195 km²: Coqu
 
 Según los registros y observaciones bibliográficos (n = 186) y una grilla de 2 km, el área de ocupación en Chile se estima en 396 km² (Coquimbo, 92; Valparaíso, 20; Metropolitana, 252; O'Higgins, 24; Maule, 8).
 
-> Fuente: Ficha de clasificación de especies, 17.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Distribución
 
 Especie endémica de Chile que crece en quebradas y faldeos de cerros entre las provincias de Limarí (Región de Coquimbo) y Talca (Región del Maule) (30°22' a 35° S), entre 1.500 y 3.000 m de altitud (1.460 a 1.980 m según Flores 2012), sobre todo en la cordillera de los Andes (Rodríguez et al. 1983, Barrera y Meza 2006, García y Ormazábal 2008).
 
 Trabajos anteriores estimaron una extensión de presencia mayor o igual a 5.000 km², con base en Luebert y Pliscoff (2006) y CONAMA (2009) (MMA 2012); la estimación se mantendría con los datos actualizados de Luebert y Pliscoff (2017). Con los registros bibliográficos (n = 186), la extensión de presencia en Chile es de 32.900 km².
-
-> Fuente: Ficha de clasificación de especies, 17.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Población
 
@@ -63,8 +57,6 @@ Se estima una tendencia poblacional negativa por el envejecimiento de la poblaci
 Hay más individuos adultos que jóvenes, típico de poblaciones en declive (Morlans 2004). Muchos individuos pequeños son rebrotes de ramas caídas o cercanas al suelo (acodos). Según el lugar, se han hallado vástagos de 40 a 240 años desarrollados a partir de cepas mucho más antiguas (Cid 2015, Donoso com. pers.); en Lagunillas, vástagos de 53 a 116 años (88 ± 9,6), con crecimiento radial de 0,68 a 1,58 mm/año (1,06 ± 0,11) (datos 2020, no publicados).
 
 Además, los modelos indican que los ecosistemas de alta montaña, en particular los de la vertiente del Pacífico, serían los más vulnerables al calentamiento global (Jiménez et al. 2010), y la temperatura en los Andes ha subido de forma progresiva en las últimas décadas (Garreaud 2011, La Tercera 2015). Como el número de plantas reproductivas y de flores por planta varía mucho entre años (León 1993), los cambios de temperatura y precipitación en altura podrían afectar negativamente a los polinizadores asociados.
-
-> Fuente: Ficha de clasificación de especies, 17.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Amenazas
 

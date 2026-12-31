@@ -6,31 +6,21 @@ Es un arbusto de 1–1,5 m cuyas ramas, hojosas y sin pelos, tienen muchas glán
 
 En su medio natural florece de noviembre a enero (Reiche 1898, colectas del herbario CONC). Se ha propagado por semilla en vivero, con buena germinación y establecimiento, aunque se la considera delicada en su primera etapa; individuos de dos años aún no han florecido (INIA).
 
-> Fuente: Ficha de clasificación de especies, Ministerio del Medio Ambiente
-
 ## Hábitat
 
 Vive en la parte alta de los cerros de la cordillera de la Costa de la zona central (1.700–2.000 m), en quebradas y laderas umbrías (García 2010). El área de ocupación en Chile es menor a 10 km².
-
-> Fuente: Ficha de clasificación de especies, Ministerio del Medio Ambiente
 
 ## Distribución
 
 Es un arbusto endémico de Chile, limitado a la cordillera de la Costa de las regiones de Valparaíso y Metropolitana, a lo largo del cordón Aconcagua-Maipo. Su límite norte es el cerro El Roble y el extremo sur, el cerro Bustamante, de Altos del Noviciado (García 2010, Reiche 1898).
 
-> Fuente: Ficha de clasificación de especies, Ministerio del Medio Ambiente
-
 ## Población
 
 No se conoce su abundancia, aunque se ha descrito que forma manchones homogéneos en las quebradas y planicies de los cerros donde vive (García 2010).
 
-> Fuente: Ficha de clasificación de especies, Ministerio del Medio Ambiente
-
 ## Amenazas
 
 Pérdida y degradación del hábitat de causa humana.
-
-> Fuente: Ficha de clasificación de especies, Ministerio del Medio Ambiente
 
 ## Usos
 

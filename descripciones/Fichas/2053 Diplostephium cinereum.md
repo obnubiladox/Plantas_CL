@@ -4,13 +4,9 @@
 
 Arbusto muy resinoso y aromático, de hojas lanudo-tomentosas y flores blancas.
 
-> Fuente: Ficha de clasificación de especies, 12.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Hábitat
 
 Vive en bosquetes de *Polylepis rugulosa*.
-
-> Fuente: Ficha de clasificación de especies, 12.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Distribución
 
@@ -22,19 +18,13 @@ Villagrán y Castro (2004) señalan que es rara en los Andes: solo la observaron
 
 La extensión de presencia en Chile es de 4.112 km² y el área de ocupación de 53 km². Está en Arica y Parinacota y, de forma dudosa, en Tarapacá; es nativa de Chile y Bolivia.
 
-> Fuente: Ficha de clasificación de especies, 12.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Población
 
 No hay información sobre el tamaño ni la estructura de la población.
 
-> Fuente: Ficha de clasificación de especies, 12.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Amenazas
 
 La explotación para leña y el aumento de la frecuencia de incendios en una matriz de matorral continua. Se colecta mucho con fines ceremoniales (Trivelli y Valdivia 2009) y se usa para sahumar al ganado y en ceremonias (Villagrán y Castro 2004).
-
-> Fuente: Ficha de clasificación de especies, 12.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Usos
 

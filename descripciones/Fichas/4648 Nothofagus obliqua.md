@@ -8,15 +8,11 @@ Su madera es de buena calidad y similar a la de otras especies del género, con 
 
 Hasta fines del siglo XX, *Nothofagus macrocarpa* se consideró una subespecie de *N. obliqua* (Mirb.) Oerst. Las diferencias morfológicas halladas por Vásquez y Rodríguez (1999) permitieron distinguir ambos taxones, de modo que el nombre definitivo es *Nothofagus macrocarpa*.
 
-> Fuente: Ficha de clasificación de especies, 16.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Hábitat
 
 Hoy sus formaciones boscosas están en las cumbres de los cerros, en zonas aisladas entre sí donde el microclima permite su supervivencia (Pacheco et al. 2010). Se distribuye en pequeños sectores, sobre todo con exposición sur y microclimas más húmedos y fríos, que evitan la insolación y las altas tasas de evapotranspiración; aprovecha el efecto de la altitud sobre la temperatura y ocupa sectores donde suele haber precipitación nival (Ormazábal y Benoit 1987, Gajardo 2004, Morales 2010).
 
 El Catastro de Bosque Nativo de CONAF (2013) en ambas regiones considera una superficie de ocupación de 10.536 ha, con poblaciones del cerro El Roble (la más septentrional), Altos de Cantillana y la Reserva Nacional Roblería del Cobre de Loncha (la más austral). El plan de manejo del Parque Nacional La Campana (2012) considera una superficie de 277 ha. Con ambas cifras se estima un área de ocupación de 108,13 km².
-
-> Fuente: Ficha de clasificación de especies, 16.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Distribución
 
@@ -25,8 +21,6 @@ Especie endémica que marca el límite más septentrional del género en Améric
 Entre los pisos vegetacionales, solo se encuentra en el "bosque caducifolio mediterráneo costero de *Nothofagus macrocarpa* y *Ribes punctatum*", representado por la misma especie y con una superficie de 973 km² (Luebert y Pliscoff 2006).
 
 Según datos de GBIF (2018), se ha detectado sobre todo en el cerro El Roble (coordenadas aproximadas: 35,606° S, 71,070° O; 32,982° S, 71,021° O; 32,99° S, 71,005° O; 32,990° S, 71,005° O) y en el Parque Nacional La Campana (32,971° S, 71,118° O). La extensión de presencia es de unos 3.670 km². Los registros provienen del herbario E (Royal Botanic Garden Edinburgh), del Australia's Virtual Herbarium (CANB) y de GBIF.
-
-> Fuente: Ficha de clasificación de especies, 16.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Población
 

@@ -8,25 +8,17 @@ Hierba perenne muy vigorosa, de hasta 1,1 m de alto. Las hojas son lineares a la
 
 El taxón es muy variable en el tamaño de la planta, de las hojas y de las flores, y también en el diseño de estas últimas: el ancho de los tépalos externos cambia y el ápice va de levemente a muy escotado. Los tépalos internos superiores son erectos y sobrepasan claramente a los demás (Muñoz y Moreira 2003).
 
-> Fuente: Ficha de clasificación de especies, 10.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Hábitat
 
 Crece en cerros, quebradas y llanos soleados (Muñoz y Moreira 2003). El área de ocupación en Chile es de 548 km².
-
-> Fuente: Ficha de clasificación de especies, 10.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Distribución
 
 Su distribución es amplia: desde el cerro Pan de Azúcar, al sur de Coquimbo, hasta la cuesta Lo Prado, en la Región Metropolitana, en la costa y el interior, de 0 a 400 m de altitud (Muñoz y Moreira 2003). Se encuentra en las regiones de Coquimbo, Valparaíso y Metropolitana, y es nativa solo de Chile. La extensión de la presencia en Chile es de 1.6112,2 km².
 
-> Fuente: Ficha de clasificación de especies, 10.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Amenazas
 
 Pérdida y degradación del hábitat por causa humana, debido al rápido cambio de uso del suelo hacia zonas agrícolas en las regiones de Valparaíso y Metropolitana (Schulz et al. 2010).
-
-> Fuente: Ficha de clasificación de especies, 10.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Usos
 

@@ -8,8 +8,6 @@ Las plantas suelen ramificarse lateral y basalmente y a veces forman montículos
 
 La circunscripción actual de la especie (Walter & Guerrero 2022), con tres subespecies, se funda en que *Copiapoa gigantea* (= *haseltoniana*) es una entidad evolutivamente aislada de las subespecies «cinerea», «columna-alba» y «krainziana», según las secuencias de tres marcadores de ADN cloroplastidial (rpl32-trnL, trnH-psbA, ycf1) de 39 taxones de *Copiapoa* (Larridon et al. 2015). Además, el genotipado de 68 individuos con cinco loci microsatélites, del área de distribución conocida de la subsección *cinerei*, respalda la existencia de tres taxones infraespecíficos en *C. cinerea* (Larridon et al. 2018).
 
-> Fuente: Ficha de clasificación de especies, 19.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Hábitat
 
 Puede llegar cerca del mar, pero sus poblaciones más abundantes están en el interior, donde crece sobre los 950 msnm. Se estima un área de ocupación (AOO) de 240 km2.
@@ -18,21 +16,15 @@ Todas las subespecies ocupan cerros, sobre todo laderas de exposición norte. *C
 
 El área de ocupación de *C. cinerea* subsp. *cinerea* se estima en 48 km2. La subespecie con mayor área es *C. cinerea* subsp. *columna-alba* (AOO: 168 km2), y la menor, *C. cinerea* subsp. *krainziana*, con 16 km2.
 
-> Fuente: Ficha de clasificación de especies, 19.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Distribución
 
 *Copiapoa cinerea* se distribuye en las regiones de Antofagasta y Atacama, desde el norte de Taltal hasta el Parque Nacional Pan de Azúcar, con una extensión de la presencia de 1577 km2. Su distribución es fragmentada y se divide en tres subespecies separadas geográficamente: dos con poblaciones fragmentadas (subsp. *cinerea* y subsp. *columna-alba*) y una microendémica (subsp. *krainziana*). Algunos límites entre subespecies pueden solaparse y producir híbridos (Schulz & Kapitany 1996, Schulz 2006, Larridon et al. 2018).
-
-> Fuente: Ficha de clasificación de especies, 19.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Población
 
 ### Tamaño y estructura poblacional
 
 Entre Taltal y el P.N. Pan de Azúcar, *C. cinerea* cubre una zona importante y suele ser la cactácea dominante en las comunidades vegetales de los hábitats costeros. Resiste muy bien la falta de precipitaciones gracias a numerosas adaptaciones que optimizan su fotosíntesis (Ehleringer et al. 1980, 1998, Nobel 1981) y a su capacidad de captar agua del suelo (Gulmon et al. 1979); probablemente muchos de esos rasgos funcionales los comparte con el resto de las *Copiapoa*, menos estudiadas. Además, es una de las cactáceas más eficientes para captar agua de rocío (Malik et al. 2015), lo que favorece su supervivencia en los oasis de neblina, donde la «camanchaca» permite el desarrollo de la vegetación (Schulz et al. 2012). Sin embargo, podría ser muy sensible a los cambios en la nubosidad, que en las últimas décadas ha tendido a disminuir, igual que las precipitaciones (Schulz et al. 2012). El estado poblacional de las subespecies es heterogéneo: la respuesta depende de sus adaptaciones al estrés hídrico y de la nubosidad de cada hábitat, determinada por la complejidad topográfica. Por ejemplo, en el Cerro Perales *C. cinerea* subsp. *cinerea* crece con vigor porque está a más de 900 msnm y cerca del mar, lo que favorece la producción e intercepción de neblina (Schulz 2006, Hernández & Tapia 2019).
-
-> Fuente: Ficha de clasificación de especies, 19.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Amenazas
 

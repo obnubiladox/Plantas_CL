@@ -6,13 +6,9 @@ Subarbusto perenne y endémico, de hasta 70 cm, con los tallos principales ralam
 
 Las flores marginales son pocas (hasta 4, algunas ya desprendidas) y glandulosas; la lígula también tiene algunas glándulas pedunculadas por dentro. La corola mide en total 6,2–6,7 mm, con tubo de 2,2 × 0,25 mm algo expandido abajo y lígula tridentada, extendida en horizontal y anchamente oval, de 4–4,5 × 2,8 mm. El pistilo mide 3 mm, 1,8 mm hasta su ramificación, con el codo del estigma plano y obtuso sobre dos estrías de papilas cortas, y papilas algo más largas en la punta. Los aquenios son prismáticos, largos, en forma de maza algo curvada, claramente cuadrados, algo comprimidos lateralmente y rectangulares en corte, de 2,2–2,4 mm de largo y 0,4–0,6 mm de ancho arriba, coronados por una copita afinada hacia abajo, negra, con robustos nervios marginales y papilas claras dispersas. Las flores centrales llegan a 20, con corola de 3–3,5 mm, tubo de 1,5 mm de largo y 0,35–0,5 mm de diámetro que se ensancha de repente en un borde acampanado de 0,8 mm, 4 puntas triangulares de 0,7–0,8 × 0,5–0,6 mm de bordes engrosados, y glándulas, sobre todo en el tubo. El androceo mide 3 mm, con anteras de 1,5 mm cortamente sagitiformes en la base. Los pistilos miden 3,5–3,7 mm y sus codos 1–1,2 mm; los dos estigmas no llegan a la punta, que es cónica y con pelos cada vez más cortos hacia el extremo. Los aquenios son similares a los marginales, pero casi derechos y a veces mayores (2,3–2,7 mm), con escasas papilas hialinas; por su aspecto también son fértiles. Falta el papus, salvo que se considere como tal el pequeño borde donde se suelta la corola (Boletín del Museo Nacional de Historia Natural n.º 24).
 
-> Fuente: Ficha de clasificación de especies, 13.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Distribución
 
 Isla San Ambrosio (islas Desventuradas), de 2,2 km², Región de Valparaíso, Chile.
-
-> Fuente: Ficha de clasificación de especies, 13.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Amenazas
 

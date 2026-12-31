@@ -10,27 +10,19 @@ Parece que no brota todos los años, sobre todo si llueve poco. Las primeras llu
 
 No tiene subespecies ni variedades.
 
-> Fuente: Ficha de clasificación de especies, 6.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Hábitat
 
 Vive en planicies altas y laderas sur o suroeste, junto a los cordones que separan quebradas costeras. Aunque aparece bajo pino y eucalipto, nunca se ha visto bajo bosque nativo. Probablemente colonice plantaciones de más de 20 años porque allí abundan los hongos micorrícicos; en las nuevas no se ha visto. Como una orquídea tarda al menos 7 años en florecer en la naturaleza, las plantas bajo pino siempre están en bosques antiguos de más de 20–25 años, incluso en los cercanos a su desmoronamiento. Las áreas de ocupación son: laderas y cordones con matorral bajo al sur del camino La Pólvora y al oeste de la cuesta Balmaceda, 0,12 km²; Reserva Nacional Lago Peñuelas (sector de la encerrada La Engorda), 0,0015 km²; cerro Mauco, ladera sur desde la cima hasta 550–600 m (simpátrica con *C. gavilu*), 0,21 km²; Jardín Botánico Nacional, sector Fauna (lote C; descubierta en noviembre de 2008), 0,0002 km²; Algarrobo, parcela del Dr. Franz Baehr, 0,0009 km²; y una plantación de pinos del proyecto inmobiliario Curauma, población rescatada por el avance de la urbanización, cuyas plantas no sobrevivieron al choque del trasplante, 0,00075 km². El área de ocupación total estimada es de 0,33335 km².
 
-> Fuente: Ficha de clasificación de especies, 6.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Distribución
 
 Endémica de Chile. Se conocen 6 poblaciones, las ya mencionadas. La extensión de presencia estimada es de 332 km².
-
-> Fuente: Ficha de clasificación de especies, 6.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Población
 
 Los conteos de maduros son 15 al sur del camino La Pólvora, 5 en Lago Peñuelas, 20 en el cerro Mauco, 17 en el Jardín Botánico, 42 en Algarrobo y 25 en la plantación de Curauma (que no sobrevivieron). No hay datos de juveniles. No todos brotan cada año, porque la especie tiene una latencia bianual que además depende de la lluvia del invierno previo; florecen en noviembre y diciembre. En la parcela del Dr. Baehr, de 42 matas vistas en un año lluvioso, solo 20–25 brotaron el año siguiente, de mucha menor precipitación.
 
 Biológicamente, las poblaciones se mantienen estables, pero las que crecen bajo plantaciones de pino y eucalipto corren grave riesgo por la explotación forestal y el desarrollo inmobiliario (muchas plantaciones de pino de Placilla, en el interior de Valparaíso, pasan de uso forestal a inmobiliario). En 2002 y 2003 se hallaron individuos bajo eucaliptos y pinos del proyecto Curauma, entre la calle Cardenal Samoré y el tranque La Luz, pero hoy hay allí nuevos conjuntos habitacionales y es probable que se hayan destruido.
-
-> Fuente: Ficha de clasificación de especies, 6.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Amenazas
 

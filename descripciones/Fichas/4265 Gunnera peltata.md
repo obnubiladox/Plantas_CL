@@ -6,25 +6,17 @@ Especie endémica de la isla Robinson Crusoe (Marticorena et al. 1998). Hierba p
 
 *G. bracteata* y *G. peltata* evolucionaron de un ancestro común, posiblemente *G. chilensis* (= *G. tinctoria*), y se hibridan con facilidad en Villagra, pues en *Gunnera* la protandria y la polinización por el viento favorecen el cruzamiento (Pacheco et al. 1991), lo que concuerda con estudios de flavonoides (Pacheco et al. 1993) y de secuencias ITS (Wanntorp et al. 2002). Su micorrización llega a 100 % con intensidad de 39 % (Álvarez 1995). Se propaga fácilmente por semillas: germina 80 %, también en alta humedad (Ricci 2003).
 
-> Fuente: Ficha de clasificación de especies, 5.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Hábitat
 
 Crece entre 100 y 400 m, sobre todo en la quebrada de Villagra y al pie de El Yunque, en valles húmedos y en los lugares de mayor humedad (Johow 1896, Skottsberg 1922, 1952; Ricci, obs. pers.). Se estima un área de ocupación de 10 km².
-
-> Fuente: Ficha de clasificación de especies, 5.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Distribución
 
 Desde el sector de Puerto Francés hasta el cerro Tres Puntas (Johow 1896, Skottsberg 1922, 1952). La extensión de presencia es menor a 25 km².
 
-> Fuente: Ficha de clasificación de especies, 5.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Población
 
 Hay más de 2.000 individuos, abundantes sobre todo en Villagra, donde cubren grandes extensiones junto con helechos arborescentes; en algunas quebradas húmedas las cubren por completo junto con juncáceas. Se observa profusa regeneración natural, por rizomas y por semillas (Ricci 2006; obs. pers.). No hay estudios cuantitativos de tendencias.
-
-> Fuente: Ficha de clasificación de especies, 5.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Amenazas
 

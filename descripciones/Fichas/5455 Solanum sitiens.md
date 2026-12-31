@@ -4,25 +4,17 @@
 
 *Solanum sitiens* es una solanácea muy emparentada con *S. lycopersicoides* y, en menor grado, con los tomates (*Lycopersicon* o *Solanum* sección *Lycopersicon*). Es una de las pocas plantas perennes con flores del desierto de Atacama. Sus frutos alimentan a ratones, que a su vez son alimento de zorros y otros depredadores, y sus flores aportan polen a abejas nativas. Es endémica del norte de Chile (Antofagasta).
 
-> Fuente: Ficha de clasificación de especies, Ministerio del Medio Ambiente
-
 ## Hábitat
 
 Es xerófita y habita algunas de las zonas más secas del desierto de Atacama, sobre todo en una cadena menor de los Andes, la cordillera de Domeyko, a unos 2.600–3.000 m.
-
-> Fuente: Ficha de clasificación de especies, Ministerio del Medio Ambiente
 
 ## Distribución
 
 Crece en el desierto de Atacama, con un rango de elevación muy estrecho (2.500–3.000 m), principalmente en la cordillera de Domeyko. Sus poblaciones se extienden desde Chuquicamata, en el norte, hasta la mina La Escondida, en el sur. Entre los sitios de colecta están la quebrada de Paqui, pampa Carbonatera, estación Cere, El Crucero, Chuquicamata, mina La Exótica, aguada Limón Verde, cerro Quimal, Caracoles, mina San Juan y mina La Escondida, a 2.590–3.100 m, entre 22,15° y 24,21° S.
 
-> Fuente: Ficha de clasificación de especies, Ministerio del Medio Ambiente
-
 ## Población
 
 Se conocen unos 12 sitios de colecta, de 20 a 100 plantas cada uno, que corresponden a no más de 5 localidades o poblaciones. Están en una zona de intensa actividad minera. Se estima que quedan entre 250 y 500 plantas en la naturaleza.
-
-> Fuente: Ficha de clasificación de especies, Ministerio del Medio Ambiente
 
 ## Amenazas
 

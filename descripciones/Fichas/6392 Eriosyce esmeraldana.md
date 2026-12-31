@@ -6,25 +6,17 @@ Cacto geófito, por lo general muy ramificado desde las areolas más externas, c
 
 El género tiene representantes en Chile, Argentina y Perú (Hunt et al. 2006). *E. esmeraldana* pertenece al subgénero *Thelocephala*.
 
-> Fuente: Ficha de clasificación de especies, 5.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Hábitat
 
 Vive cerca del litoral, en terrazas de suelo bien drenado, entre 50 y 180 m. Según Luebert y Pliscoff (2006), está en el bioclima Mediterráneo Hiperdesértico, en los matorrales desérticos costeros de *Euphorbia lactiflua* y *Eulychnia saint-pieana* y de *Gypothamnium pinifolium* y *Heliotropium pycnophyllum*. Se estima un área de ocupación de 47 km².
-
-> Fuente: Ficha de clasificación de especies, 5.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Distribución
 
 Muy acotada: endémica de Antofagasta y del extremo norte de Atacama, desde la quebrada Guanillos (25°53' S, 70°39' O) hasta Las Lomitas, en el Parque Nacional Pan de Azúcar (26°00' S, 70°36' O). Por los datos se asume que está en solo dos localidades. La extensión de presencia, con polígono mínimo y sin la superficie marina, es de 56 km².
 
-> Fuente: Ficha de clasificación de especies, 5.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Población
 
 No hay antecedentes de estructura ni de tendencia poblacional.
-
-> Fuente: Ficha de clasificación de especies, 5.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Amenazas
 

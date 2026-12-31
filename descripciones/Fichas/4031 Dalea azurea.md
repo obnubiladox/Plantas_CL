@@ -4,19 +4,13 @@
 
 Vive en quebradas del área de Paposo, gracias a la neblina costera.
 
-> Fuente: Ficha de clasificación de especies, Ministerio del Medio Ambiente
-
 ## Distribución
 
 Existe solo en una quebrada de la zona de Paposo, en Antofagasta.
 
-> Fuente: Ficha de clasificación de especies, Ministerio del Medio Ambiente
-
 ## Población
 
 Por naturaleza cuenta con pocos individuos, en una única localidad.
-
-> Fuente: Ficha de clasificación de especies, Ministerio del Medio Ambiente
 
 ## Amenazas
 

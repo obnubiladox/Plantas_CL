@@ -8,8 +8,6 @@ Las plantas son solitarias o algo ramificadas (Hoffmann & Walter 2004). Los tall
 
 Dos taxones (*C. australis* y *C. longispina*) se separaron del complejo *C. humilis* por su alta diferenciación genética, morfológica y geográfica (Larridon et al. 2015, Walter & Guerrero 2022).
 
-> Fuente: Ficha de clasificación de especies, 19.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Hábitat
 
 *Copiapoa humilis* ocupa laderas y quebradas secas, principalmente dentro de la franja de neblina de la cordillera de la costa. Suele hallarse en grietas, donde se protege de los herbívoros y donde ocurren escurrimientos esporádicos de agua en días de neblina muy densa (Schulz 2006). Al ser pequeña, blanda y voluble, cabe en grietas muy angostas. La mayoría de las subespecies comparte esos rasgos, pero sus hábitats difieren mucho en aridez. Se estima un área de ocupación (AOO) de la especie de 72 km2.
@@ -22,8 +20,6 @@ El hábitat de *C. humilis* subsp. *tenuissima*, como el de la subsp. *tocopilla
 
 *C. humilis* subsp. *tocopillana* crece en el Matorral desértico tropical costero de *Ephedra breana* y *Eulychnia iquiquensis* (Luebert & Pliscoff 2017). El área de ocupación menor (8 km2) corresponde a la subsp. *tenuissima*; la mayor (36 km2), a la subsp. *humilis*; y las subespecies *tocopillana* y *variispinata* ocupan 12 km2 cada una.
 
-> Fuente: Ficha de clasificación de especies, 19.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Distribución
 
 *Copiapoa humilis* es endémica de la región de Antofagasta y se distribuye en poblaciones muy fragmentadas, en una angosta franja de la cordillera de la costa, desde Tocopilla hasta unos kilómetros al sur de la Quebrada Paposo. Su extensión de la presencia es de 3.851 km2.
@@ -35,8 +31,6 @@ La subsp. *tenuissima* es un microendemismo de la parte alta de la Quebrada Boti
 La subsp. *tocopillana* vive únicamente entre Tocopilla y los cerros situados al este de Mejillones, en la parte más alta de la franja de neblina, de 500 a 1000 msnm (Guerrero, observación personal). Su extensión de la presencia es de 12 km2.
 
 La subsp. *variispinata* tiene, según investigaciones de campo, una distribución algo mayor a la conocida (Schulz 2006): se extiende por la costa desde la quebrada Miguel Díaz, al norte, hasta unos 15 kilómetros lineales al sur, y sus plantas crecen desde 100 m hasta casi 1000 msnm (cima del cerro Izcuña). Debido a la extrema aridez, es la única *Copiapoa* presente justo al sur del valle de Izcuña. Su extensión de la presencia es de 12 km2.
-
-> Fuente: Ficha de clasificación de especies, 19.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Población
 
@@ -53,8 +47,6 @@ La subsp. *tenuissima* tiene tendencia negativa, con fuerte impacto del cambio c
 La subsp. *tocopillana* es el taxón más golpeado por el drástico deterioro del hábitat a causa de la hiperaridez (Schulz 2006, Schulz et al. 2012). Sus poblaciones tienen pocos individuos y las plántulas son extremadamente escasas. Los individuos muertos representan al menos el 70% del total (Guerrero, observación personal), y por esa mortalidad los individuos maduros han disminuido notablemente en todas las poblaciones. Se prevén extinciones locales en el futuro cercano, que reducirán la extensión de la presencia, el área de ocupación y el número de subpoblaciones.
 
 La subsp. *variispinata* tiene una tendencia negativa por la pérdida de individuos maduros y el deterioro del hábitat por sequía. En las zonas bajas hay muchas plantas muertas y el estado de las vivas orientadas al norte y al oeste es muy malo (Schulz 2006); las que crecen a la sombra y a mayor altura están en mejor estado (Schulz 2006). En las colinas secas sobre el valle de Izcuña, *C. humilis* subsp. *variispinata* y *C. solaris* son las únicas plantas perennes que aún sobreviven a la sequía.
-
-> Fuente: Ficha de clasificación de especies, 19.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Amenazas
 

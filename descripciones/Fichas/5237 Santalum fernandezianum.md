@@ -4,19 +4,13 @@
 
 Es probable que creciera tanto en sitios accesibles como en laderas abruptas del archipiélago de Juan Fernández.
 
-> Fuente: Ficha de clasificación de especies, Ministerio del Medio Ambiente
-
 ## Distribución
 
 Este sándalo era exclusivo de Juan Fernández, en el Pacífico sur, a 360 millas náuticas de Chile central.
 
-> Fuente: Ficha de clasificación de especies, Ministerio del Medio Ambiente
-
 ## Población
 
 El último ejemplar documentado data de 1908 y estaba en Puerto Inglés, en Robinson Crusoe; se supone que desapareció entre 1910 y 1916.
-
-> Fuente: Ficha de clasificación de especies, Ministerio del Medio Ambiente
 
 ## Amenazas
 

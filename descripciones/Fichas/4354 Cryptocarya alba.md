@@ -16,13 +16,9 @@ Plantas pequeñas de aspecto arrepollado, muy hundidas en el suelo y por lo gene
 
 Caracteres diagnósticos del género *Costesia* (Fife 1980): hoja espatulada, ápice del filidio obtuso, células superiores oblongas, paredes celulares onduladas, costa que termina en el ápice y yemas ausentes.
 
-> Fuente: Ficha de clasificación de especies, 12.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Hábitat
 
 El musgo de Costes habita en céspedes compactos sobre suelos rocosos asociados a bosques esclerófilos, y entre afloramientos rocosos en laderas de alta exposición solar, junto a gramíneas exóticas.
-
-> Fuente: Ficha de clasificación de especies, 12.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Distribución
 
@@ -31,8 +27,6 @@ El género *Costesia* es endémico de Chile central y se distribuye entre las re
 Larraín et al. (2009) la califican de "extremadamente escasa y con un área de distribución muy reducida, regiones IV, V y VI", aunque "relativamente común en el Parque Nacional La Campana y sus alrededores, pero muy escasa en el resto de las localidades". Meses después, Cuvertino et al. (2009) incluyeron la Región Metropolitana, con colectas en la quebrada de la Plata, en la Rinconada de Maipú, sitio de estudio de la Facultad de Agronomía de la Universidad de Chile, donde Ardiles y Medina colectaron los primeros ejemplares. Cuvertino et al. (2011) mencionan colectas en otra localidad metropolitana, la reserva privada Altos del Cantillana, en el límite sur de la región con O'Higgins. Ardiles y Peñaloza (2012) hallaron nuevas poblaciones en cerros urbanos de Santiago, como el cerro Chena (San Bernardo) y el cerro Blanco (Recoleta), y proponen esos cerros como refugio de la flora no vascular endémica del mediterráneo sudamericano. Las colectas más recientes son las de Osorio-Zúñiga en Zapallar (costa de Valparaíso) y en Gultro, embalse Coligüe (O'Higgins).
 
 En 2009 se estimó la extensión de presencia en menos de 20.000 km², cifra claramente superada por los nuevos antecedentes. Está en Coquimbo, Valparaíso, la Región Metropolitana y O'Higgins, y solo en Chile.
-
-> Fuente: Ficha de clasificación de especies, 12.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Población
 
@@ -45,3 +39,11 @@ Con el mayor esfuerzo de muestreo en la Región Metropolitana se han registrado 
 Los tamaños poblacionales aún no se han cuantificado en todas las localidades; solo hay datos preliminares de abundancia de los cerros Chena y Blanco, visitados en 2014. Al hallar un punto con gametofitos se marcó una referencia central y se trazó alrededor una parcela de 225 m² (15 × 15 m) dividida en cuatro cuadrantes; luego se buscaron más gametofitos y se marcaron los nuevos puntos y las distancias entre ellos. En el cerro Chena se hallaron 4 comunidades de no más de 5 cm de diámetro, separadas por al menos 5 m, sin esporofitos. En el cerro Blanco se cuantificaron dos parcelas: en la primera, 2 comunidades de 3–5 cm, con esporofitos en una y desecadas sin esporofitos en la otra; en la segunda, comunidades de 5–10 cm a no más de 10 cm entre sí. Con la serie de registros nuevos de 2011 a 2014, la tendencia general es al aumento de su área de extensión: en 2009 se la propuso como Vulnerable (VU B1a + B1b(i,ii,iii,iv) + B1c(ii)) con solo 5 localidades conocidas, que hoy llegan a 14.
 
 > Fuente: Ficha de clasificación de especies, 12.º proceso RCE, Ministerio del Medio Ambiente
+
+## Otra descripción
+
+Árbol siempreverde de hasta 15 m; ramillas jóvenes pubescentes y adultas sin pelos. Hojas persistentes, coriáceas, sin pelos, opuesto-decusadas, de pecíolo muy corto, simples, aovadas a oblongas, de hasta 5 (8) cm, glaucas por debajo. Flores amarillo verdosas poco vistosas, en racimos, con 6 tépalos parecidos a sépalos y ovario ínfero. El fruto es una baya rosada, roja o blanca.
+
+Endémica del matorral y bosque esclerófilo, en las cordilleras y el valle central entre las regiones de Coquimbo y de La Araucanía. Abundante; con Lithraea caustica (litre), Peumus boldus (boldo) y Beilschmiedia miersii (belloto del norte), es uno de los árboles dominantes del bosque esclerófilo de Chile central.
+
+> Fuente: Niemeyer y Teillier, *Aromas de la flora nativa de Chile* (2007)

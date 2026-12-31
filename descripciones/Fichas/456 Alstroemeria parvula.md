@@ -14,15 +14,11 @@ Hierba perenne de 6-12 cm de altura (hasta 15 cm). Sus hojas basales son linear-
 
 La floración ocurre de diciembre a enero y los frutos se forman desde fines de enero hasta febrero (Madrid 2019). Las semillas se dispersan por gravedad una vez que las cápsulas se abren, lo que explicaría que las poblaciones ocupen áreas reducidas, de menos de 1 km2 (Madrid 2019).
 
-> Fuente: Ficha de clasificación de especies, 18.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Hábitat
 
 ### Preferencias de hábitat
 
 La especie crece en el piso vegetacional «Matorral bajo mediterráneo andino de Chuquiraga oppositifolia y Nardophyllum lanatum» (Luebert & Pliscoff 2017), que ocupa las partes altas de los faldeos andinos, del sur de Coquimbo a la Región de O'Higgins (Luebert & Pliscoff 2017). A partir de las 7 localidades donde se ha registrado, se calcula un área de ocupación efectiva (AOO) de 28 km2, sobre una celda de 4 km2, conforme a los criterios de la UICN versión 3.1 vigentes en Chile (UICN 2012).
-
-> Fuente: Ficha de clasificación de especies, 18.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Distribución
 
@@ -31,8 +27,6 @@ Su distribución es restringida: se extiende entre las regiones de Valparaíso y
 ### Distribución geográfica (extensión de la presencia)
 
 La especie se reparte de manera disyunta entre la cordillera de los Andes y la costa, en las regiones de Valparaíso y Metropolitana. Landbeck registró una población en 1863 en Cuncumén, Región de Coquimbo, pero esa localidad no está georreferenciada y en más de 150 años no se ha vuelto a recolectar material de herbario en el área, por lo que se considera extinta en la Región de Coquimbo. La mayor parte de las colectas de herbario proviene del tramo entre Portillo y Valle Juncal, en Los Andes (Región de Valparaíso).
-
-> Fuente: Ficha de clasificación de especies, 18.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Población
 
@@ -43,8 +37,6 @@ Se conocen 10 registros en 7 localidades, sin contar Cuncumén, donde la especie
 ### Tendencias poblacionales actuales
 
 Se informó que entre 2019 y 2020 se destruyó parte del hábitat y de la población en La Yesera (Valle Juncal, Los Andes) debido a la apertura de caminos de sondaje minero cerca del límite del Parque Andino Juncal (A. Cádiz-Véliz, obs. pers.). La población del Cerro Tabaco sufrió en 2016 un incendio que alcanzó al 75% del Santuario de la Naturaleza Serranía del Ciprés (Madrid et al. 2019). La población de Cuncumén, registrada hace más de 150 años, se da por extinta ante la falta de material de herbario reciente de esa zona. Todo ello indica un deterioro de la calidad del hábitat y una merma en el número de individuos, localidades y subpoblaciones.
-
-> Fuente: Ficha de clasificación de especies, 18.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Amenazas
 

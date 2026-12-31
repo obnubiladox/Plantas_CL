@@ -14,15 +14,11 @@ Planta herbácea bulbosa. El bulbo mide de 1 a 1,8 cm de largo por 0,5 a 1,8 cm 
 
 Florece de julio a septiembre (Escobar 2012).
 
-> Fuente: Ficha de clasificación de especies, 18.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Hábitat
 
 Habita únicamente en relictos de bosque esclerófilo de la Cordillera de la Costa, en lugares húmedos próximos a riachuelos, bajo el dosel de *Cryptocarya alba* y *Peumus boldus* que define el «Bosque esclerófilo mediterráneo costero de *Cryptocarya alba*-*Peumus boldus*» (Luebert & Pliscoff 2017). Comparte el sitio con *Loasa triloba*, *Cissarobryon elegans*, *Adiantum gertrudis*, *A. chilense* var. *scabrum* Kaulf, *A. excisum*, *A. sulphureum*, *Olsynium junceum*, *Colliguaja odorifera*, *Chusquea* sp., *Pasithea coerulea*, *Dioscorea* spp. y *Gilliesia graminea* (Ravenna 2000, Muñoz-Schick 2003, Muñoz-Sáez et al. 2015, Escobar 2012).
 
 El área de ocupación en Chile se estima en 2.175 km2, a partir de los registros de herbario.
-
-> Fuente: Ficha de clasificación de especies, 18.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Población
 
@@ -33,8 +29,6 @@ Forma poblaciones disyuntas, muy localizadas y separadas por áreas intervenidas
 ### Tendencias poblacionales actuales
 
 En la población del cerro Lonquén, Región Metropolitana, se detectó entre 2011 y 2015 una caída del número de individuos de más de 50% (Muñoz-Sáez et al. 2015). Se estima además una reducción del hábitat, porque el área sufre tala, incendios forestales, grandes incendios y el avance de la frontera agrícola y urbana (Quintanilla 2011, Muñoz-Sáez et al. 2015, Luebert & Pliscoff 2017).
-
-> Fuente: Ficha de clasificación de especies, 18.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Amenazas
 

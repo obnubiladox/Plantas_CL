@@ -26,8 +26,6 @@ Su tamaño poblacional se ha reducido históricamente por factores humanos y nat
 
 La explotación se remonta a la época colonial, cuando se fueron agotando los palmares cercanos a pueblos y ciudades, por su uso intenso en miel de palma y en consumo popular y gastronomía del coquito. Según Benjamín Vicuña Mackenna, habría comenzado a mediados del siglo XVIII por la expulsión de los jesuitas, dueños de tierras con grandes palmares que ellos mismos replantaban. La comunidad de Palmas de Tapihue relata que en una época se aprovechó la palma para hacer miel y que por eso se arrasó con al menos la mitad de las palmas que existían (Flores 2012).
 
-> Fuente: Ficha de clasificación de especies, 16.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Hábitat
 
 Los límites poblacionales de la especie son difusos, pues hoy habita solo en subpoblaciones muy fragmentadas. Algunos autores la distribuyen entre el límite sur de la Región de Coquimbo y la Región del Maule, aunque hay individuos aislados en otros sectores, sobre todo en La Serena y en el interior de Los Vilos, que podrían ser poblaciones antiguas a punto de desaparecer.
@@ -40,8 +38,6 @@ Puede adaptarse a diversas situaciones ambientales en su rango, pero se ha repor
 
 Donoso (1982) la ubica en los "bosques de tierras altas y de media altitud, de quillay-litre y peumo-litre". Gajardo (1994) indica que no conforma una formación vegetacional sino que participa en una comunidad asociada a otras, por lo que la clasifica en la "formación vegetacional bosque esclerófilo costero", con *Jubaea chilensis*–*Lithraea caustica* como su comunidad más típica. Luebert y Pliscoff (2017) incluyen los bosques esclerófilos y espinosos con presencia de la palma en distintos pisos, sobre todo en el "Bosque esclerófilo mediterráneo costero de *Cryptocarya alba* y *Peumus boldus*" y en el "Bosque esclerófilo mediterráneo costero de *Lithraea caustica* y *Cryptocarya alba*" (Díaz 2009).
 
-> Fuente: Ficha de clasificación de especies, 16.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Distribución
 
 La palma chilena es endémica de la zona mediterránea de Chile, crece solo en Chile central y es la única especie de su género (monotípica). Su distribución geográfica ha sido discutida por la existencia de muchos individuos plantados, pero hay consenso en que su área ha disminuido progresivamente por la alteración y fragmentación del hábitat, que junto a otras amenazas ha causado un retroceso espacial significativo (CONAF 2017b).
@@ -49,8 +45,6 @@ La palma chilena es endémica de la zona mediterránea de Chile, crece solo en C
 Se distribuye dentro de la formación de bosques esclerófilos mediterráneos de Chile (32°45' a 37°30' S), en unos 850 km (Quintanilla y Morales 2013), y hoy entre las regiones de Coquimbo y del Maule. Tres de los relictos más significativos están a menos de 150 km de Santiago: Ocoa y Siete Hermanas (Región de Valparaíso) y Cocalán (Región de O'Higgins).
 
 González et al. (2017) consignan el límite norte natural en La Serena (29°54' S, 71°15' O), aunque algunos autores consideran introducidos o plantados a esos individuos. Por su baja densidad (menos de 5), la distancia a las poblaciones más numerosas (más de 200 km) y su inserción en un ambiente urbano, se consideran discontinuidades o disyunciones (UICN 2012). El límite norte considerando poblaciones más numerosas (más de 10 individuos) correspondería a Monte Aranda, Culimo y El Naranjo (32°00' S, 71°11' O), y es el usado para calcular la extensión de presencia; la población más austral es la de Tapihue, Pencahue, en el Maule (35°15' S, 71°47' O) (González et al. 2017). Con los datos más recientes de las poblaciones naturales, la extensión de presencia simulada es de 14.336 km².
-
-> Fuente: Ficha de clasificación de especies, 16.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Población
 
@@ -73,8 +67,6 @@ El aumento de la población humana desde el siglo XIX, la modificación del ambi
 Un estudio de los palmares de la periferia de Valparaíso, en microcuencas del fundo Siete Hermanas (Castillo 2010), halló una población en avanzado desmoronamiento: 92,7 % de los individuos son adultos y 7,3 % juveniles e infantiles, casi insignificante; faltan por completo las poblaciones jóvenes y los adultos están en sectores de alta pendiente, de modo que la dinámica poblacional se interrumpe en la adultez. Esto muestra que las poblaciones fuera de áreas protegidas (como Ocoa, o el recién declarado Santuario de la Naturaleza de Monte Aranda) o de sitios privados de producción (como Cocalán) envejecen bajo fuertes presiones humanas.
 
 Ocoa está protegida hace décadas dentro del PN La Campana, pero datos recientes indican que eso no ha mejorado el palmar. Michea y Valdivia (1987) reportaron una densidad de regeneración de 128 palmas/ha en los sectores más densos; Bravo et al. (2018), con metodologías similares, 63 palmas/ha en 2018, cerca de la mitad en 30 años. Así, aun dentro de un parque nacional siguen presentes las amenazas: extracción y depredación de semillas, herbivoría y baja supervivencia de plántulas. Aunque se han adoptado nuevas medidas, estas amenazas afectan a los palmares de todo el país, como muestran sus estructuras poblacionales.
-
-> Fuente: Ficha de clasificación de especies, 16.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Amenazas
 

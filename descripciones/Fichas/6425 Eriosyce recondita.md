@@ -6,25 +6,17 @@ Cacto que crece a ras de suelo o hundido en la arena, de cuerpo solitario (rara 
 
 El género tiene representantes en Chile, Argentina y Perú (Hunt et al. 2006). *E. recondita* pertenece al subgénero *Horridocactus*.
 
-> Fuente: Ficha de clasificación de especies, 5.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Hábitat
 
 Crece casi en la cima de los cerros que rodean Antofagasta, entre 600 y 900 m (según los autores). Para Luebert y Pliscoff (2006), vive en el bioclima Mediterráneo Hiperdesértico, en el matorral desértico costero de *Heliotropium eremogenum* y *Eulychnia morromorenoensis*. El área de ocupación se estima en 30 km².
-
-> Fuente: Ficha de clasificación de especies, 5.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Distribución
 
 Endémica de Antofagasta. Se conoce solo en 3 localidades de los alrededores de la ciudad (21°21' S, 70°03' O). La extensión de presencia, con polígono mínimo y sin la superficie marina, es de 2 km².
 
-> Fuente: Ficha de clasificación de especies, 5.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Población
 
 Se cree que las subpoblaciones tienen baja densidad (menos de 100 individuos) (H. Walter, com. pers.). Se desconocen las tendencias.
-
-> Fuente: Ficha de clasificación de especies, 5.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Amenazas
 

@@ -4,23 +4,17 @@
 
 Planta trepadora con zarcillos que son erectos en la mitad basal y enrollados en el resto. Las hojas tienen 3 lóbulos lanceolados u oblongo-lanceolados, acuminados y de margen aserrado. Las brácteas son ovadas, rojo purpúreas y de borde aserrado. El hipanto es cilíndrico. Los sépalos, oblongos y de color verdoso a rosado, tienen 2 nervios. Los pétalos son blancos con manchas azules y un solo nervio. La corona lleva filamentos en 2 series, y la externa, filamentosa, es azul y blanca; dentro de ella hay opérculos membranosos. El androginóforo porta 5 estambres, cuyos filamentos forman un tubo unido al ginóforo y quedan libres en el ápice. El ovario es obovado y blanco-tomentoso, con 3 a 4 estilos terminales, cilíndricos o clavados, y estigmas capitados. El fruto es una baya subglobosa, amarilla e indehiscente (Marticorena et al. 2010).
 
-> Fuente: Ficha de clasificación de especies, 19.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Biología
 
 Florece entre julio y noviembre y sus frutos maduran entre febrero y junio (Hechenleitner et al. 2005).
 
 Por su rápido crecimiento, sus flores vistosas y sus frutos decorativos, debería cultivarse mucho más en los jardines costeros de la zona central (Riedemann y Aldunate 2001); Serra et al. (1986) mencionan, de hecho, que es muy solicitada como ornamental. Montenegro (2000) añade que sus frutos son comestibles y se usan como medicinales por sus propiedades balsámicas, y que la planta resiste las heladas. Jørgensen y Vásquez (2009) indican que se cultiva comúnmente entre Colombia y Perú.
 
-> Fuente: Ficha de clasificación de especies, 19.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Hábitat
 
 Suele vivir en áreas con bosques remanentes de tipo esclerófilo con elementos higrófilos, entre los 200 y 700 m s.n.m., donde crecen otras especies amenazadas como *Beilschmiedia miersii*, *Citronella mucronata* y *Myrceugenia correifolia* (Hechenleitner et al. 2005). Serra et al. (1986) establecen que *P. pinnatistipula* se desarrolla en condiciones ambientales muy excepcionales: quebradas con masas boscosas densas de árboles relictuales como *Beilschmiedia miersii* (belloto del norte) y *Aextoxicon punctatum* (olivillo). Según los mismos autores, depende del flujo de agua de la cuenca y de la influencia reguladora del océano, y de manera excepcional crece también en el bosque de neblina de Santa Inés, en el macizo Silla del Gobernador (Región de Coquimbo).
 
 El área de ocupación es de 48 km² y la extensión de presencia, de 1.046 km². Sus poblaciones se agrupan en 4 localidades, de norte a sur: (1) al sur de Los Vilos; (2) las asociadas al sistema de niebla del cerro Santa Inés; (3) las de los bosques de Papudo y Zapallar; y (4) la del cerro Imán.
-
-> Fuente: Ficha de clasificación de especies, 19.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Distribución
 
@@ -30,15 +24,11 @@ Muñoz (1966) la describe como originaria de Chile y Perú, y en Chile presente 
 
 En concreto, es una especie nativa de distribución restringida a quebradas costeras con bosque, entre la Región de Coquimbo (provincia de Choapa) y la de Valparaíso (provincias de Petorca y Valparaíso), en un rango de 200 a 700 m s.n.m. (Hechenleitner et al. 2005).
 
-> Fuente: Ficha de clasificación de especies, 19.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Población
 
 Según Hoffmann (1998) y Teillier et al. (2018), es una especie escasa. No hay registro del tamaño poblacional, la abundancia relativa ni la estructura de la población, pero se conocen pequeñas subpoblaciones en bosques costeros, a veces cercanas a áreas urbanas o sometidas a desarrollo agrícola (Hechenleitner et al. 2005). El comité asume la opinión de los botánicos integrantes de que en general hay pocos individuos (se infieren menos de 10 por registro), por lo que estima de forma conservadora menos de 130 individuos maduros silvestres en Chile.
 
 No hay registros oficiales de tendencias por falta de estudios. Villagrán (2007) señala una mayor abundancia entre los períodos 1971–1972 y 2005–2006 en las quebradas Los Cadillos y Aguas Claras (Zapallar), pero la atribuye a la mayor luminosidad por la apertura del dosel debido a la perturbación humana. Amigo y Flores (2012) la reportan en inventarios florísticos de bosques esclerófilos mediterráneos: en la asociación *Cryptocarya alba* aparece en 3 inventarios, con cobertura "II", "I" y "+", y en la asociación *Aextoxico punctati-Cryptocaryetum albae* en 11 parcelas con el código "+", lo que implica coberturas mínimas y máximas de 1 y 10–25 %.
-
-> Fuente: Ficha de clasificación de especies, 19.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Amenazas
 

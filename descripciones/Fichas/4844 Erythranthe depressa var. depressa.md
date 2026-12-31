@@ -22,8 +22,6 @@ Ambas variedades se reproducen por semillas y de forma vegetativa mediante rizom
 
 En plantas con las hojas en roseta basal u opuestas sobre un tallo corto (entrenudos basales de menos de 1 cm), el cáliz permite separarlas: un diente posterior claramente más largo corresponde a la var. *depressa*, y uno igual o casi igual a los demás, a la var. *ciminum* (Von Bohlen 1995).
 
-> Fuente: Ficha de clasificación de especies, 17.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Hábitat
 
 ### Var. *depressa*
@@ -34,15 +32,11 @@ Se encuentra principalmente en vegas y bordes de arroyos andinos, donde tapiza a
 
 Habita en vegas altoandinas sobre el límite de la vegetación arbórea y solo se ha colectado en la quebrada Chinches, provincia de Copiapó (Región de Atacama) (Von Bohlen 1995, Rodríguez et al. 2018).
 
-> Fuente: Ficha de clasificación de especies, 17.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Población
 
 Según Von Bohlen (1995), la var. *depressa* ocupa extensas áreas de vegas y orillas de arroyos altoandinos; no obstante, en la cordillera de Putaendo (Región de Valparaíso) es poco frecuente y forma pequeños parches (observación personal).
 
 En los últimos 10 años se ha observado una disminución significativa de la extensión de las vegas andinas entre la cordillera del Choapa y Putaendo (F. Moreno, com. pers.). Además, las proyecciones de cambio climático para toda la zona andina de Chile indican una disminución en curso de la vegetación y del recurso hídrico y, por ende, de la calidad y cantidad de hábitat y del número de individuos de las plantas altoandinas (Gottfried et al. 2002, Bradley et al. 2004, Squeo et al. 2006, Luebert y Pliscoff 2012).
-
-> Fuente: Ficha de clasificación de especies, 17.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Amenazas
 
@@ -53,3 +47,11 @@ En los últimos 10 años se ha observado una disminución significativa de la ex
 Arrieros han indicado que, entre la zona de Choapa y Putaendo, varias vegas altoandinas se han secado o se han reducido en los últimos 10 años (F. Moreno, com. pers.).
 
 > Fuente: Ficha de clasificación de especies, 17.º proceso RCE, Ministerio del Medio Ambiente
+
+## Otra descripción
+
+Hierba perenne con rizomas, sin pelos, de tallos breves principalmente horizontales. Hojas en rosetas, pecioladas, alternas, simples, aovadas, aserradas, de 3 a 4 cm. Cimas de hasta 4 flores de hasta 2 cm; cáliz unido en la base, con un sépalo mayor; corola tubular de extremo libre; 4 estambres; ovario súpero.
+
+De los Andes del altiplano y desérticos, en bofedales, vegas y bordes de esteros entre las regiones de Arica y Parinacota y Coquimbo. Frecuente.
+
+> Fuente: Niemeyer y Teillier, *Aromas de la flora nativa de Chile* (2007)

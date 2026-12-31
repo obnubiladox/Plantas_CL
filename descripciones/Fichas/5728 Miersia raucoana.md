@@ -8,25 +8,17 @@ Es una hierba saxícola terrestre de bulbos subglobosos a ovoides de 10–12 × 
 
 *M. raucoana* se distingue de *M. tenuiseta* por no tener apéndices florales o tenerlos minúsculos (frente a 6 filiformes, bífidos y conspicuos), por el tubo estaminal cónico y apenas zigomorfo (frente a urceolado y fuertemente zigomorfo) y por las 3–5 estrías purpúreas de cada tépalo (frente a ninguna o una franja central ancha) (García et al. 2022).
 
-> Fuente: Ficha de clasificación de especies, 20.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Hábitat
 
 Vive en grietas de rocas o en la base de afloramientos rocosos, entre 240 y 540 m, en un matorral arborescente esclerófilo donde abundan *Lithraea caustica*, *Peumus boldus*, *Vachellia caven*, *Retanilla trinervia*, *Chusquea cumingii* y *Leucostele chiloensis*.
-
-> Fuente: Ficha de clasificación de especies, 20.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Distribución
 
 Se registró en una ladera rocosa orientada al este–noreste en la cordillera de la Costa de Rauco (quebrada Guayacán, localidad tipo) y alrededor del tranque La Palmilla, unos 3 km al norte, ambas en la comuna de Rauco (~34,9° S). El área de ocupación de ambas poblaciones no pasa de 1,8 km² (García et al. 2022).
 
-> Fuente: Ficha de clasificación de especies, 20.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Población
 
 No hay estudios poblacionales; con los antecedentes de su publicación se infieren dos poblaciones muy cercanas (unos 3 km), con menos de 1.000 adultos. Sin datos de tendencia.
-
-> Fuente: Ficha de clasificación de especies, 20.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Amenazas
 

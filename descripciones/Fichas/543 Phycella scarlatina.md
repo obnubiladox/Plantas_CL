@@ -8,15 +8,11 @@ Hierba bulbosa que mide entre 10 y 35 cm. El bulbo es ovoide, de 26-34 x 25-30 m
 
 Florece entre agosto y octubre y fructifica entre octubre y diciembre.
 
-> Fuente: Ficha de clasificación de especies, 18.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Hábitat
 
 Se restringe a la base de roqueríos sombríos y a laderas orientadas al sur, en el sector inferior del matorral andino de Coquimbo. Para Ravenna (1981) es «rara entre arbustos a lo largo de quebradas pedregosas o rocosas».
 
 El área de ocupación se estima en 1,5 km2, con una cuadrícula de 500 x 500 m, pues los registros indican una distribución muy acotada (estimación hecha para esta ficha con la herramienta Geocat; Bachman et al. 2011).
-
-> Fuente: Ficha de clasificación de especies, 18.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Distribución
 
@@ -30,8 +26,6 @@ Los registros 5.1 y 5.2 distan solo 8 km en línea recta y enfrentan el mismo pe
 
 Se presume que la colección botánica de Carlos Jiles reposa en el herbario CONC, pero allí no se ha encontrado este ejemplar. La misma fuente señala un duplicado en el herbario Ravenna, que es de conocimiento público que no existe o no puede consultarse.
 
-> Fuente: Ficha de clasificación de especies, 18.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Población
 
 ### Tamaño y estructura poblacional
@@ -41,8 +35,6 @@ No hay información.
 ### Tendencias poblacionales actuales
 
 No hay información.
-
-> Fuente: Ficha de clasificación de especies, 18.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Amenazas
 

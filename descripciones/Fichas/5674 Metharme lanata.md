@@ -8,8 +8,6 @@ Los tallos son poco leñosos, con nudos y entrenudos muy evidentes y abundante p
 
 La especie entra en reposo vegetativo en épocas de escasez de agua y vuelve a brotar cuando hay lluvias abundantes y condiciones ambientales favorables, por lo que sus poblaciones pueden pasar inadvertidas (Teillier 2001). En terreno, durante la campaña de enero de 2021, Raquel Pinto observó un engrosamiento subterráneo similar a un tubérculo, lo que sugiere que la planta puede entrar en latencia (Informe Aplicación MM-11, proyecto QB2, 2020). Se desconocen su longevidad y su dinámica de regeneración (EIA Collahuasi 2019, adenda 12-E).
 
-> Fuente: Ficha de clasificación de especies, 19.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Hábitat
 
 *Metharme lanata* crece en llanos arenosos de la precordillera, entre 1.781 y 2.500 m de altitud, sobre dunas de arena móvil y suelos arenosos expuestos a erosión eólica.
@@ -35,8 +33,6 @@ Se estima una extensión latitudinal de presencia de 1.455 km², ocupada de form
 - Ruta A-65: sustratos arenosos y arenoso-gravillosos en lomajes suaves de baja pendiente; 1.910–2.482 m; pendiente de 0 grados; suelo no salino, fuertemente alcalino, ligeramente calcáreo y no sódico.
 - Sur de quebrada Guata-Guata: arena con grava y gravilla; 2.184–2.216 m; pendiente de 0 a 5 grados; suelo no salino, fuertemente alcalino, ligeramente calcáreo y no sódico.
 
-> Fuente: Ficha de clasificación de especies, 19.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Distribución
 
 *Metharme lanata*, endémica de la Región de Tarapacá, tiene registros desde fines del siglo XIX: la colectó por primera vez Carlos Rahmer en 1885 en la quebrada de Chacarillas y la describió R. A. Philippi en 1891. En 1958, Ricardi y Marticorena la colectaron en la cuesta de Dupliza, en el camino a la quebrada de Mamiña (Pinto 2009). Tras años sin registros, entre 2001 y 2021 diversos colectores la documentaron con mayor frecuencia (Teillier 2001, Pinto 2009). De los sitios conocidos hasta 2001, Pinto (2009) la registró solo en tres, con pocos individuos: ruta A-65, camino a quebrada Blanca y mineroducto Collahuasi. En total contó 214 individuos en una extensión de presencia de 62 km².
@@ -50,8 +46,6 @@ Hasta 2009 se conocía en 5 localidades, pero ese año Pinto la encontró solo e
 Así, en 2021 el rango de distribución se amplió a 1.455 km², muy por sobre los 62 km² de Pinto (2009), con una extensión de ocupación de 57 km lineales hacia el sur en la Región de Tarapacá. Abarca la precordillera de la provincia del Tamarugal, entre los 1.782 y 2.564 m s.n.m., desde el sur de la quebrada Guata-Guata por el norte (UTM 466728 E; 7776682 N) hasta el sur de la quebrada Pucana (UTM 490392 E; 7640706 N), cerca del límite con la Región de Antofagasta (Informe Complementario MM-11, 2022).
 
 La ocupación dentro de ese rango depende del sustrato de cada sector, pues la especie se distribuye en parches.
-
-> Fuente: Ficha de clasificación de especies, 19.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Población
 
@@ -74,8 +68,6 @@ En todos los sitios predomina el estado fenológico con la parte aérea seca (79
 Las localidades con la especie han aumentado, sobre todo por un mayor esfuerzo de muestreo que amplió de forma importante el rango latitudinal, y se han contado más individuos en sectores intermedios del rango. No se conocen referencias sobre la dinámica de este piso de vegetación, pero se supone que la regeneración está controlada por precipitaciones estivales excepcionales y muy ocasionales (Pinto 2009).
 
 También podría estar subestimada la población catastrada: como el levantamiento se hizo en un año seco, es posible que algunos individuos hubieran perdido su parte aérea y no fueran visibles.
-
-> Fuente: Ficha de clasificación de especies, 19.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Amenazas
 

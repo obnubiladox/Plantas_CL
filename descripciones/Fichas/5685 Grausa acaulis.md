@@ -8,25 +8,17 @@ Hierba erecta de unos 17 cm. Los tallos, comprimidos y en su mayor parte subterr
 
 Los estaminodios, 2 por escama, miden 6-7 mm, son sinuosos, de base aplanada y margen papiloso, y acaban en un largo filamento papiloso. Los estambres, entre 50 y 100 por flor, quedan dentro de los pétalos y sus filamentos miden 6-9 mm. El ovario es ínfero y está cubierto de tricomas gloquidiales y escábridos; los estilos, de 3 mm, son glabros en su mitad superior. La placentación es parietal. El fruto es una cápsula erecta, ínfera, de 5 valvas y 12-25 mm, que se abre por el ápice. Las semillas, numerosas, miden 1.8-2 x 1.2-1.5 mm, con testa profundamente reticulada, paredes anticlinales altas y un hilo terminal que se prolonga en un pequeño cono.
 
-> Fuente: Ficha de clasificación de especies, 18.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Biología
 
 Florece y fructifica entre diciembre y marzo.
-
-> Fuente: Ficha de clasificación de especies, 18.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Hábitat
 
 Vive a altitudes relativamente altas (1200–2500 m), entre rocas volcánicas, en zonas abiertas de pendiente suave. Su área de ocupación es de 16 km2 y la extensión de la presencia alcanza 604 km2.
 
-> Fuente: Ficha de clasificación de especies, 18.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Distribución
 
 Habita los Andes australes de Chile (Araucanía y Biobío) y de Argentina (provincia de Neuquén), entre rocas de ambientes volcánicos abiertos a gran altitud (1200-2500 m).
-
-> Fuente: Ficha de clasificación de especies, 18.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Población
 
@@ -37,8 +29,6 @@ En Chile se conocen 4 poblaciones, fragmentadas de forma natural porque la espec
 ### Tendencias poblacionales actuales
 
 No hay información sobre su tendencia, por falta de estudios. Sin embargo, dado el cambio climático actual y que crece en las cimas, sobre el límite arbóreo, con una dinámica térmica y un suelo específicos, se proyecta que la superficie y la calidad de su hábitat seguirán disminuyendo (Santilli et al. 2020).
-
-> Fuente: Ficha de clasificación de especies, 18.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Amenazas
 

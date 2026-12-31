@@ -12,19 +12,13 @@ Hierba perenne de hasta 45 cm, de hojas lineares y retorcidas, de 1,2–6,5 cm d
 
 Planta de hasta 15 cm, de tallos con hojas lineares, glabras y grisáceas, de 1,5–7 cm de largo y 1–2,5 mm de ancho. La inflorescencia tiene de 2 a 4 rayos, de 2 a 3 divididos, de 1,5–8 cm. Los tépalos, rosados o amarillentos, de 3–4 cm, obovados y de bordes denticulados, son muy variables en color: los externos terminan en un mucrón de 2,5 mm; los internos superiores son algo más angostos y se adelgazan hacia el ápice, que termina en un mucrón oscuro, con pintas atropurpúreas dispersas y, hacia el ápice, abundantes rayitas del mismo color que a veces forman una mancha, bajo las cuales hay una franja amarillo oro y luego un amarillo pálido; otras veces estos colores aparecen solo como manchas hacia los extremos y la base es más clara. El tépalo inferior tiene la forma de los externos y a veces también rayitas oscuras hacia el ápice; a veces los tépalos son amarillentos y sin manchas. Las anteras son café amarillentas. La cápsula es redondeada, café, de 1,5 cm, coronada por el resto del estilo, que mide la mitad de su largo. Florece entre septiembre y noviembre (Muñoz y Moreira 2003).
 
-> Fuente: Ficha de clasificación de especies, Ministerio del Medio Ambiente
-
 ## Biología
 
 No hay información sobre sus aspectos reproductivos.
 
-> Fuente: Ficha de clasificación de especies, Ministerio del Medio Ambiente
-
 ## Hábitat
 
 La subsp. *diluta* habita en matorrales y pastizales del llano central, y la subsp. *chrysantha* en suelos duros del llano y arenosos costeros (Muñoz y Moreira 2003). El área de ocupación de la subsp. *diluta* en Chile es de 200 km².
-
-> Fuente: Ficha de clasificación de especies, Ministerio del Medio Ambiente
 
 ## Distribución
 
@@ -34,19 +28,13 @@ La subsp. *chrysantha* tiene una distribución amplia, desde Carrizal Bajo (28°
 
 La subsp. *diluta* está en las regiones de O'Higgins y del Maule; la *chrysantha*, en Atacama, Coquimbo y Valparaíso. Ambas son nativas solo de Chile.
 
-> Fuente: Ficha de clasificación de especies, Ministerio del Medio Ambiente
-
 ## Población
 
 No hay información de los tamaños poblacionales de ninguna de las dos subespecies.
 
-> Fuente: Ficha de clasificación de especies, Ministerio del Medio Ambiente
-
 ## Amenazas
 
 Deforestación por plantaciones forestales (Echeverría et al. 2006, Altamirano y Lara 2010) y pérdida y degradación del hábitat.
-
-> Fuente: Ficha de clasificación de especies, Ministerio del Medio Ambiente
 
 ## Usos
 

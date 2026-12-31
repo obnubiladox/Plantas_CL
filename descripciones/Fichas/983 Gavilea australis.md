@@ -6,25 +6,17 @@
 
 Florece de mediados de diciembre a febrero; no hay datos de fructificación. Es autógama y no depende de polinizadores para formar frutos (M. Cisternas, obs. pers.). Según análisis filogenéticos hay simpatría genética con *G. chica*, lo que revelaría hibridaciones presentes o pasadas y posible introgresión (Chemisquy 2012).
 
-> Fuente: Ficha de clasificación de especies, 20.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Hábitat
 
 Habita suelos húmedos entre arbustos bajos propios de la estepa patagónica, como *Empetrum rubrum* y *Gaultheria mucronata*, en matorrales ralos de *Nothofagus antarctica* o en pastizales, por lo general con sol directo y sin otras orquídeas cerca (Chemisquy 2012; Fracchia et al. 2014). Por la altitud de las localidades fueguinas se infiere que vive sobre todo en zonas bajas cercanas al mar (Moore 1983). Con una grilla de 4 km² por localidad (UICN 2012), el área de ocupación es de 24 km².
-
-> Fuente: Ficha de clasificación de especies, 20.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Distribución
 
 Nativa de Chile y Argentina; en Chile crece en Magallanes, hacia el sur de Tierra del Fuego (Chemisquy 2012; Fracchia et al. 2014). Según colectas de herbario y registros de iNaturalist, la extensión de presencia es de 5.835 km². Las colectas de Puerto Natales se consideran dudosas, probablemente confundidas con *G. wittei*.
 
-> Fuente: Ficha de clasificación de especies, 20.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Población
 
 Sin información de tamaño ni de tendencias.
-
-> Fuente: Ficha de clasificación de especies, 20.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Amenazas
 

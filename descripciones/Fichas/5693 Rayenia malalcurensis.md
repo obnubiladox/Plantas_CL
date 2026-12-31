@@ -10,19 +10,13 @@ Los pedicelos son cortos, de 0,2–0,3 mm. El receptáculo es discoide, de plano
 
 El estilo es único, lineal, de 16,9–20,6 mm y marcescente en el fruto, con estigma discoide. El fruto es una cápsula septicida de 5 valvas, ovoide, con estilo terminal persistente, de 6–10 mm por 11,3–15,3 mm sin contar el estilo, glabra y rodeada por los sépalos persistentes. Una vez maduro (abierto y seco) es café, estrellado y leñoso, que conserva el estilo y los sépalos. Las semillas, de 11 a 24 por valva, son amarillo mostaza pálido, de formas variables pero sobre todo oblongas, de sección circular a elíptica, de 0,5 × 1,5–2 mm, con superficie acanalada.
 
-> Fuente: Ficha de clasificación de especies, 18.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Hábitat
 
 La especie crece a altitudes relativamente elevadas (1270–1900 m), en fisuras y pequeñas terrazas de roca granítica orientadas al sur-suroeste, de pendiente variable (0° a 80°). Por el deshielo y la baja exposición solar, esos sitios se mantienen húmedos durante la estación seca. Otras plantas se desarrollan a la sombra de rocas, árboles o arbustos. El área de ocupación es de 12 km2 (Villarroel et al. 2021).
 
-> Fuente: Ficha de clasificación de especies, 18.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Distribución
 
 El género, con una sola especie, es exclusivo de la precordillera de San Fabián de Alico, en la provincia de Punilla (Región del Ñuble). Los sitios más alejados distan 12,2 km entre sí, y considerando los 9 sitios la extensión de la presencia llega a 42,5 km2 (Villarroel et al. 2021).
-
-> Fuente: Ficha de clasificación de especies, 18.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Población
 
@@ -33,8 +27,6 @@ Es una población pequeña: 85 individuos en 9 sitios, de 1 a 34 maduros cada un
 ### Tendencias poblacionales actuales
 
 Por su descubrimiento reciente, no hay información sobre su dinámica poblacional. Sin embargo, dado el cambio climático actual y que crece cerca de las cumbres, con suelos y exposición específicos, se proyecta que la superficie y la calidad de su hábitat sigan disminuyendo (Villarroel et al. 2021).
-
-> Fuente: Ficha de clasificación de especies, 18.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Amenazas
 

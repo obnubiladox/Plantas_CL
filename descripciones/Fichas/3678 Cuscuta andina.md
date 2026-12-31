@@ -6,19 +6,13 @@ Especie holoparásita de tallos probablemente amarillo anaranjados. La infloresc
 
 En Chile se conoce de la localidad tipo, de un punto desconocido de la cordillera de Talca y del centro de esquí Lagunillas, en la Región Metropolitana. En Argentina solo se conoce de la localidad tipo de *Cuscuta indecora* var. *integriuscula*, en la cordillera de Mendoza. No hay más colectas en los herbarios (Costea y Teillier 2022). Con los datos existentes no se puede evaluar un rango de presencia ni un área de ocupación.
 
-> Fuente: Ficha de clasificación de especies, 20.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Hábitat
 
 Es una planta de cordillera: las dos localidades chilenas conocidas están sobre 1.800 m, igual que la única de Mendoza.
 
-> Fuente: Ficha de clasificación de especies, 20.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Población
 
 No hay datos de tamaño ni de tendencias.
-
-> Fuente: Ficha de clasificación de especies, 20.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Amenazas
 

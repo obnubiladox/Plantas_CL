@@ -6,25 +6,17 @@ Cacto cilíndrico de 15 cm de largo y 8 cm de diámetro, gris verdoso, de ápice
 
 El género tiene representantes en Chile, Argentina y Perú (Hunt et al. 2006). *N. villosa* pertenece al subgénero *Neoporteria* (Zuloaga et al. 2008).
 
-> Fuente: Ficha de clasificación de especies, 5.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Hábitat
 
 Crece en rocas litorales, pero alcanza su mayor densidad en laderas de cerros cercanos al mar, de preferencia entre 10 y 80 m (H. Walter, com. pers.). Según Luebert y Pliscoff (2006), vive en los bioclimas Mediterráneo Hiperdesértico, Mediterráneo Desértico-oceánico y Mediterráneo Xérico-oceánico, en matorrales desérticos costeros de *Oxalis gigantea* con *Eulychnia breviflora* o con *Heliotropium stenophyllum*, en el matorral desértico interior de *Adesmia argentea* y *Bulnesia chilensis* y en el matorral espinoso interior de *Trevoa quinquinervia* y *Colliguaja odorifera*. Se estima un área de ocupación de 102 km².
-
-> Fuente: Ficha de clasificación de especies, 5.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Distribución
 
 Crece sobre todo en los alrededores de Huasco, desde el sur de Carrizal (28°07' S, 71°07' O) hasta la quebrada Choros (29°18' S, 71°20' O). Es endémica de Atacama y Coquimbo y está en no más de 10 localidades. La extensión de presencia, con polígono mínimo, sin superficie marina y contando la superficie de las islas, es de 2.512 km².
 
-> Fuente: Ficha de clasificación de especies, 5.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Población
 
 En el litoral las subpoblaciones tienen baja densidad (F. Katterman, com. pers.), mientras que en los cerros alcanzaría mayor abundancia (más de 1.000 individuos) (H. Walter, com. pers.). No hay estudios cuantitativos de estructura ni de tendencia.
-
-> Fuente: Ficha de clasificación de especies, 5.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Amenazas
 

@@ -6,8 +6,6 @@ Se ramifica y compone montículos densos y de gran tamaño, de 1 m de alto y 2 m
 
 Las flores son robustas y de forma de embudo estrecho, de hasta 3 cm; el hipanto y los pericarpelos están completamente cubiertos de brácteas escamosas largas y angostas, con axilas de lana larga, y la pared del hipanto es muy gruesa. Las piezas del perianto van de blanquecino-amarillento a rosado. Los frutos son ovoides y rojizos.
 
-> Fuente: Ficha de clasificación de especies, 19.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Hábitat
 
 Habitualmente se ubica por encima del manto de neblinas costeras (camanchaca), en lomas del litoral. En buena parte de esa zona el hábitat se deteriora con claridad porque llueve menos y hay menos nubes (Schulz et al. 2012); también lo degradan los caminos que se construyen.
@@ -16,8 +14,6 @@ Según Luebert & Pliscoff (2017), vive en el Matorral desértico mediterráneo c
 
 Su área de ocupación (AOO) es de 44 km2.
 
-> Fuente: Ficha de clasificación de especies, 19.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Distribución
 
 Endémica de Chile, está presente solo en ciertas lomas costeras de Antofagasta. Habita cerros costeros desde los 300 hasta los 1.300 msnm (Schulz & Kapitany 1996), desde la Península de Mejillones hasta el Valle de Izcuña, al norte de Quebrada Paposo. En general crece más alto que *C. atacamensis*, aunque se solapan en parte de sus límites (Schulz & Kapitany 1996). Las poblaciones del norte y del sur están fragmentadas y son disyuntas (> 100 kilómetros); los individuos de la población del norte están muertos por la sequía y la especie estaría localmente extinta en los cerros al este de Mejillones, por lo que no se consideró en los cálculos de EOO ni de AOO (Macaya-Berti & Bustamante-Monroy 2009).
@@ -25,8 +21,6 @@ Endémica de Chile, está presente solo en ciertas lomas costeras de Antofagasta
 La comparación entre la distribución potencial actual y la futura sugiere una severa disminución de la disponibilidad de hábitat por el cambio climático.
 
 La extensión de la presencia (EOO) alcanza 80 km2.
-
-> Fuente: Ficha de clasificación de especies, 19.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Población
 
@@ -45,8 +39,6 @@ La tendencia negativa por sequía continúa. Además de la restricción abiótic
 En vivero, cultivadores europeos han comprobado su baja tasa de crecimiento incluso en condiciones óptimas. La floración se alcanzaría tras muchos años de cultivo: Graham Charles (1998) indica que no conoce plantas cultivadas que hayan florecido, lo que llama la atención porque hay ejemplares en Europa desde hace décadas y sugiere que en el hábitat una plántula necesita varios años para florecer.
 
 Al contrastar un registro antiguo (1972) con uno reciente de la población de El Cobre (24°17'51.1"S, 70°30'26.1"O, elevación 680 msnm; Schulz 2006) muestra un rápido y dramático deterioro (colapso) de los individuos, e incluso tras 32 años se observa mortalidad de individuos inicialmente sanos. Esto sugiere con fuerza que estas poblaciones pueden extinguirse en muy pocas generaciones.
-
-> Fuente: Ficha de clasificación de especies, 19.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Amenazas
 

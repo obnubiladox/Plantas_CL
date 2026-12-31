@@ -6,25 +6,17 @@ Cacto arbustivo y esférico, de un solo tallo de 12–32 cm de diámetro y ápic
 
 El género tiene representantes en Chile, Argentina y Perú (Hunt et al. 2006). *E. rodentiophila* pertenece al subgénero *Eriosyce* en sentido estricto.
 
-> Fuente: Ficha de clasificación de especies, 5.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Hábitat
 
 Crece en rocas litorales y del interior, entre 10 y 700 m (Kattermann et al. 1994; Hoffmann y Walter 2004). Según Luebert y Pliscoff (2006), está en el bioclima Mediterráneo Hiperdesértico, en matorrales desérticos costeros de *Euphorbia lactiflua* y *Eulychnia iquiquensis* y de *Gypothamnium pinifolium* y *Heliotropium pycnophyllum*, y en matorrales desérticos interiores de *Oxyphyllum ulicinum* y *Gymnophyton foliosum* y de *Skytanthus acutus* y *Atriplex deserticola*. Se estima un área de ocupación de 85 km².
-
-> Fuente: Ficha de clasificación de especies, 5.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Distribución
 
 Va de Flamenco (Atacama, 26°29' S, 70°41' O) al norte de Paposo (Antofagasta, 24°28' S, 70°31' O). Es endémica de Chile. La extensión de presencia, con polígono mínimo y sin la superficie marina, es de 1.634 km². Se estima que ocupa no más de 10 localidades.
 
-> Fuente: Ficha de clasificación de especies, 5.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Población
 
 No hay datos cuantitativos del tamaño poblacional, pero las observaciones indican poblaciones distantes entre sí y de baja densidad (P. Guerrero, datos no publicados). Hay ejemplares que florecen y producen semillas, pero pocas plántulas, lo que revela baja regeneración.
-
-> Fuente: Ficha de clasificación de especies, 5.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Amenazas
 

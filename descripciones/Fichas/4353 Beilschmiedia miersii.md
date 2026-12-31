@@ -12,8 +12,6 @@ Esas poblaciones son, en gran medida, remanentes de comunidades que se desarroll
 
 La especie fue declarada Monumento Natural en 1995 y clasificada como Vulnerable en 2008 (RCE).
 
-> Fuente: Ficha de clasificación de especies, 17.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Hábitat
 
 Casi todas las subpoblaciones que quedan están en fondos de quebrada, pues por lo común necesitan mucha agua (Serra et al. 1986, Hechenleitner et al. 2005).
@@ -32,15 +30,11 @@ Novoa (2004) menciona algunos árboles en praderas naturales y áreas agrícolas
 
 Según el catastro de la minera Anglo American Chile (2002), la superficie ocupada suma 5.000 ha, equivalentes a 50 km² (Novoa 2004). Otras estimaciones indican una superficie con presencia de 198.584,6 ha, o sea, menos de 2.000 km² (Del Fierro y Pancel 1998, CONAF-CONAMA 2000).
 
-> Fuente: Ficha de clasificación de especies, 17.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Distribución
 
 Árbol endémico de la cordillera de la Costa de Chile central, desde la Región de Valparaíso, en la provincia de Petorca (32°13' S), hasta la Región Metropolitana, en la provincia de Melipilla (34°02' S) (Hechenleitner et al. 2005). Crece solo en Chile, entre Hualquén (32° S) y Altos del Cantillana (34° S), en las regiones V, VI y Metropolitana (Ramírez et al. 2004).
 
 Según Novoa (2004), la mayoría de las poblaciones queda casi por completo dentro de la Región de Valparaíso; fuera de ella se conocen en las comunas de Paine (laguna de Aculeo), Melipilla y Alhué (Región Metropolitana), y en Loncha y el cerro El Poqui, en Doñihue (Región de O'Higgins). Se estima una extensión de presencia de unos 50,1 km² en sentido norte-sur, concentrada principalmente en la cordillera de la Costa de la Región de Valparaíso y la Región Metropolitana (Novoa 2004).
-
-> Fuente: Ficha de clasificación de especies, 17.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Población
 
@@ -51,8 +45,6 @@ La cordillera El Melón (Región de Valparaíso) alberga los rodales más abunda
 La agricultura y la ganadería, la minería, el reemplazo por plantaciones y cultivos, la urbanización y las redes viales han reducido las poblaciones originales y limitado la regeneración natural. La degradación de los suelos, la erosión y la pérdida de materia orgánica por la extracción de tierra de hoja han restringido las condiciones para la regeneración y para mantener adecuadamente las subpoblaciones adultas.
 
 A estas presiones se suma el devastador efecto de la megasequía de 12 años consecutivos que enfrenta la zona central, atribuida al cambio climático. En 2019–2020 se presenció el llamado "colapso del bosque esclerófilo", en especial de las especies higrófilas y de fondos de quebrada, entre ellas el belloto del norte (obs. pers.).
-
-> Fuente: Ficha de clasificación de especies, 17.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Amenazas
 
@@ -80,3 +72,11 @@ Además de los factores humanos debe sumarse, de manera significativa, el efecto
 - Sequía (100 % de la población; toda su distribución; Luebert y Pliscoff 2012).
 
 > Fuente: Ficha de clasificación de especies, 17.º proceso RCE, Ministerio del Medio Ambiente
+
+## Otra descripción
+
+Árbol siempreverde de hasta 25 m. Hojas persistentes, coriáceas, opuestas, de pecíolo corto, sin pelos, simples, elípticas a oblongas, con los bordes a menudo ondulados, de 10 × 5 cm. Flores amarillas poco aparentes, de 1 a 2 mm de diámetro, en cimas. El fruto es una nuez café claro al madurar.
+
+Endémica del matorral y bosque esclerófilo, entre las regiones de Valparaíso y de O'Higgins, solo en la cordillera de la Costa. Característica del bosque esclerófilo costero más húmedo, junto a Cryptocarya alba (peumo) y Peumus boldus (boldo). La destrucción del hábitat ha reducido mucho sus poblaciones; el libro la señala como "en peligro" y declarada Monumento Natural.
+
+> Fuente: Niemeyer y Teillier, *Aromas de la flora nativa de Chile* (2007)

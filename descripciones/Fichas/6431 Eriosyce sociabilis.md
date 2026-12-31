@@ -6,25 +6,17 @@ Cuerpo globular a cilíndrico, sin ramificaciones, de hasta 40 cm de largo y 5�
 
 El género tiene representantes en Chile, Argentina y Perú (Hunt et al. 2006). *E. sociabilis* pertenece al subgénero *Neoporteria*, del que es la especie más primitiva y más nórdica, y muestra una transición hacia *Horridocactus*: sus tépalos internos se cierran algo de noche y se abren hasta 4 mm de día, algo común solo en *Horridocactus*.
 
-> Fuente: Ficha de clasificación de especies, 5.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Hábitat
 
 Crece desde el nivel del mar hasta 270 m (Kattermann et al. 1994; Hoffmann y Walter 2004), siempre en sectores de fuerte influencia oceánica y, como casi todo el género, de preferencia en fisuras de rocas. Según Luebert y Pliscoff (2006), está en el bioclima Mediterráneo Hiperdesértico, en matorrales desérticos costeros de *Heliotropium floridum* y *Atriplex clivicola* y de *Oxalis gigantea* y *Eulychnia breviflora*. El área de ocupación es menor a 100 km², asumiendo 25 km² por localidad.
-
-> Fuente: Ficha de clasificación de especies, 5.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Distribución
 
 Cacto endémico de Atacama y de distribución muy restringida, sobre todo en los alrededores de Totoral (27°56' S, 71°06' O), con un punto de colecta en el morro Copiapó (27°06' S, 70°56' O) (Kattermann et al. 1994). La localidad tipo es Totoral Bajo (F. Ritter n.º 655). La extensión de presencia es menor a 1.000 km², considerando la distancia máxima entre localidades y 10 km de ancho.
 
-> Fuente: Ficha de clasificación de especies, 5.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Población
 
 No hay datos cuantitativos de estructura ni de dinámica; según los autores, las subpoblaciones tendrían pocos individuos, menos de 50 por localidad. Solo se conocen 4 poblaciones fragmentadas, de menos de 20 individuos cada una (H. Walter, com. pers.), es decir, menos de 80 individuos conocidos. La escasa información impide estimar tendencias, pero expediciones recientes (noviembre de 2007) y de los últimos 10 años indican que el número de individuos se redujo a la mitad, y las prospecciones de los últimos 40 años (W. Machler, com. pers.) no han hallado más poblaciones.
-
-> Fuente: Ficha de clasificación de especies, 5.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Amenazas
 

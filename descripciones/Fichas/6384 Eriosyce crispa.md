@@ -6,25 +6,17 @@ Cactácea de cuerpo subglobular, bajo y negruzco (Hoffmann y Walter 2004), con r
 
 El género tiene representantes en Chile, Argentina y Perú (Hunt et al. 2006). *Eriosyce crispa* pertenece al subgénero *Horridocactus*. La subespecie *atroviridis* y sus variedades se incluían antes en *E. crispa* (Kattermann et al. 1994); hoy se vinculan a *E. eriosyzoides* (Hoffmann y Walter 2004; Hunt et al. 2006).
 
-> Fuente: Ficha de clasificación de especies, 5.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Hábitat
 
 Crece oculta entre rocas, en laderas de poca pendiente (Acosta y Señoret 2007), entre 235 y 750 m (Kattermann et al. 1994). Según Luebert y Pliscoff (2006), vive en el bioclima Mediterráneo Desértico-oceánico, en el matorral desértico costero de *Oxalis gigantea* y *Heliotropium stenophyllum* y en el interior de *Adesmia argentea* y *Bulnesia chilensis*. Los autores estiman un área de ocupación de 469 km².
-
-> Fuente: Ficha de clasificación de especies, 5.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Distribución
 
 Endémica de Atacama, muy restringida a la parte central del valle del Huasco (28°31' S, 70°55' O) y unos kilómetros al sur (28°08' S, 70°59' O) (Kattermann et al. 1994). Su localidad tipo es Freirina (F. Ritter n.º 491). La extensión de presencia se estima en 1.314 km².
 
-> Fuente: Ficha de clasificación de especies, 5.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Población
 
 No hay datos cuantitativos de estructura o dinámica; según los autores, las subpoblaciones tendrían densidades bajas. Podría estar en declinación por la sequía prolongada y el cambio de uso del suelo. Su índice de reducción poblacional (IRED) es relativamente alto, 56 %, porque en las poblaciones solo se ven adultos, la comunidad vegetal está intervenida y el impacto sobre la especie es mediano (Squeo et al. 2008). Registra 10 ejemplares colectados en 6 poblaciones, todos en los últimos 50 años (Squeo et al. 2008).
-
-> Fuente: Ficha de clasificación de especies, 5.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Amenazas
 

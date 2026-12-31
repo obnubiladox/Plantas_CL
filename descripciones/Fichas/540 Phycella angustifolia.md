@@ -6,8 +6,6 @@
 
 Es una hierba perenne y bulbosa, de 40 a 50 cm de alto. Las hojas son semicilíndricas, fistulosas y angostas, de 2–5 mm de ancho. El escapo lleva 2–3 flores y las dos brácteas de la espata, libres hasta la base, miden 35–55 mm. El pedicelo floral es erguido, de 2–6 cm. El perigonio es rojo con la base amarillenta, tubular, de hasta 65 mm de largo y 7–10 mm de ancho hacia el medio; no hay corona. El fruto es una cápsula trilobulada. Es escasa, endémica de Chile (N. García, com. pers.) y vive en bosque caducifolio y vegetación higrófila andina. Se distribuye sobre todo en las regiones de Valparaíso y Metropolitana (Zuloaga et al. 2009), con frecuencia en quebradas boscosas, bosque esclerófilo de valle y bosque caducifolio, y también en roqueríos húmedos altomontanos, entre 1.100 y 2.100 m s.n.m. (García 2010). Es la única especie del género que florece en verano y la de hojas más angostas (Pacific Bulb Society, s. f.).
 
-> Fuente: Ficha de clasificación de especies, 19.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Hábitat
 
 Hoy no hay información específica sobre las preferencias de hábitat. Según Schiappacasse et al. (2002), las especies de *Phycella* habitan roqueríos o planicies costeras de las regiones IV a VIII y las laderas de la cordillera de la Costa, y se extienden hacia el valle central, donde suelen integrar el estrato herbáceo del matorral esclerófilo. Los ejemplares de *P. angustifolia* recopilados sugieren una amplia distribución bajo el bioclima mediterráneo pluviestacional oceánico (Bruna 2020).
@@ -15,8 +13,6 @@ Hoy no hay información específica sobre las preferencias de hábitat. Según S
 Por la elevación de cada registro de la base de datos, se infiere que prefiere zonas sobre los 1000 m s.n.m., con la mayoría de los registros entre la cordillera de la Costa y la de los Andes y algunos en el valle central.
 
 El área de ocupación se calculó con el software GeoCAT, con una grilla de 2 × 2 km, lo que dio 44 km² para los 11 registros disponibles.
-
-> Fuente: Ficha de clasificación de especies, 19.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Distribución
 
@@ -30,21 +26,15 @@ La propuesta de categorización usó el criterio B de la Lista Roja de la UICN (
 - Subcriterio b (disminución continua observada, inferida o proyectada en extensión, ocupación, calidad del hábitat, localidades o individuos): como la mayoría de los registros está en la Región Metropolitana, muy intervenida, se infiere una disminución continua por degradación del hábitat, escasez hídrica y cambios constantes de uso de suelo por actividades urbanas, agrícolas, industriales y ganaderas. Esos factores afectan a todas las localidades, incluidas las de las regiones V y VI. Según el quinto informe del IPCC (2014), los efectos del cambio climático se intensificarán, por lo que el hábitat tenderá a deteriorarse sin planes de conservación y manejo. Cumple el subcriterio.
 - Subcriterio c (fluctuaciones extremas): no hay registros ni antecedentes de ellas, por lo que no lo cumple.
 
-> Fuente: Ficha de clasificación de especies, 19.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Población
 
 No hay antecedentes sobre el tamaño, la estructura ni las tendencias poblacionales.
-
-> Fuente: Ficha de clasificación de especies, 19.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Amenazas
 
 No hay datos que registren amenazas actuales y potenciales de la especie en sí. Dentro del género *Phycella*, una de las principales amenazas es la pérdida constante de hábitat por la alteración de los ecosistemas (MMA 2019). También influyen actividades humanas como agricultura, ganadería, minería y remoción o extracción directa de suelo, además de la disminución de las precipitaciones por el cambio climático, que acentúa una sequía que ya dura una década (MMA 2019, MMA 2022).
 
 Todas las poblaciones sufren el avance de la urbanización: la mayoría está desplazada hacia lugares vecinos a ciudades en expansión, sobre todo en pueblos rurales alrededor de Santiago, de modo que el paisaje urbano altera la distribución de los individuos. Según los estudios del Dr. Nicolás García, el género completo está afectado por el cambio climático en varios componentes ambientales de su hábitat. La ficha de *Phycella scarlatina* (MMA 2022) describe la sobrecarga ganadera como amenaza actual y potencial que también podría aplicarse a *P. angustifolia*: en los sectores rurales alrededor de las ciudades de la zona central es habitual que los pobladores cercanos a las zonas montañosas tengan ganado, y el pastoreo suele dañar a las plantas geófitas de distribución más restringida. Además, la disminución constante de las lluvias en las últimas décadas, que acentúa la sequía, afecta a todas las localidades con registros (MMA 2022).
-
-> Fuente: Ficha de clasificación de especies, 19.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Usos
 
