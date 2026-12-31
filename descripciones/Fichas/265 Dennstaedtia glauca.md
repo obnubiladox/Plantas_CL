@@ -6,31 +6,21 @@ Hierba perenne de rizoma rastrero de 1 cm de diámetro, cubierto de pelos simple
 
 Rasgos distintivos: lámina 3–4 veces pinnada, raquis glabro o casi, soros de indusio redondeado. Es un helecho hermoso y delicado, muy usado en jardinería en las provincias de Chile central (Rodríguez et al. 2009).
 
-> Fuente: Ficha de clasificación de especies, 10.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Hábitat
 
 Crece en quebradas con abundante agua y en lugares boscosos o cubiertos de matorral (Rodríguez et al. 2009). El área de ocupación en Chile es de 425 km².
-
-> Fuente: Ficha de clasificación de especies, 10.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Distribución
 
 En Chile crece desde la provincia de Petorca hasta la de Linares, entre 300 y 2.400 m (Rodríguez 1995). Hay registros del herbario de la Universidad de Concepción en Petorca (La Ligua), Quillota (cerro La Campana, Granizo) y Santiago (Peñalolén, cerro Abanico), de 1929 a 1961. La extensión de presencia es de 20.726 km². Está en las regiones de Valparaíso, Metropolitana y del Maule, y es nativa de Argentina, Bolivia, Chile y Perú.
 
-> Fuente: Ficha de clasificación de especies, 10.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Población
 
 La población es de baja densidad (Baeza et al. 1998). No hay información de los tamaños poblacionales.
 
-> Fuente: Ficha de clasificación de especies, 10.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Amenazas
 
 Pérdida y degradación del hábitat de causa humana: alteración de la vegetación (tala y sustitución), aumento de la luminosidad y la radiación, y artificialización (Baeza et al. 1998).
-
-> Fuente: Ficha de clasificación de especies, 10.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Usos
 

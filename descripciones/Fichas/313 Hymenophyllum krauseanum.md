@@ -6,19 +6,13 @@ Hierba perenne y epífita, de 8–25 cm, con rizoma rígido y castaño oscuro de
 
 Rasgos distintivos: hojas regularmente distanciadas y totalmente glabras, lámina tripinnada, últimos segmentos de borde dentado e indusios ovalados de ápice agudo.
 
-> Fuente: Ficha de clasificación de especies, 11.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Hábitat
 
 Helecho epífito (Rodríguez et al. 2009): vive sobre otras plantas sin alimentarse de ellas. Crece sobre troncos de árboles, formando poblaciones densas que pueden alcanzar alturas considerables en el árbol.
 
-> Fuente: Ficha de clasificación de especies, 11.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Distribución
 
 Está en los bosques subantárticos de Chile y Argentina y es bastante común en Chile, desde la Región del Biobío hasta la de Magallanes y de la Antártica Chilena, desde cerca del nivel del mar hasta los 1.720 m. La extensión de presencia es de 247.242 km² y el área de ocupación de 1.868 km². Está en las regiones del Biobío, La Araucanía, Los Ríos, Los Lagos, Aysén y Magallanes.
-
-> Fuente: Ficha de clasificación de especies, 11.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Población
 

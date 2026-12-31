@@ -18,8 +18,6 @@ Es la única *Ephedra* diclina-monoica, rasgo que la separa nítidamente del res
 
 Su floración ocurre en noviembre (Marticorena & Rodríguez 1995).
 
-> Fuente: Ficha de clasificación de especies, 18.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Hábitat
 
 ### Preferencias de hábitat
@@ -28,15 +26,11 @@ Habitaba el piso vegetacional Bosque esclerófilo mediterráneo costero de *Lith
 
 Con base en la única muestra de herbario, recolectada en el Fundo Recreo, se estima un área de ocupación menor a 4 km2.
 
-> Fuente: Ficha de clasificación de especies, 18.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Distribución
 
 ### Distribución geográfica (extensión de la presencia)
 
 Solo se conoce un registro de herbario, el material tipo, y en casi 50 años la especie no ha vuelto a recolectarse. A partir de él, la extensión de la presencia se calcula en menos de 100 km2.
-
-> Fuente: Ficha de clasificación de especies, 18.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Población
 
@@ -51,8 +45,6 @@ Tampoco se conoce su tendencia; por las mismas colectas y localidades, se supone
 Patricio Novoa y Arón Cádiz-Véliz (Jardín Botánico de Viña), con otros botánicos, han prospectado toda la zona buscando esta y otras especies, sin hallar *Ephedra trifurcata*.
 
 Tras revisar la ficha y hacerle correcciones y adiciones, el Comité destaca que la especie probablemente esté extinta, pues se la ha buscado hace poco en los sitios correctos y con técnicas apropiadas.
-
-> Fuente: Ficha de clasificación de especies, 18.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Amenazas
 

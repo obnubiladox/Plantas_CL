@@ -14,27 +14,19 @@ Arbusto ramoso, densamente albo-tomentoso, de unos 0,5 m de alto. Las ramas llev
 
 *Senecio* viene del latín *senex* (viejo, anciano), probablemente por el papus blanco de sus frutos (Muñoz-Schick et al. 2012). El epíteto *jungei* honra al médico illapelino Henrique Junge (Philippi 1864).
 
-> Fuente: Ficha de clasificación de especies, 19.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Hábitat
 
 Vive en la precordillera andina, en el piso vegetacional "Matorral espinoso mediterráneo interior de *Trevoa quinquinervia* y *Colliguaja odorifera*" (Luebert y Pliscoff 2017), en laderas de exposición norte. Se estima que el área de ocupación es menor a 12 km².
 
-> Fuente: Ficha de clasificación de especies, 19.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Distribución
 
 La especie es endémica de Chile (Rodríguez et al. 2018) y se ha considerado un microendemismo de la provincia de Illapel, Región de Coquimbo (Philippi 1864, Cabrera 1949); sin embargo, se han registrado dos poblaciones en los valles de Petorca y Putaendo (Región de Valparaíso). Desde su descripción ha sido escasamente registrada en herbarios, y el material tipo solo indica la provincia de Illapel, sin localidad (Philippi 1864), por lo que no se consideró en la cartografía de la distribución. La extensión de presencia se estima en 1.280 km².
-
-> Fuente: Ficha de clasificación de especies, 19.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Población
 
 Según observaciones de terreno, el número de individuos es bajo; en el sector del embalse Chacrillas, en el río Rocín del valle de Putaendo (Región de Valparaíso), hay menos de 10.
 
 Se estima una disminución del tamaño poblacional por el cambio climático (sequía), la pérdida de calidad del hábitat por ramoneo y pisoteo de ganado bovino y caprino, y la apertura de caminos y proyectos mineros e hidráulicos (embalse Chacrillas, Putaendo).
-
-> Fuente: Ficha de clasificación de especies, 19.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Amenazas
 

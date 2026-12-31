@@ -6,19 +6,13 @@ Hierba perenne, saxícola y procumbente, de pilosidad dispersa a casi glabra, cu
 
 Johnston (1929) la consideró primero una variación de *Lathyrus magellanicus* Lam. y después, él mismo, la describió como especie nueva (Johnston 1938). Burkart (1942) validó la especie y la separó del grupo de *L. magellanicus* porque sus ejemplares de herbario no tienden a ennegrecerse. Dentro del género, *L. lomanus* estaría más emparentada con *L. tropicalandinus* Burkart, del noroeste argentino, Perú y Bolivia (Burkart 1942).
 
-> Fuente: Ficha de clasificación de especies, 18.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Hábitat
 
 La especie se limita a las zonas con mayor incidencia de niebla costera y solo se ha observado entre los 500 y 750 msnm. Crece en sitios rocosos, con las raíces en fisuras de laderas muy empinadas o colgando de paredes verticales. Según Gajardo (1994) se restringiría al Desierto Costero de Taltal; según Luebert & Pliscoff (2006), estaría en el piso Matorral desértico mediterráneo costero de *Euphorbia lactiflua* y *Eulychnia iquiquensis*. Con los datos de distribución se estima una extensión de la presencia de 0,35 km2.
 
-> Fuente: Ficha de clasificación de especies, 18.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Distribución
 
 *Lathyrus lomanus* es endémica de Chile y se limita al norte de Paposo. Solo se ha recolectado en su localidad tipo, la Aguada El Panul, 27 km al norte de Paposo. En 2020, sin embargo, el equipo del Banco Base de Semillas (BBS) INIA observó un individuo en la quebrada Miguel Díaz, en la pared de un acantilado, localizado con un teleobjetivo de 300 mm; no se pudo colectar porque el terreno era inaccesible.
-
-> Fuente: Ficha de clasificación de especies, 18.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Población
 
@@ -29,8 +23,6 @@ En enero de 2021 se censaron los individuos de *L. lomanus* de la Aguada El Panu
 ### Tendencias poblacionales actuales
 
 Como lo único que se conocía de la especie antes de los censos de 2020 y 2021 eran las referencias de Johnston (1929, 1938), no hay datos de tendencia. Con las descripciones de ese autor sobre la población de la localidad tipo, se asume que no ha habido cambios notorios desde que I. M. Johnston la colectó en 1925.
-
-> Fuente: Ficha de clasificación de especies, 18.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Amenazas
 

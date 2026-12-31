@@ -12,25 +12,17 @@ La ssp. *armata* se distingue por sus flores rojo sangre, estilo rojo y segmento
 
 La ssp. *marksiana* se distingue por sus espinas cortas (hasta 25 mm) y gruesas, con las centrales fuertemente encorvadas hacia arriba, gris marrón de puntas oscuras; las flores son amarillas, campanuladas o acampanadas (var. *lissocarpa*), de 30–40 mm, con segmentos del perianto angostamente lanceolados; las semillas son largas y planas (1,5 × 1,0 × 0,5 mm) (Hoffmann y Walter 2004).
 
-> Fuente: Ficha de clasificación de especies, 6.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Hábitat
 
 Crece de preferencia en laderas de cerros de Chile central, por lo general en sectores rocosos, entre 10 y 2.200 m. Según Luebert y Pliscoff (2006), vive en los bioclimas Mediterráneo Pluviestacional-oceánico, Mediterráneo Xérico-oceánico y Mediterráneo Desértico-oceánico, en numerosos pisos: bosque caducifolio costero de *Nothofagus macrocarpa* y *Ribes punctatum*; bosques esclerófilos andinos y costeros; bosques espinosos interiores de *Acacia caven*; matorrales arborescentes esclerófilos; matorrales bajos andinos de *Chuquiraga oppositifolia* y *Nardophyllum lanatum* y de *Adesmia hystrix* y *Ephedra breana*; matorrales desérticos mediterráneos interiores; y matorral espinoso mediterráneo interior de *Trevoa quinquinervia* y *Colliguaja odorifera*. El área de ocupación se estima en 1.147 km².
-
-> Fuente: Ficha de clasificación de especies, 6.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Distribución
 
 La ssp. *curvispina* es la de mayor amplitud: desde la quebrada Santa Gracia (Coquimbo) hasta el sur de la Región Metropolitana. La ssp. *armata* tiene un rango muy estrecho, restringido a los cerros altos al suroeste de Santiago; se ha colectado en la cuesta de Lo Prado, El Paico (espécimen tipo) y Cholqui (Kattermann et al. 1994; Eggli et al. 1995). La ssp. *marksiana* es la más austral: su primera subpoblación está cerca de Colliguay (Valparaíso), hay una discontinuidad hasta San Francisco de Mostazal (O'Higgins) y llega hasta Villa Prat (Maule) (Eggli et al. 1995; Hoffmann y Walter 2004). La extensión de presencia, calculada con el polígono mínimo sin la superficie marina y sin una colecta de Philippi en Copiapó (que se cree mal identificada), es de 78.538 km².
 
-> Fuente: Ficha de clasificación de especies, 6.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Población
 
 Es común en Chile central, por lo general a baja densidad, en parches de 2–15 individuos (Hoffmann y Walter 2004), aunque en algunas laderas llega a altas densidades (10.000 individuos/km²; Guerrero, datos no publicados). No hay información de estructura o densidad por subespecie. Las subpoblaciones tienen ejemplares que florecen y producen muchas semillas viables, capaces de germinar y establecer plántulas, pero la fuerte destrucción del hábitat hace que a escala de paisaje esté en declinación (según los autores).
-
-> Fuente: Ficha de clasificación de especies, 6.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Amenazas
 

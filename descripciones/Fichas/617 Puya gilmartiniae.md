@@ -6,25 +6,17 @@ Hierba perenne de hojas alargadas, coriáceas y curvas en roseta basal, de unos 
 
 Puede confundirse con *P. chilensis* y *P. boliviensis*, que también tienen flores amarillas, pero se distingue de *P. chilensis* por el tamaño (esta llega a 5 m y *P. gilmartiniae* solo a 2 m) y por el largo de las hojas (hasta 1 m en *P. chilensis* y *P. boliviensis*, y solo 60 cm en esta); además, aquellas dos tienen hojas erectas y *P. gilmartiniae*, curvas (Varadarajan y Flores 1990). Otro rasgo es el tamaño de las flores: de 4,5–6,1 cm en *P. boliviensis* y de unos 3 cm en esta (Zizka et al. 2013).
 
-> Fuente: Ficha de clasificación de especies, 20.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Hábitat
 
 Crece en intersticios de las rocas de los faldeos costeros que miran al mar, al norte de La Serena (Varadarajan y Flores 1990), entre 20 y 150 m (Flores 2015), junto a vegetación del matorral costero (Zizka et al. 2013), como *Trichocereus*, *Nolana* y *Oxalis gigantea*. El clima del sector costero es estepario costero, con influencia hasta unos 40 km al interior, de humedad y nubosidad, precipitaciones medias de unos 130 mm anuales y temperaturas moderadas (BCN 2020). El área de ocupación se estima en 4,75 km².
-
-> Fuente: Ficha de clasificación de especies, 20.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Distribución
 
 Endémica de Chile, en la provincia del Elqui, Coquimbo (Flores 2015), con Chungungo como el área de mayor presencia. El límite norte estaría en Los Choros (A. Flores, com. pers.) y el sur, en el puente Juan Soldado (Flores y Watson 2000); hay registros más al sur, hasta punta Poroto, pero esos individuos pueden haber desaparecido (G. Rojas, com. pers.) y no se consideran. Con veinte registros de presencia (bibliografía y datos de expertos, de 1987 a 2018), se calcula una superficie de presencia de 215 km² (polígono envolvente).
 
-> Fuente: Ficha de clasificación de especies, 20.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Población
 
 El tamaño poblacional es incierto: en 1990 Varadarajan y Flores conocían una única población de unos 20 individuos, y hacia 2023 se identificaron 24 registros de presencia con expertos, bases de datos y bibliografía, aunque los de punta Poroto pueden haber desaparecido. Quezada (2017) no halló juveniles, pero sí reproducción vegetativa. Con los pocos datos disponibles, las poblaciones parecen estables, pues el número no ha crecido mucho desde 1990, pero su hábitat sufre diversas amenazas que podrían bajarlas si no se controlan.
-
-> Fuente: Ficha de clasificación de especies, 20.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Amenazas
 

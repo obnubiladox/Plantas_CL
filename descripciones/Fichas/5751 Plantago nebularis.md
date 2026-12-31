@@ -6,19 +6,13 @@ Hierba perenne de roseta basal que alcanza 35 cm. Tiene una raíz principal mode
 
 Rahn (1983) estimó que los ejemplares de esta especie eran distintos de *Plantago johnstonii* Pilger, pero la ubicó bajo ese nombre por no disponer de muestras de Morro Moreno. Después, Hassemer et al. (2018) la reconocieron como especie nueva, diferente de *P. johnstonii*.
 
-> Fuente: Ficha de clasificación de especies, 18.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Hábitat
 
 Según la bibliografía y el trabajo de terreno en el Parque Nacional Morro Moreno, la especie vive solo en la parte alta del Morro, sobre todo entre los 750 y 800 m.s.n.m., donde la niebla del Océano Pacífico cubre a menudo las laderas. Allí crece principalmente entre rocas, en las exposiciones suroeste. Para Gajardo (1994) se restringiría al Desierto Costero de Tocopilla; para Luebert & Pliscoff (2006), estaría en el piso Matorral desértico tropical-mediterráneo costero de *Ephedra breana* y *Eulychnia iquiquensis*. Con los datos de distribución se calcula una extensión de la presencia de 0,239 km2.
 
-> Fuente: Ficha de clasificación de especies, 18.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Distribución
 
 Es endémica local de Morro Moreno (Región de Antofagasta) y solo se conoce por tres ejemplares. Los dos primeros los recolectó O. Zöllner en el Cerro Moreno (Zöllner #3302 en 1969 y Zöllner #7125 en 1973); el tercero, el equipo del Banco Base de Semillas de INIA (K. Araya s.n.) en 2021, en la misma localidad.
-
-> Fuente: Ficha de clasificación de especies, 18.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Población
 
@@ -29,8 +23,6 @@ En un estudio de terreno de noviembre de 2020, el equipo del Banco Base de Semil
 ### Tendencias poblacionales actuales
 
 Como la especie solo se conoce por pocos ejemplares colectados, no hay mayor información sobre su tendencia. Aunque se indica que la muestra de 1969 (O. Zöllner #3302) proviene de los 1.000 msnm, en 2020 no se hallaron individuos sobre los 800 msnm. Se estima necesario un muestreo más intenso en la zona.
-
-> Fuente: Ficha de clasificación de especies, 18.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Amenazas
 

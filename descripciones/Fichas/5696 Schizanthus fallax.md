@@ -10,13 +10,9 @@ La corola es zigomorfa, de rosada a púrpura (azul al herborizar), de 6.3–7.0 
 
 Los estaminodios son 3: los 2 adaxiales, de filamentos blancos de 0.4–0.7 mm, están completamente desarrollados y forman un tubo interno que contiene néctar, con anteras vestigiales; el abaxial está muy reducido, incluido en el tubo de la corola y con anteras vestigiales. El estilo es erecto, persistente e incluido en el tubo, de 1.8–3.4 mm. El ovario es súpero, elipsoide y glabro, de 0.6–1.0 mm de largo y 1.6–2.2 mm de ancho, y tiene un nectario en su cara adaxial. El fruto es una cápsula seca, café y anchamente elipsoide, de 5.0–5.25 × 2.7–2.9 mm. Las semillas son negras, levemente reniformes, de 0.8–0.9 × 0.9–1.0 mm, reticuladas, con paredes gruesas y derechas.
 
-> Fuente: Ficha de clasificación de especies, 18.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Biología
 
 Florece y fructifica entre junio y diciembre.
-
-> Fuente: Ficha de clasificación de especies, 18.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Hábitat
 
@@ -24,13 +20,9 @@ Florece y fructifica entre junio y diciembre.
 
 Su extensión de ocurrencia (EOO) es de 1291 km2 y su área de ocupación (AOO), de 32 km2.
 
-> Fuente: Ficha de clasificación de especies, 18.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Distribución
 
 La distribución, endémica del norte de Chile, abarca la franja costera de 370 km descrita en la sección Hábitat, entre el Cerro Camaraca (18°40’ S) y Tocopilla (22°03’ S), con EOO de 1291 km2 y AOO de 32 km2.
-
-> Fuente: Ficha de clasificación de especies, 18.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Población
 
@@ -41,8 +33,6 @@ No hay estudios que estimen el tamaño de las poblaciones de *Schizanthus fallax
 ### Tendencias poblacionales actuales
 
 Los ecosistemas de niebla vienen perdiendo superficie desde hace dos siglos, y el ritmo se aceleró en el último medio siglo (Schulz et al. 2011); las causas son el cambio climático, el adelgazamiento de la capa de niebla, las sequías prolongadas y la erosión que provocan lluvias extremas y aluviones. Es muy probable, entonces, que la población de *Schizanthus fallax* haya mermado de forma considerable y que muchas subpoblaciones se hayan extinguido a nivel local. Luebert & Pliscoff (2017) proyectan que los pisos vegetacionales donde habita (Matorral desértico tropical costero de *Nolana sedifolia* / *Eulychnia iquiquensis* y Matorral desértico tropical-mediterráneo costero de *Ephedra breana* / *Eulychnia iquiquensis*) perderán 46,9 y 68,7% de su superficie, respectivamente, en el escenario de cambio climático 2.6 para 2040-2070. Entre las actividades humanas que hoy reducen su población están la minería y el uso de vehículos motorizados y 4x4 donde vive. Todas sus poblaciones coinciden con faenas o concesiones mineras: Minera San Marcos (Punta Gruesa, Iquique), Mina Guanacos (Punta Lobos, Iquique) y Mina Paiquina (Chipana, Iquique). Es muy probable que la minería haya destruido poblaciones sin que su presencia se considerara en los estudios de línea base, por lo irregular de su aparición, exclusiva de años lluviosos.
-
-> Fuente: Ficha de clasificación de especies, 18.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Amenazas
 

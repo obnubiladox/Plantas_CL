@@ -6,27 +6,19 @@ El género se distribuye en Sudamérica, Tasmania, Nueva Zelandia, Australia, Nu
 
 En laderas bajas de ambas cordilleras forma un ecotono con la vegetación esclerófila; en valles más húmedos se asocia con *N. obliqua* y con el híbrido *N. leonii*, y en las cumbres, con *Quillaja saponaria* y *Lithraea caustica* (Hechenleitner et al. 2005). En los Andes está entre 400 y 1.100 m, adaptada a las sequías prolongadas del clima mediterráneo; en altitudes altas y sitios más sombríos crece con *N. dombeyi* y *N. alpina*, y en cerros más secos forma rodales puros, a veces con *Azara petiolaris*, *Gaultheria phillyreifolia*, *Quillaja saponaria* y *Sophora cassioides* (Hechenleitner et al. 2005).
 
-> Fuente: Ficha de clasificación de especies, 7.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Hábitat
 
 Pertenece a los bosques caducifolios mediterráneos dominados por *N. glauca* y *N. macrocarpa* (Luebert y Pliscoff 2005). Es común en los tipos forestales Roble-Hualo y Ciprés de la Cordillera (Del Fierro y Pancel 1998) y participa en la comunidad de *N. glauca*–*Azara petiolaris* en los sectores menos favorables del Bosque Caducifolio Maulino. En quebradas y laderas sur más húmedas, el hualo integra la comunidad de *N. glauca*–*Gevuina avellana*, con otras especies relictuales amenazadas como *N. alessandrii* (ruil) y *Gomortega keule* (queule); también se asocia con *N. obliqua* y *Austrocedrus chilensis* (Gajardo 1994). Crece en terrenos de fuerte pendiente, mezclada con especies del bosque de Chile central como *Cryptocarya alba*, *Lithraea caustica*, *Citronella mucronata*, *Aristotelia chilensis* y *Lomatia hirsuta*; en algunos lugares de la cordillera de la Costa, junto a *N. obliqua*, *N. alessandrii* y *N. leonii*, domina el dosel (Donoso 1993, 1996; Del Fierro y Pancel 1998). Se desarrolla entre 400–600 y 1.100 m. En su límite norte solo forma pequeños rodales aislados en las partes altas de la cordillera, sobre todo la de la Costa (Serra et al. 1986). Ocupa suelos pedregosos y delgados y evita los muy húmedos y las bajas temperaturas; en la cordillera de la Costa, donde domina el bosque (Rodríguez et al. 2005), vive en suelos de origen metamórfico, y en los Andes en suelos variados. En los mejores sitios y a mayor altitud la reemplaza *N. obliqua* (Donoso 1993, Ibarra y Mourgues 1976). El Comité de Clasificación de Especies (2007) considera que la cifra de Del Fierro y Pancel (1998) para la extensión de presencia (12.775 km²) corresponde más bien al área de ocupación, pues suma áreas disjuntas. Según el Catastro del Bosque Nativo (CONAF-CONAMA 1999), el tipo forestal Roble-Hualo ocupa 1.883 km² (1.896 km² en 2009), el 1,4 % de los bosques nativos de Chile. Se estima un tiempo generacional de 15 años, es decir 45 años para tres generaciones (Comité de Clasificación de Especies, com. pers. 2007).
 
-> Fuente: Ficha de clasificación de especies, 7.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Distribución
 
 Su distribución es discontinua entre la cordillera de la Costa y la de los Andes, desde la provincia de Cachapoal (33°52' S, O'Higgins) hasta la de Biobío (37°27' S, 71°58' O) (Hechenleitner et al. 2005). El límite sur está 0,5 km al noreste de Quilleco (340 m), en el borde oriental del llano central, provincia de Biobío (Le Quesne y Sandoval 2001). En la cordillera de la Costa ocupa entre 150 y 800 m y en los Andes, bajo los 1.200 m (Rodríguez et al. 1983, Serra et al. 1986, San Martín y Donoso 1996). Casi todos los rodales puros del rango costero (bosque maulino) se cortaron y los terrenos se convirtieron en plantaciones de *Pinus radiata* (González 1998), por lo que su distribución en la cordillera de la Costa es discontinua.
-
-> Fuente: Ficha de clasificación de especies, 7.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Población
 
 En los Andes forma grandes masas boscosas, desde la precordillera de Molina (Maule, 35°10' S, 71°00' O) hasta las cercanías de San Fabián de Alico (Biobío, 36°32' S, 71°25' O). En el sur es dominante en el Bosque Caducifolio Maulino y, con *N. obliqua*, constituye el Bosque Caducifolio de la cordillera de Linares (Serra et al. 1986). Las subpoblaciones andinas han sufrido la transformación gradual del bosque nativo en matorrales y plantaciones exóticas por prácticas de floreo (Altamirano y Lara 2010), proceso que fragmenta y produce bosques de baja calidad con efectos negativos en los ecosistemas. La mayor parte son renovales de estructura, composición y densidad muy heterogéneas (Serra et al. 1986); la regeneración en rodales viejos es muy buena (González 1996).
 
 La masa boscosa actual se reduce a escasos rodales aún no explotados desde las cercanías de Alhué (Región Metropolitana) hasta la provincia de Ñuble (Serra et al. 1986). La mayor concentración está en la costa de las provincias de Talca y Cauquenes (Maule), donde forma masas continuas importantes. Es una especie pionera, localmente abundante; tras abrirse un claro, su crecimiento secundario es muy vigoroso, sobre todo por rebrotes de raíz (Donoso 1993, 1996; Del Fierro y Pancel 1998). Un estudio reciente (Altamirano y Lara 2010), con imágenes satelitales de un sector preandino del Maule, muestra que entre 1989 y 2003 la cobertura de bosque nativo bajó de 51.375 ha a 28.848 ha: una reducción de 44 % en 14 años, con una tasa anual de deforestación de 4,1 % (1.613 ha/año).
-
-> Fuente: Ficha de clasificación de especies, 7.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Amenazas
 

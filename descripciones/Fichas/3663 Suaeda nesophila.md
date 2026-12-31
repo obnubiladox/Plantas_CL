@@ -6,19 +6,13 @@ Arbusto perenne y pulvinado, ginomonoico, muy ramificado, de hasta 30 cm y aspec
 
 Teillier (1996) coincide con I. M. Johnston (1935) en que está más emparentada con *Suaeda foliosa* que con *S. divaricata*, pero difiere de *S. foliosa* en su crecimiento pulvinado y en el largo de las hojas.
 
-> Fuente: Ficha de clasificación de especies, 13.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Hábitat
 
 Vive entre 0 y 100 m de altitud, en laderas con lava volcánica (Hoffmann y Teillier 1991).
 
-> Fuente: Ficha de clasificación de especies, 13.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Distribución
 
 Isla San Ambrosio (2,2 km²) e isla San Félix (1,4 km²), en las islas Desventuradas (Teillier 1996), Región de Valparaíso, Chile.
-
-> Fuente: Ficha de clasificación de especies, 13.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Amenazas
 

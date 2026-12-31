@@ -6,25 +6,17 @@
 
 Las flores, dimorfas y amarillo pálido, son 8–11 marginales, femeninas, con tubo glabro de 3,5–4,1 mm y lígula anchamente elíptica, cortamente tridentada, de 4,5–5,5 × 2,2–2,5 mm, y 45–55 del disco, con corola tubulosa de 7–8 mm, pentadentada, de dientes triangulares de 0,6–0,8 mm, margen engrosado, algo cuculado y nervadura central poco notoria. Los aquenios, cilíndricos y acostillados, son densamente papiloso-pubescentes y miden 2,5–3 mm (Marticorena et al. 1974).
 
-> Fuente: Ficha de clasificación de especies, 6.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Hábitat
 
 No hay antecedentes sobre sus preferencias de hábitat ni datos para calcular el área de ocupación (Squeo et al. 2008). Según la clasificación vegetacional, se encontraría en el Desierto Estepario de El Salvador (Gajardo 1995).
-
-> Fuente: Ficha de clasificación de especies, 6.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Distribución
 
 Es endémica de la Región de Atacama y solo se conoce de dos poblaciones de la provincia de Chañaral, en el camino de Potrerillos al salar de Pedernales, en la quebrada Casa de Fuerza (26°23' S, 69°22' O), a 3.100 y 3.370 m s. n. m. (Squeo et al. 2008). Para estimar la extensión de la presencia se supuso una separación de 15 km entre ambas poblaciones y un ancho de 10 km, lo que da 150 km².
 
-> Fuente: Ficha de clasificación de especies, 6.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Población
 
 No hay datos de tamaño, abundancia relativa ni estructura de la población, ni antecedentes de su tendencia actual (Squeo et al. 2008). Solo tiene tres recolectas de herbario, todas de los últimos 50 años, en dos poblaciones (Squeo et al. 2008).
-
-> Fuente: Ficha de clasificación de especies, 6.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Amenazas
 

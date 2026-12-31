@@ -10,13 +10,9 @@ El chuve es un arbusto que suele medir unos 2 m de alto, aunque puede llegar a 4
 
 Se usó para fabricar flechas y hoy se emplea como ornamental y puede servir como cerco vivo.
 
-> Fuente: Ficha de clasificación de especies, 17.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Hábitat
 
 Belmonte (1976) observó una población de *Tecoma fulva* que formaba una enramada de más de 2 m de alto en la ribera norte del río San José, a lo largo de varios kilómetros, desde el km 3 hasta al menos el km 37–38. Sin embargo, los movimientos de tierra para ensanchar la caja del río ante la "bajada del río" de las lluvias de verano, hechos con maquinaria de Vialidad, arrasaron con toda la vegetación ribereña, y esa población también desapareció.
-
-> Fuente: Ficha de clasificación de especies, 17.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Distribución
 
@@ -26,13 +22,9 @@ Los chuvales son casi exclusivos del valle de Azapa. En el valle de Lluta se han
 
 Hoy, en el sector de Sobraya se construyó una escuela pública y, como en todo el valle, todas las explanadas se han convertido en sombreaderos para cultivar hortalizas, contiguos unos a otros en toda su extensión, sin dejar espacio para matorrales. De forma natural no se identifica un chuval en ningún lugar del valle: solo crecen ejemplares aislados a la orilla del camino de Azapa, sobre todo entre el km 25 y, como máximo, el km 43, donde comienzan los cultivos intensivos de hortalizas (C. Huerta, Centro Ecológico Borde Río, obs. pers.; E. Belmonte, obs. pers.).
 
-> Fuente: Ficha de clasificación de especies, 17.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Población
 
 Se estima que la especie ha disminuido más del 90 % (E. Belmonte, obs. pers.).
-
-> Fuente: Ficha de clasificación de especies, 17.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Amenazas
 

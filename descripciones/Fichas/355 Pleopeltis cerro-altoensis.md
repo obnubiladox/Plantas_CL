@@ -6,25 +6,17 @@ Helecho epilítico de rizoma rastrero y ramificado, de 2,5–3 mm de diámetro (
 
 Este taxón es una nototespecie por su origen híbrido, algo poco frecuente en las plantas del archipiélago Juan Fernández (Stuessy et al. 2017, Penneckamp 2018). Nota taxonómica: A. Marticorena y R. Rodríguez dudan de la hipótesis de su origen híbrido.
 
-> Fuente: Ficha de clasificación de especies, 17.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Hábitat
 
 La población se limita a cuatro pequeños parches cercanos entre sí, en bordes de roca con una delgada capa de tierra, expuestos al viento en acantilados volcánicos, a unos 300 m s.n.m. La especie puede rebrotar tras períodos de sequía estacional (Danton et al. 2015). Como faltan las coordenadas de esos parches, no se puede calcular el área de ocupación exacta, pero se infiere que no supera los 0,01 km².
-
-> Fuente: Ficha de clasificación de especies, 17.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Distribución
 
 Es un híbrido entre *Pleopeltis macrocarpa* (Bory ex Willd.) Kaulf. y *Pleopeltis masafuerae* de la Sota, endémico de la isla Robinson Crusoe (Masatierra), en el archipiélago Juan Fernández, en el lado sur del cerro Alto (Danton et al. 2015). Por la escasa superficie que abarca y por observaciones de terreno, se infiere una extensión de presencia menor a 0,01 km².
 
-> Fuente: Ficha de clasificación de especies, 17.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Población
 
 Danton et al. (2015) indican cuatro subpoblaciones en un área acotada de un flanco del cerro Alto, donde las plantas crecen sobre roca en el acantilado. No se encontraron antecedentes sobre la tendencia poblacional actual.
-
-> Fuente: Ficha de clasificación de especies, 17.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Amenazas
 

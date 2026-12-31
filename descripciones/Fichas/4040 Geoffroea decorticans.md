@@ -6,8 +6,6 @@
 
 El chañar se reproduce por semillas o por raíces gemíferas (Giménez et al. 2013). Los brotes laterales, los de la base del tallo y las raíces gemíferas rebrotan con vigor cuando el árbol sufre cortes o quemaduras (Giménez et al. 2013). Es facultativamente xenógama: la polinización ocurre con polinizadores (cerca del 70 %) o sin ellos (cerca del 30 %) (Eynard y Galetto 2002).
 
-> Fuente: Ficha de clasificación de especies, 17.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Hábitat
 
 En Chile habita en el norte, desde la provincia de Arica (Región XV) hasta la de Elqui (Región IV), desde el nivel del mar hasta los 2.400 m, y ocasionalmente hasta los 3.000 m. Se asocia a *Prosopis chilensis* (algarrobo), *P. flexuosa* (algarroba), *P. alba* (algarrobo blanco), *Acacia caven* (espino), *Atriplex deserticola* (cachiyuyo) y *Distichlis spicata* (pasto salado), en pequeños rodales naturales de unas 20 ha o mayores, pero de estructura rala (Red Latinoamericana de Cooperación Técnica en Sistemas Agroforestales, FAO).
@@ -15,8 +13,6 @@ En Chile habita en el norte, desde la provincia de Arica (Región XV) hasta la d
 Requiere agua subterránea subsuperficial, tanto en zonas de riego controlado, como San Pedro de Atacama, como por eventos aluvionales en la cuenca del río Copiapó.
 
 Los chañares viven agrupados en pequeños bosques, de forma discontinua a lo largo del desierto de Atacama, en valles, quebradas, oasis y cerca de poblados humanos, por lo general donde hay agua subterránea y niebla (Contreras et al. 2018). No hay información sobre la dispersión de sus semillas por aves o camélidos como el guanaco (*Lama guanicoe*) en el desierto de Atacama. La especie se relaciona estrechamente con *Geoffroea spinosa* Jacq., que habita en la periferia del Amazonas (Lamarque et al. 2009) pero no en Chile. En Argentina se han identificado dos especies del género, *G. striata* Morong y *G. decorticans* (Orrabalis 2014); sin embargo, Lamarque et al. (2009) señalan tres especies y dos variedades: *G. striata* (Willd.) Morong, *G. spinosa* y *G. decorticans* var. *decorticans* y var. *subtropicalis*.
-
-> Fuente: Ficha de clasificación de especies, 17.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Distribución
 
@@ -26,8 +22,6 @@ En Chile se encuentra desde la Región de Arica y Parinacota (valles de Lluta y 
 
 A partir del análisis cartográfico de los catastros de recursos vegetacionales nativos de la macrozona norte (CONAF Arica y Parinacota 2013, Tarapacá 2017, Antofagasta en ejecución 2020, Atacama 2019 y Coquimbo 2015) se puede aproximar la superficie que ocupa la especie en cada región. En esos catastros, para el uso de suelo "bosque", la unidad mínima cartografiable fue la definición legal (Ley 20.283, art. 2): sitio poblado con formaciones vegetales donde predominan los árboles, con al menos 5.000 m², un ancho mínimo de 40 m y una cobertura de copa superior al 10 % en condiciones áridas y semiáridas o al 25 % en condiciones más favorables, sin restricción de altura de los estratos arbóreos.
 
-> Fuente: Ficha de clasificación de especies, 17.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Interacciones con otras especies
 
 En los valles interiores de Arica y Parinacota, el picaflor de Arica (*Eulidia yarrellii*), en peligro crítico según el DS 06/2017 MMA (13.er proceso RCE), interactúa con la floración del chañar, cuyo néctar le sirve de alimento en el período reproductivo (Estades y Aguirre 2009).
@@ -35,8 +29,6 @@ En los valles interiores de Arica y Parinacota, el picaflor de Arica (*Eulidia y
 Probablemente es el ave más amenazada de Chile, con alta probabilidad de extinguirse en la próxima década por la pérdida de su hábitat y por su distribución, restringida a tres valles de la región: Azapa (18°32' S, 70°10' O), Vítor (Codpa y Chaca, 18°49' S, 70°08' O) y Camarones (19°01' S, 69°52' O). Su dieta se basa en el néctar de flores, muchas de las cuales han desarrollado adaptaciones para atraer aves polinizadoras (ornitofilia); pero, por el pequeño tamaño de su pico, tiende a visitar flores más aptas para insectos. Una de las más importantes en su alimentación es la del chañar, a la que suelen asociarse los territorios de los machos en la época reproductiva. De los atributos del hábitat evaluados en ese período, la única variable significativa para la abundancia del picaflor fue la cobertura de árboles: hay más individuos donde hay más cobertura (Herreros de Lartundo y Tala González 2011).
 
 En cuatro décadas pasó de ser, al parecer, el picaflor más común de los valles del norte de Chile a ser el más escaso, y fue declarado oficialmente "en peligro". Desde la primera estimación poblacional, en 2003, la población disminuyó más de un 70 %, a menos de 400 individuos estimados en 2009. Además, las últimas evaluaciones en el sur de Perú sugieren que allí está extinta. A septiembre de 2010 quedaban tres núcleos poblacionales, en los valles de Azapa, Vítor y Camarones. El retroceso es más marcado en Azapa, por la mayor intervención agrícola. Como la especie tiene una altísima fidelidad al sitio, los individuos parecen no responder bien al deterioro de su hábitat: en vez de moverse cuando las condiciones empeoran, permanecen hasta el último momento (Herreros de Lartundo y Tala González 2011).
-
-> Fuente: Ficha de clasificación de especies, 17.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Población
 
@@ -62,8 +54,6 @@ El catastro regional de bosque nativo 2019 de Atacama permite inferir 1.417,9 ha
 
 Se recomienda proteger las poblaciones de los valles de Azapa y Chaca (Arica y Parinacota) y otras de bosques relictos, como el valle de Copiapó, pues son poblaciones únicas en Chile; y la de Pachica, con sus problemas de conservación, tal vez naturales (Contreras et al. 2019).
 
-> Fuente: Ficha de clasificación de especies, 17.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Amenazas
 
 ### Extracción de agua
@@ -77,8 +67,6 @@ Según el estudio "Actualización de la modelación integrada y subterránea del
 ### Amenazas naturales: aluviones
 
 Las lluvias y aluviones del 25 de marzo de 2015 en Atacama transformaron por completo el sector bajo de la cuenca del río Copiapó. La fuerza de arrastre y el depósito de material afectaron negativamente al relicto de chañares de Piedra Colgada, y la maquinaria que hizo la limpieza posterior causó otros daños. Algunos sectores de chañares sirvieron de barrera natural ante el aluvión, al encajonar el cauce y evitar mayor socavamiento.
-
-> Fuente: Ficha de clasificación de especies, 17.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Usos
 

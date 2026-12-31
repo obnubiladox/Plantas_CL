@@ -10,13 +10,9 @@ Hierbas perennes y glabras, de hasta 20 cm de alto. Las hojas forman roseta, son
 
 Florece entre diciembre y febrero y fructifica en enero (Finot et al. 2018). Presenta síndrome de polinización por melitofilia, es decir, depende sobre todo de abejas (Finot et al. 2018). Se propaga por semillas y de forma vegetativa mediante rizomas (Letelier et al. 2013).
 
-> Fuente: Ficha de clasificación de especies, 17.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Hábitat
 
 Prefiere laderas de rocas sueltas, acarreos o cascajos de cordillera (Muñoz-Schick y Moreira-Muñoz 2003, Finot et al. 2018, Muñoz-Schick y Arroyo 2019).
-
-> Fuente: Ficha de clasificación de especies, 17.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Distribución
 
@@ -26,15 +22,11 @@ Su distribución ha sido controvertida: como es morfológicamente afín a otras 
 
 La extensión de presencia es de 6.811 km². Los registros provienen de los herbarios CONC (Universidad de Concepción), SGO (Museo Nacional de Historia Natural) y JBN (Jardín Botánico Nacional).
 
-> Fuente: Ficha de clasificación de especies, 17.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Población
 
 En la Región de Valparaíso puede ser localmente abundante, como en la vertiente oriental del valle Juncal (provincia de Los Andes), donde se excluyó el ganado. En la vertiente occidental del mismo valle, en cambio, su presencia es más bien ocasional por la presencia permanente de ganado bovino. Algo similar ocurre en los cajones de los ríos Rocín y Chilón (límite norte de su distribución, provincia de San Felipe), donde las poblaciones son poco numerosas, probablemente por la presión ganadera y la grave sequía de la zona (observación personal). En algunas localidades andinas de la Región de O'Higgins, como Las Leñas y laguna El Yeso, se han observado grandes manchones (Muñoz-Schick y Arroyo 2019).
 
 Su abundancia ha disminuido en la Región de Valparaíso, sobre todo por la herbivoría de bovinos y caprinos, la sequía y la destrucción del hábitat por proyectos mineros. En la Región de O'Higgins sus poblaciones probablemente se mantienen estables, aunque no se han hecho estudios demográficos.
-
-> Fuente: Ficha de clasificación de especies, 17.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Amenazas
 

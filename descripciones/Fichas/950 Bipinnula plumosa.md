@@ -4,25 +4,17 @@
 
 *Bipinnula* reúne seis especies de orquídeas terrestres endémicas de Chile, que se reconocen por el ápice plumoso o alargado de sus sépalos laterales verdes (Novoa et al. 2015). *B. plumosa* es una hierba perenne y erecta de hasta 50 cm, de raíces fasciculadas y tuberiformes. Las hojas envuelven el escapo en su base y las superiores son angostamente fasciculadas, de ápice agudo, borde liso y haz brillante. El escapo, cilíndrico y grueso, lleva hojas caulinares membranáceas. La inflorescencia es un racimo terminal de pocas flores, con una bráctea floral foliosa de nervios paralelos, más larga que el ovario, que envuelve la flor. Los sépalos laterales, verdes y lanceolados, de 2–2,2 cm, tienen una prolongación filiforme de 4–4,2 cm con cilios finos de 0,8–1 cm en ambos márgenes; los pétalos laterales son lanceolados y agudos. El labelo, de base ancha y angosto hacia el ápice, es blanco, con 7 hileras de papilas verdes y cilios en el margen exterior que se alargan hacia la punta (Novoa et al. 2015). Florece en primavera (septiembre–noviembre) y fructifica entre noviembre y diciembre (Mujica y Cisternas, obs. pers.).
 
-> Fuente: Ficha de clasificación de especies, 20.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Hábitat
 
 Vive en el estrato bajo de bosques esclerófilos de laderas cordilleranas de exposición sur y sureste, con litre, quillay, peumo, boldo y belloto (Elórtegui y Novoa 2008; Mujica et al. 2016). Con una grilla de 4 km² por localidad (UICN 2012), el área de ocupación es de 128 km².
-
-> Fuente: Ficha de clasificación de especies, 20.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Distribución
 
 Es endémica de Chile central y habita sitios montañosos sobre 1.000 m, desde Salamanca (Coquimbo, 31° S) hasta Curicó (Maule, 34° S) (Elórtegui y Novoa 2008; Novoa et al. 2015; Mujica et al. 2016). Según colectas de herbario y registros de iNaturalist, la extensión de presencia es de 19.051 km². Algunos registros quedan fuera por carecer de coordenadas ubicables en el territorio nacional.
 
-> Fuente: Ficha de clasificación de especies, 20.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Población
 
 Su distribución tiende a ser parchosa y dispersa, con poblaciones estimadas de 8–30 individuos en pequeños grupos, en áreas de menos de 100 m² y no siempre continuas (Mujica et al. 2016). En Río Clarillo y Los Andes solo se vieron 7 y 8 individuos en 2016. Las poblaciones parecen estables, pero con bajo o nulo reclutamiento de juveniles (Mujica y Cisternas, com. pers.).
-
-> Fuente: Ficha de clasificación de especies, 20.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Amenazas
 

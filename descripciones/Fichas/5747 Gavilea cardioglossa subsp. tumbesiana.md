@@ -8,25 +8,17 @@ Tallo con hojas en la base: las inferiores, aovado-lanceoladas y agudas, y las s
 
 Es una orquídea de la sección *Anadenia* de *Gavilea*, que reúne a las especies sureñas del género, que carecen de caudículas y tienen labelos apenas trilobulados. No tiene subespecies ni variedades.
 
-> Fuente: Ficha de clasificación de especies, 6.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Hábitat
 
 La población que citó Reiche (1910) crecía en la Cordillera Pelada, en bosques degradados de alerce costero. El único individuo encontrado hoy crece en bosque de *Nothofagus dombeyi* sobre suelos volcánicos. El área de ocupación estimada es de 0,0001 km².
-
-> Fuente: Ficha de clasificación de especies, 6.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Distribución
 
 *Gavilea cardioglossa* es endémica de Chile. Reiche (1910) indica que crece en la provincia de Valdivia, Cordillera Pelada (40°10' S, 73°30' O), y que solo vio un ejemplar de herbario recolectado en 1872. Hoy se conoce una sola planta, hallada en el Parque Nacional Villarrica, en bosques de coigüe sobre suelos de lava volcánica, antes de la zona de andariveles (39°22'26,61" S, 71°56'31,37" O; Mauricio Cisternas B., com. pers.). La extensión de la presencia estimada es de 0,0001 km².
 
-> Fuente: Ficha de clasificación de especies, 6.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Población
 
 Solo se ha observado un individuo (Mauricio Cisternas B., com. pers.). La tendencia es desconocida, pero hay que intensificar las prospecciones en el norte de la Región de Valdivia.
-
-> Fuente: Ficha de clasificación de especies, 6.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Amenazas
 

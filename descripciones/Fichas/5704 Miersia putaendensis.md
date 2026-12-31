@@ -22,21 +22,15 @@ Florece entre julio y agosto y fructifica entre septiembre y octubre.
 
 *Miersia putaendensis* se parece a *M. leporina* en tener dos apéndices florales, pero difieren en su forma y disposición: en la primera están dirigidos al frente y son enteros, lineales o cuneados, de ápice truncado, dentado y deflexo, mientras que en *M. leporina* son erectos, enteros o divididos y lanceolados. También se asemeja a *M. cornuta* por su tubo estaminal giboso blanco y sus tépalos reflejos; sin embargo, esta tiene seis apéndices florales alrededor de un tubo estaminal púrpura reflexo, y *M. putaendensis* tiene dos apéndices y un tubo estaminal blanco cuyo lóbulo frontal lleva una mancha púrpura (Cádiz-Véliz 2021).
 
-> Fuente: Ficha de clasificación de especies, 18.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Hábitat
 
 Vive en laderas de exposición sur, en acantilados o pendientes empinadas con abundante vegetación nativa, dentro de bosque y matorral esclerófilo con *Quillaja saponaria*, *Porlieria chilensis*, *Lithraea caustica* y *Colliguaja odorifera*, en sitios relativamente sombreados bajo el dosel. Se presenta entre los 830 y 920 m sobre el nivel del mar (Cádiz-Véliz 2021).
-
-> Fuente: Ficha de clasificación de especies, 18.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Población
 
 ### Tamaño y estructura poblacional
 
 Solo se conoce en la localidad tipo, donde se informó una población de menos de 50 individuos en unos 500 m2; no se ha confirmado su presencia en zonas cercanas (Cádiz-Véliz 2021).
-
-> Fuente: Ficha de clasificación de especies, 18.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Amenazas
 

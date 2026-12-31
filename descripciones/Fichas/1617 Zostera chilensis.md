@@ -6,19 +6,13 @@ Es una planta perenne con rizomas herbáceos, rastreros y casi siempre arqueados
 
 Los tallos erectos brotan por lo común del extremo del rizoma, se hacen nervudos y de tono marrón oscuro a negro, y alcanzan 40–100 cm con 20 o más entrenudos de 20–50 mm; rara vez se ramifican en la parte alta. Cada nodo lleva una hoja, que cae en los nodos basales pero se conserva en los 5–8 nodos distales, donde se agrupan en el extremo del tallo. Sus entrenudos tienen 4–6 haces vasculares corticales (2–3 por lado de la estela) y pocos haces fibrosos junto a la estela y en la corteza externa. El profilo, que se desprende pronto, es solo una vaina alargada de 15–20 × 1,5–2 mm, membranosa y transparente, con 3 venas longitudinales anchas; la media llega a la punta y las laterales se unen a ella bajo el ápice recto. La vaina de la hoja mide 5–7 cm × 2–3 mm, y la hoja se parece a la vegetativa: lineal, de 20–25 cm × 0,7–1,5 mm, con 3 venas longitudinales y ápice con muescas. No se han observado brácteas, flores ni frutos.
 
-> Fuente: Ficha de clasificación de especies, 17.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Hábitat
 
 *Zostera chilensis* crece en lugares abrigados del oleaje, sobre arena, y arma una comunidad singular por las especies que la componen, como el picnogónido *Achelia assimilis* (Haswell 1884), descrito por González y Edding (1990a). En las dos zonas donde existe, abarca desde el intermareal medio hasta los 6–7 m de profundidad. Tanto en Puerto Aldea (Coquimbo) como en Bahía Salado (Atacama), la pradera se ubica de modo similar, tras una península importante que la protege de las marejadas y de los vientos dominantes. Las dos praderas conocidas en Chile ocupan un área total de 347 ha (3,47 km²) (Phillips et al. 1983, González 1990).
 
-> Fuente: Ficha de clasificación de especies, 17.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Distribución
 
 Se estableció originalmente como endémica, de ahí su nombre *chilensis*. Se distribuye en tres subpoblaciones: Caleta Chascos, Bahía Salado (Atacama; 27°41'23,84" S, 70°59'59,43" O); Isla Damas (29°14'16,30" S, 71°31'21,44" O); y Puerto Aldea (Coquimbo; 30°17'36,40" S, 71°36'30,14" O).
-
-> Fuente: Ficha de clasificación de especies, 17.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Población
 
@@ -29,8 +23,6 @@ W. Stotz (com. pers.) indica que la pradera de Puerto Aldea ha disminuido en el 
 Tras el último tsunami, la pradera de Isla Damas quedó reducida a pequeños parches en sectores más profundos, de 5–10 m (obs. pers. de M. Edding).
 
 La pradera de Caleta Chascos se ha reducido por el aumento de *Ulva* en sectores someros y por la extracción de macroalgas como el huiro palo (*Lessonia trabeculata*) y el huiro canutillo o macro (*Macrocystis pyrifera*): al bajar su densidad, permiten el ingreso de corrientes que arrastran los sedimentos donde se afirma el pasto (obs. pers. de M. Edding).
-
-> Fuente: Ficha de clasificación de especies, 17.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Amenazas
 

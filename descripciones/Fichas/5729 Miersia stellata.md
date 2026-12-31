@@ -8,25 +8,17 @@ Es una hierba saxícola terrestre de bulbo ovoide, por lo común aplanado por cr
 
 Se diferencia de *M. humilis* por su estigma capitado (frente a trilobulado), sus seis apéndices florales planos y bífidos (frente a ninguno) y su tubo estaminal cilíndrico a urceolado con borde apical reflejo (frente a filamentos fusionados en su mitad basal que cubren el ovario sin formar tubo urceolado).
 
-> Fuente: Ficha de clasificación de especies, 20.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Hábitat
 
 Se registró en un afloramiento rocoso del cerro Quilhuica, en Lampa (~33,3° S), un cerro aislado entre la cordillera de la Costa y el valle de Santiago, orientado al sur, en el fondo de un arroyo a 600 m. Crece solo en grietas de roca con *Tristagma graminifolium*, rodeada de un matorral arborescente esclerófilo degradado de *Lithraea caustica*, *Quillaja saponaria* y *Porlieria chilensis* (García et al. 2022). En el estero Caleu vive en afloramientos orientados al sur y algo al suroeste, junto a la quebrada rocosa del estero, a 762 m, en grietas profundas con musgos y hepáticas, con *Viviania crenata*, *Asplenium papaverifolium*, *Chorizanthe peduncularis* y, en el fondo, *Escallonia* sp. y *Porlieria chilensis* en las laderas más pendientes. En Lampa el área de ocupación es de 120 m² (0,0001 km²) y en Caleu, de ~1 km² (obs. pers.).
-
-> Fuente: Ficha de clasificación de especies, 20.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Distribución
 
 Es endémica de la provincia de Chacabuco, Región Metropolitana, registrada solo en el cerro Quilhuica (norte de Lampa) y en el estero Caleu (Tiltil), entre 600 y 762 m. El área de ocupación entre ambas poblaciones, separadas 29 km, es de ~1,0001 km².
 
-> Fuente: Ficha de clasificación de especies, 20.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Población
 
 En la localidad tipo se reportó una población de menos de 100 individuos en unos 120 m² (García et al. 2022), y en Caleu, de ~100 individuos distribuidos de forma discontinua en 1 km² (obs. pers.).
-
-> Fuente: Ficha de clasificación de especies, 20.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Amenazas
 

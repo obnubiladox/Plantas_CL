@@ -15,8 +15,6 @@ Según el último tratamiento taxonómico del género (Morales-Fierro et al. 202
 
 Durante muchos años se la trató como parte de la variabilidad de *Schizanthus tricolor* Grau y E. Gronbach, mientras que el nombre *S. litoralis* Phil. se usaba para otra especie, *Schizanthus carlomunozii* V. Morales y Muñoz-Schick, descrita hace poco, que vive sobre todo en la Región de Coquimbo y llega a la de Valparaíso solo hasta Los Molles. La identidad de *S. litoralis* fue aclarada hace poco por Morales-Fierro et al. (2020).
 
-> Fuente: Ficha de clasificación de especies, 17.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Hábitat
 
 La var. *litoralis* se ha registrado sobre suelo arenoso (dunas y bancos de arena al borde de cursos de agua) y en fisuras de roqueríos costeros. En las dunas de Ritoque se la ha visto junto a eucaliptos y *Eschscholzia californica* Cham. (Papaveraceae).
@@ -26,8 +24,6 @@ En Pichicuy, la var. *humilis* crece sobre arena, en una angosta franja entre la
 En Playa Grande de Papudo, los individuos crecen en el borde superior de la playa, donde empiezan las construcciones, justo frente al condominio Punta del Rey (Olivares Bugueño, obs. pers.), entre *Ambrosia chamissonis* y *Carpobrotus chilensis* (Aizoaceae).
 
 Igual que con la extensión de presencia, se estimaron dos versiones del área de ocupación: una con todas las localidades conocidas del taxón (68 km²) y otra sin las que han desaparecido (48 km²).
-
-> Fuente: Ficha de clasificación de especies, 17.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Distribución
 
@@ -39,15 +35,11 @@ De las 19 localidades, seis se consideran desaparecidas por la urbanización del
 
 La var. *litoralis* está registrada en el Santuario Natural Dunas de Concón, con último registro en octubre de 2020 (S. Elórtegui, com. pers.). La var. *humilis* está en el Área de Protección Vecinal "Humedal de Pichicuy", administrada por la Municipalidad de La Ligua desde 2016.
 
-> Fuente: Ficha de clasificación de especies, 17.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Población
 
 Las observaciones de la última década indican que el número de individuos se relaciona directamente con las lluvias de los meses de invierno (Muñoz-Schick, obs. pers.). La mayor floración del período fue en la primavera de 2011, año de uno de los últimos episodios de El Niño (Chávez et al. 2019). Las lluvias invernales de junio de 2020 permitieron observar la especie en dos localidades donde no se registraba hacía más de una década: el Santuario de las Dunas de Concón (Elórtegui, obs. pers.) y Playa Grande de Papudo (Olivares Bugueño, obs. pers.).
 
 Las variedades reconocidas por Morales-Fierro et al. (2020) parecen no convivir: 17 localidades corresponden a la var. *litoralis* y solo se conocen dos de la var. *humilis*.
-
-> Fuente: Ficha de clasificación de especies, 17.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Amenazas
 

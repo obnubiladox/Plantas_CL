@@ -6,25 +6,17 @@ Hierba perenne y acuática. El cormo es globoso a lateralmente alargado, bilobul
 
 Los escasos datos ecológicos sugieren que se encuentra típicamente bajo los 200 m, en el margen de lagos y arroyos poco profundos. La reproducción vegetativa es frecuente, por yemas corticales, y produce megasporas y microsporas de enero a abril.
 
-> Fuente: Ficha de clasificación de especies, 10.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Hábitat
 
 Helecho acuático (Rodríguez et al. 2009). El área de ocupación en Chile es de 182 km².
-
-> Fuente: Ficha de clasificación de especies, 10.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Distribución
 
 Endémico de las regiones costeras bajas, desde La Araucanía hasta Magallanes y la Antártica Chilena. Los registros de los herbarios CONC y SGO incluyen el PN Nahuelbuta, el islote Rupanco, Chiloé (Llau-Llau), el lago Yulton, la isla Esmeralda, el río Paine, la isla Riesco y la laguna El Parrillar (1973–2009). La extensión de presencia es de 193.419 km². Está en las regiones de La Araucanía, Los Lagos, Aysén y Magallanes, y es nativa de Argentina y Chile.
 
-> Fuente: Ficha de clasificación de especies, 10.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Población
 
 No hay información de los tamaños poblacionales.
-
-> Fuente: Ficha de clasificación de especies, 10.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Amenazas
 

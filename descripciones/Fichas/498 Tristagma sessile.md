@@ -10,21 +10,15 @@ Es una hierba perenne y bulbosa. La vaina foliar mide 4–5 cm y la lámina, rec
 
 Florece sobre todo entre septiembre y diciembre, con un registro de floración en enero. Se sabe poco del período de fructificación.
 
-> Fuente: Ficha de clasificación de especies, 19.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Hábitat
 
 *Tristagma sessile* vive en bordes de vegas, suelos pantanosos y esteros del ámbito altoandino (Sassone et al. 2021).
 
 Igual que con la extensión de presencia, el área de ocupación se estimó de dos maneras, con y sin el registro de la cordillera de Linares, usando 4 km² por localidad (UICN 2012), lo que probablemente sobrestima la ocupación real por la discontinuidad y fragmentación natural de su hábitat. El resultado es 24 km² con el registro del Maule y 20 km² sin ese registro antiguo y dudoso.
 
-> Fuente: Ficha de clasificación de especies, 19.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Población
 
 No hay información sobre el tamaño y la estructura poblacional. En Altos de Chicauma (Lampa), la especie era relativamente abundante en las vegas cercanas al tranque en la última colecta (2018). Según Sassone et al. (2021), las poblaciones conocidas ocupan menos de 150 m² cada una, y los botánicos la han colectado muy poco. Tampoco hay información sobre tendencias.
-
-> Fuente: Ficha de clasificación de especies, 19.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Amenazas
 

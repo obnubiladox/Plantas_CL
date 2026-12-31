@@ -6,8 +6,6 @@ Especie endémica de Chile que marca el límite austral de las lauráceas americ
 
 Las aves, sobre todo torcazas y tencas, dispersan las semillas (Rodríguez et al. 1983, Rodríguez y Quezada 2001, Teillier en Niemeyer et al. 2002).
 
-> Fuente: Ficha de clasificación de especies, 7.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Hábitat
 
 La forma *meyeniana*, del norte: en Valparaíso crece de preferencia en la parte alta de la cuenca del estero Marga-Marga (Orozco), bajo los 900 m, en ambas cordilleras y en el valle central, en suelos más o menos profundos (Novoa 2006). En muchos sectores favorables adopta carácter arbustivo, por la reproducción vegetativa a partir de renuevos de cepa. Sus poblaciones están en fondos de quebrada cerca de cursos de agua, en laderas de exposición sur y en reducidos valles de depositación en pequeñas cuencas. Es componente secundario de los doseles intermedios del bosque, tolera bien la sombra y, en condiciones excepcionales, forma pequeños bosquetes casi puros de unos cientos de individuos (Serra et al. 1986). En la Región Metropolitana crece junto a cursos de agua con *Drimys winteri* (canelo), *Luma chequen* (chequén) y *Cryptocarya alba* (peumo) (Niemeyer et al. 2002). No hay datos de su área de ocupación, pero se estima reducida, por su participación secundaria en el bosque esclerófilo y su limitación a condiciones muy favorables de suelo y humedad.
@@ -15,8 +13,6 @@ La forma *meyeniana*, del norte: en Valparaíso crece de preferencia en la parte
 La forma típica: sus subpoblaciones septentrionales, más frágiles, están en los bosques esclerófilos costeros "belloto-patagua" y montanos "lingue-chequén", de Valparaíso al Maule (Gajardo 1994). En el sur, donde es más abundante, está en los bosques caducifolios de la precordillera andina ("roble-lingue") y en los bosques laurifolios, en la comunidad relativamente escasa "lingue-ulmo" (Gajardo 1994).
 
 Del Fierro y Pancel (1998) informan un área de ocupación de 953.973 km².
-
-> Fuente: Ficha de clasificación de especies, 7.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Distribución
 
@@ -26,15 +22,11 @@ Las poblaciones septentrionales (Valparaíso y O'Higgins) se conocen habitualmen
 
 En sentido amplio (incluida *P. meyeniana*), crece en Chile y Argentina; en Chile, desde la provincia de Valparaíso hasta Chiloé (Rodríguez y Quezada 2001). Las poblaciones que dieron origen a *P. meyeniana* se restringen al norte de las provincias centrales, a bajas altitudes en ambas cordilleras, de Quillota a Colchagua (Rodríguez et al. 1983, Serra et al. 1986, Elórtegui y Moreira 2002). La superficie de ocurrencia es de 1.115.547 km² (Del Fierro y Pancel 1998). No hay datos en el Catastro del Bosque Nativo (CONAF-CONAMA 1999) ni de las formaciones vegetales con la especie.
 
-> Fuente: Ficha de clasificación de especies, 7.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Población
 
 En su amplia distribución entre Valparaíso y Los Lagos es más frecuente en los bosques del sur hasta Valdivia (Teillier en Niemeyer et al. 2002). Donoso (1993) la señala como susceptible de diferenciación genecológica y plasticidad fenotípica (variación clinal), propia de especies de amplia distribución. Rodríguez y Quezada (2001), Hechenleitner et al. (2005) y Niemeyer et al. (2002), entre otros, la consideran una sola especie válida.
 
 Las comunidades de la forma *meyeniana* representan las subpoblaciones septentrionales, fáciles de identificar porque integran el bosque esclerófilo de la zona central, mientras que las australes de la forma típica están en los bosques siempreverdes o subantárticos de Chile y Argentina (Gajardo 1994). La forma *meyeniana* regenera bien, con plántulas e individuos jóvenes, y rebrota de cepa, origen de muchos de los individuos actuales (Serra et al. 1986). Es poco frecuente, aunque no rara, y se encuentra en sus ambientes preferidos (Serra et al. 1986), sobre todo donde está protegida.
-
-> Fuente: Ficha de clasificación de especies, 7.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Amenazas
 

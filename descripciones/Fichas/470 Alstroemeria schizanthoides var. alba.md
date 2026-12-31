@@ -12,13 +12,9 @@ Hierba perenne de hasta 60 cm. Los tallos floríferos llevan hojas de lineares a
 
 Planta erguida de hasta 60 cm. Los tallos floríferos llevan hojas sésiles, linear-lanceoladas o escuamiformes, de bordes algo crespos con escamas cortas, de 1–4 cm × 1–4 mm. La inflorescencia tiene 3–6 rayos divididos 2–3 veces, de 5–9 cm; los tépalos, de 1,8–3,5 cm, son blancos con leve tinte purpúreo por el envés y el mucrón; los externos son redondeados y angostamente emarginados, con mucrón linear de 1,5–2 mm; los internos superiores, lanceolados y de menos de la mitad del ancho de los externos, tienen una franja amarilla bífida en el tercio medio superior con rayitas purpúreas dispersas; el inferior es algo más corto y más ancho, sin dibujos. Las anteras son de café oscuro a violáceas. La cápsula inmadura tiene papilas acuosas; madura es café, de 1,5–1,8 cm, coronada por el estilo de casi igual largo. Florece en octubre y noviembre.
 
-> Fuente: Ficha de clasificación de especies, Ministerio del Medio Ambiente
-
 ## Hábitat
 
 Ambas variedades viven en suelos secos y duros (Muñoz y Moreira 2003). El área de ocupación de la var. *schizanthoides* en Chile es de 375 km².
-
-> Fuente: Ficha de clasificación de especies, Ministerio del Medio Ambiente
 
 ## Distribución
 
@@ -26,13 +22,9 @@ La var. *schizanthoides* tiene una distribución amplia entre el embalse Santa J
 
 La var. *alba* tiene una distribución muy restringida: al pie de los cerros frente a Las Tacas, en Coquimbo, y solo se conocen los ejemplares de la colección tipo.
 
-> Fuente: Ficha de clasificación de especies, Ministerio del Medio Ambiente
-
 ## Población
 
 La var. *schizanthoides* tiene una población de amplia distribución entre Atacama y Coquimbo (Muñoz y Moreira 2003); no se conocen los tamaños poblacionales. No hay información de la var. *alba*, ni de amenazas.
-
-> Fuente: Ficha de clasificación de especies, Ministerio del Medio Ambiente
 
 ## Usos
 

@@ -8,8 +8,6 @@ Forma cojines de 10 (15) cm de alto y 20 cm de diámetro, generalmente muy denso
 
 En Argentina, *Maihueniopsis* reúne especies muy bien adaptadas al frío, con noches casi siempre bajo 0 °C la mayor parte del año y radiación solar intensa de día; es el género de cactáceas que sube a mayor altitud, hasta el borde inferior de la provincia altoandina, y en los altiplanos secos de la Puna, donde suele definir el paisaje, y en algunas zonas de la Patagonia (Kiesling 1984).
 
-> Fuente: Ficha de clasificación de especies, 5.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Hábitat
 
 Vive solo dentro de la formación dominada por *Colliguaja integerrima*. En la zona 1 crece en suelos rocosos de 70–80 % de pendiente: un ejemplar totalmente expuesto al sol y los otros dos al abrigo de *Baccharis darwinii* y *C. integerrima*. El de la zona 5 está en suelo arenoso de poca pendiente, a la sombra de *Berberis darwinii* y *C. integerrima*.
@@ -18,19 +16,13 @@ Vive solo dentro de la formación dominada por *Colliguaja integerrima*. En la z
 
 Entre los leñosos altos, *Schinus marchandii* (laura, molle); entre los leñosos bajos, *Colliguaja integerrima* (duraznillo), *Mulinum spinosum* (neneo), *Nardophyllum obtusifolium* y *Senecio neaei* var. *neaei* (yuyo moro); entre las herbáceas, *Festuca pallescens* (coirón blanco) y *Stipa chrysophylla* (coirón).
 
-> Fuente: Ficha de clasificación de especies, 5.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Distribución
 
 Se conocía solo en la costa atlántica de Argentina (Buenos Aires, Río Negro, Chubut y Santa Cruz). La primera cita para Chile de *M. darwinii* var. *darwinii* es de bahía Jara (Macaya y Bustamante 2005). Al parecer, la población chilena no tiene conectividad con la mayor, pues no hay registros en la ribera argentina del lago. Con los cuatro individuos conocidos en Chile, la extensión de presencia se estimó en 50,36 ha (0,5036 km²) (CONAMA Aisén 2007). El individuo más cercano a Chile Chico habría desaparecido (G. Rojas, com. pers.).
 
-> Fuente: Ficha de clasificación de especies, 5.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Población
 
 Es muy escasa y está solo en dos localidades, con apenas 4 individuos: tres en la zona 1 (laguna de bahía Jara) y uno solitario en la zona 5, cerca de una colonia de *Austrocactus patagonicus* y algunos *Pterocactus hickenii*, que habría desaparecido en 2008 (G. Rojas, com. pers.). No hay información de tendencias.
-
-> Fuente: Ficha de clasificación de especies, 5.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Amenazas
 

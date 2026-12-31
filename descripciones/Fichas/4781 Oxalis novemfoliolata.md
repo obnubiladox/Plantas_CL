@@ -8,19 +8,13 @@ El cáliz es carnoso, glauco, glabro y asimétrico, con márgenes rojizos: dos s
 
 Se distingue de las demás especies chilenas de *Oxalis* por sus hojas casi siempre de 9 folíolos.
 
-> Fuente: Ficha de clasificación de especies, Ministerio del Medio Ambiente
-
 ## Hábitat
 
 Vive entre 100 y 380 m de altitud, en acantilados orientados al sur, en laderas cubiertas de restos de vegetación de Falda Verde, entre grava gruesa y una escasa capa de vegetación xerófila dominada por arbustos perennes como *Eulychnia iquiquensis*, *Heliotropium pycnophyllum*, *Oxalis gigantea* y *Euphorbia lactiflua*. Esa vegetación corresponde al ecotono entre el "matorral desértico mediterráneo costero de *Gypothamnium pinifolium* y *Heliotropium pycnophyllum*" y el "matorral mediterráneo costero del desierto de *Euphorbia lactiflua* y *Eulychnia saint-pieana*" (Luebert y Pliscoff 2006). El clima de estas comunidades se caracteriza por el efecto compensatorio del océano Pacífico, con frecuentes nieblas costeras; de lo contrario sería un desierto hiperárido, de alta radiación solar y lluvias erráticas (Heibl y Marticorena 2008).
 
-> Fuente: Ficha de clasificación de especies, Ministerio del Medio Ambiente
-
 ## Distribución
 
 Hasta ahora solo se ha encontrado en Falda Verde, cerca de Chañaral (Región de Atacama; laderas del cerro Chañaral, 4–5 km al norte de la ciudad, entre 100 y 450 m, con colectas de 1997 a 2005 de Eggli, Heibl y Schulz). La morfología del cáliz, la forma de vida y la suculencia, además de los marcadores moleculares, la agrupan en la sección *Carnosae* (Heibl y Marticorena 2008). Es nativa solo de Chile.
-
-> Fuente: Ficha de clasificación de especies, Ministerio del Medio Ambiente
 
 ## Amenazas
 

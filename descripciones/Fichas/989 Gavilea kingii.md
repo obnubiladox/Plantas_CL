@@ -6,13 +6,9 @@ Planta perenne de 40–60 cm, de raíces tuberosas, cilíndricas, digitiformes y
 
 Se diferencia de *G. lutea* (otra orquídea amarilla de Magallanes) por su inflorescencia de 12–18 cm con 17 flores, sus brácteas lanceoladas y sus flores siempre abiertas desde la base.
 
-> Fuente: Ficha de clasificación de especies, 5.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Hábitat
 
 Los pocos ejemplares observados crecen en sitios de preferencia húmedos y semisombríos del bosque mixto de *Nothofagus pumilio* (lenga) y *N. betuloides* (coihue de Magallanes) (Domínguez 2002). Se estima un área de ocupación muy inferior a 500 km²: solo se conoce el área de la población de Puerto del Hambre (0,2 km²) y se ignora la del Parque Nacional Vicente Pérez Rosales, por lo que, como estimación muy conservadora, se considera un quinto de la superficie total del parque (250.000 ha, 2.500 km²).
-
-> Fuente: Ficha de clasificación de especies, 5.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Distribución
 
@@ -24,13 +20,9 @@ El hallazgo de Lehnebach y Riveros (2000) coincide en latitud con Nahuel Huapi y
 
 Con todo, se considera presente en dos localidades: el Parque Histórico Rey Don Felipe (Magallanes), en la península de Brunswick, unos 60 km al sur de Punta Arenas (Novoa et al. 2006), y el Parque Nacional Vicente Pérez Rosales (Lehnebach y Riveros 2000). Se estima una extensión de presencia inferior a 1.350 km², suponiendo una franja de 1 km de ancho por los 1.345 km de distancia entre ambas poblaciones y redondeando.
 
-> Fuente: Ficha de clasificación de especies, 5.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Población
 
 Muestreos realizados entre septiembre de 2001 y enero de 2002 (Domínguez 2002, 2003) hallaron una población muy reducida, de unos 10 individuos en 166 ha, en sitios de preferencia húmedos y semisombríos del bosque mixto de lenga y coihue de Magallanes. Monitoreos de 2002 a 2005 infieren unos 25 adultos en el Parque Histórico Rey Don Felipe, siempre amenazados por el pastoreo vacuno (E. Domínguez, inf. pers. 2006).
-
-> Fuente: Ficha de clasificación de especies, 5.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Amenazas
 

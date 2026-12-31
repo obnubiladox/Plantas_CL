@@ -6,19 +6,13 @@ Hierba perenne, muy macollada y cespitosa, de 27–61 cm. Las cañas son erectas
 
 Caracteres diagnósticos: lígulas pestañosas, espiguillas con raquilla persistente y páleas caedizas de nervios conspicuos, escabroso-ciliolados (Escobar et al. 2011).
 
-> Fuente: Ficha de clasificación de especies, 13.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Hábitat
 
 Crece en arenales y quebradas de la isla San Ambrosio; Skottsberg (1963) señala que está en toda la isla, pero no es muy abundante. En los faldeos del norte es escasa y llega hasta los 100 m, mientras que es frecuente en los pequeños arenales de las planicies y quebradas del margen sur de la mitad oriental de la isla.
 
-> Fuente: Ficha de clasificación de especies, 13.º proceso RCE, Ministerio del Medio Ambiente
-
 ## Distribución
 
 Isla San Ambrosio (islas Desventuradas; Mueller-Dombois y Fosberg 1998), de 2,2 km², Región de Valparaíso, Chile.
-
-> Fuente: Ficha de clasificación de especies, 13.º proceso RCE, Ministerio del Medio Ambiente
 
 ## Amenazas
 
