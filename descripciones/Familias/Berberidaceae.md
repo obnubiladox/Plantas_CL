@@ -1,6 +1,6 @@
 # Berberidaceae
 
-[← Índice](../INDICE.md) · 5 de 19 especies con descripción.
+[← Índice](../INDICE.md) · 6 de 19 especies con descripción.
 
 - ⬜ [Berberis actinacantha](../Fichas/2833%20Berberis%20actinacantha.md) · 2833
 - ⬜ [Berberis chilensis var. brachybotria](../Fichas/2834%20Berberis%20chilensis%20var.%20brachybotria.md) · 2834
@@ -14,7 +14,7 @@
 - ⬜ [Berberis ilicifolia](../Fichas/2842%20Berberis%20ilicifolia.md) · 2842
 - ⬜ [Berberis litoralis](../Fichas/2843%20Berberis%20litoralis.md) · 2843
 - ✅ [Berberis masafuerana](../Fichas/2844%20Berberis%20masafuerana.md) · 2844
-- ⬜ [Berberis microphylla](../Fichas/2845%20Berberis%20microphylla.md) · 2845
+- ✅ [Berberis microphylla](../Fichas/2845%20Berberis%20microphylla.md) · 2845
 - ⬜ [Berberis montana](../Fichas/2846%20Berberis%20montana.md) · 2846
 - ✅ [Berberis negeriana](../Fichas/2847%20Berberis%20negeriana.md) · 2847
 - ⬜ [Berberis rotundifolia](../Fichas/2848%20Berberis%20rotundifolia.md) · 2848

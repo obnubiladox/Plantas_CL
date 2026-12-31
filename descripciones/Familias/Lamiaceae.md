@@ -1,13 +1,13 @@
 # Lamiaceae
 
-[← Índice](../INDICE.md) · 4 de 46 especies con descripción.
+[← Índice](../INDICE.md) · 8 de 46 especies con descripción.
 
 - ✅ [Cuminia eriantha](../Fichas/4307%20Cuminia%20eriantha.md) · 4307
 - ⬜ [Galeopsis tetrahit](../Fichas/4308%20Galeopsis%20tetrahit.md) · 4308
-- ⬜ [Gardoquia gilliesii](../Fichas/4309%20Gardoquia%20gilliesii.md) · 4309
+- ✅ [Gardoquia gilliesii](../Fichas/4309%20Gardoquia%20gilliesii.md) · 4309
 - ✅ [Gardoquia multiflora](../Fichas/4310%20Gardoquia%20multiflora.md) · 4310
 - ⬜ [Glechoma hederacea](../Fichas/4311%20Glechoma%20hederacea.md) · 4311
-- ⬜ [Kurzamra pulchella](../Fichas/4312%20Kurzamra%20pulchella.md) · 4312
+- ✅ [Kurzamra pulchella](../Fichas/4312%20Kurzamra%20pulchella.md) · 4312
 - ⬜ [Lamium amplexicaule](../Fichas/4313%20Lamium%20amplexicaule.md) · 4313
 - ⬜ [Lamium purpureum](../Fichas/4314%20Lamium%20purpureum.md) · 4314
 - ⬜ [Lepechinia chilensis](../Fichas/4315%20Lepechinia%20chilensis.md) · 4315
@@ -20,7 +20,7 @@
 - ⬜ [Mentha piperita](../Fichas/4324%20Mentha%20piperita.md) · 4324
 - ⬜ [Mentha pulegium](../Fichas/4322%20Mentha%20pulegium.md) · 4322
 - ⬜ [Mentha suaveolens](../Fichas/4323%20Mentha%20suaveolens.md) · 4323
-- ⬜ [Micromeria darwinii](../Fichas/4325%20Micromeria%20darwinii.md) · 4325
+- ✅ [Micromeria darwinii](../Fichas/4325%20Micromeria%20darwinii.md) · 4325
 - ⬜ [Micromeria gilliesii](../Fichas/4326%20Micromeria%20gilliesii.md) · 4326
 - ⬜ [Minthostachys acris](../Fichas/5868%20Minthostachys%20acris.md) · 5868
 - ⬜ [Molucella laevis](../Fichas/4327%20Molucella%20laevis.md) · 4327
@@ -30,7 +30,7 @@
 - ⬜ [Salvia rhombifolia](../Fichas/4330%20Salvia%20rhombifolia.md) · 4330
 - ✅ [Salvia tubiflora](../Fichas/4331%20Salvia%20tubiflora.md) · 4331
 - ⬜ [Salvia verbenaca](../Fichas/4332%20Salvia%20verbenaca.md) · 4332
-- ⬜ [Scutellaria nummulariifolia](../Fichas/4333%20Scutellaria%20nummulariifolia.md) · 4333
+- ✅ [Scutellaria nummulariifolia](../Fichas/4333%20Scutellaria%20nummulariifolia.md) · 4333
 - ⬜ [Scutellaria racemosa](../Fichas/4334%20Scutellaria%20racemosa.md) · 4334
 - ✅ [Scutellaria valdiviana](../Fichas/4335%20Scutellaria%20valdiviana.md) · 4335
 - ⬜ [Stachys albicaulis](../Fichas/4336%20Stachys%20albicaulis.md) · 4336

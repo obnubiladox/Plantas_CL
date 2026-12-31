@@ -1,6 +1,6 @@
 # Solanaceae
 
-[← Índice](../INDICE.md) · 25 de 208 especies con descripción.
+[← Índice](../INDICE.md) · 31 de 208 especies con descripción.
 
 - ✅ [Benthamiella azorella](../Fichas/5267%20Benthamiella%20azorella.md) · 5267
 - ✅ [Benthamiella lanata](../Fichas/5268%20Benthamiella%20lanata.md) · 5268
@@ -23,7 +23,7 @@
 - ⬜ [Fabiana imbricata](../Fichas/5285%20Fabiana%20imbricata.md) · 5285
 - ⬜ [Fabiana ramulosa](../Fichas/5286%20Fabiana%20ramulosa.md) · 5286
 - ⬜ [Fabiana squamata](../Fichas/5287%20Fabiana%20squamata.md) · 5287
-- ⬜ [Fabiana stephanii](../Fichas/5288%20Fabiana%20stephanii.md) · 5288
+- ✅ [Fabiana stephanii](../Fichas/5288%20Fabiana%20stephanii.md) · 5288
 - ⬜ [Fabiana viscosa](../Fichas/5289%20Fabiana%20viscosa.md) · 5289
 - ⬜ [Jaborosa caulescens var. bipinnatifida](../Fichas/5290%20Jaborosa%20caulescens%20var.%20bipinnatifida.md) · 5290
 - ⬜ [Jaborosa caulescens var. caulescens](../Fichas/5291%20Jaborosa%20caulescens%20var.%20caulescens.md) · 5291
@@ -76,7 +76,7 @@
 - ⬜ [Nicotiana tabacum](../Fichas/5334%20Nicotiana%20tabacum.md) · 5334
 - ⬜ [Nicotiana undulata](../Fichas/5335%20Nicotiana%20undulata.md) · 5335
 - ⬜ [Nierembergia repens](../Fichas/5336%20Nierembergia%20repens.md) · 5336
-- ⬜ [Nolana acuminata](../Fichas/5337%20Nolana%20acuminata.md) · 5337
+- ✅ [Nolana acuminata](../Fichas/5337%20Nolana%20acuminata.md) · 5337
 - ⬜ [Nolana adansonii](../Fichas/5338%20Nolana%20adansonii.md) · 5338
 - ⬜ [Nolana albescens](../Fichas/5339%20Nolana%20albescens.md) · 5339
 - ⬜ [Nolana aplocaryoides](../Fichas/5340%20Nolana%20aplocaryoides.md) · 5340
@@ -105,7 +105,7 @@
 - ⬜ [Nolana lycioides](../Fichas/5364%20Nolana%20lycioides.md) · 5364
 - ⬜ [Nolana mollis](../Fichas/5365%20Nolana%20mollis.md) · 5365
 - ✅ [Nolana onoana](../Fichas/5366%20Nolana%20onoana.md) · 5366
-- ⬜ [Nolana paradoxa](../Fichas/5367%20Nolana%20paradoxa.md) · 5367
+- ✅ [Nolana paradoxa](../Fichas/5367%20Nolana%20paradoxa.md) · 5367
 - ⬜ [Nolana parviflora](../Fichas/5368%20Nolana%20parviflora.md) · 5368
 - ⬜ [Nolana patachensis](../Fichas/5369%20Nolana%20patachensis.md) · 5369
 - ⬜ [Nolana patula](../Fichas/5370%20Nolana%20patula.md) · 5370
@@ -116,7 +116,7 @@
 - ⬜ [Nolana reichei](../Fichas/5375%20Nolana%20reichei.md) · 5375
 - ⬜ [Nolana rhombifolia](../Fichas/5376%20Nolana%20rhombifolia.md) · 5376
 - ⬜ [Nolana rostrata](../Fichas/5377%20Nolana%20rostrata.md) · 5377
-- ⬜ [Nolana rupicola](../Fichas/5378%20Nolana%20rupicola.md) · 5378
+- ✅ [Nolana rupicola](../Fichas/5378%20Nolana%20rupicola.md) · 5378
 - ⬜ [Nolana salsoloides](../Fichas/5379%20Nolana%20salsoloides.md) · 5379
 - ⬜ [Nolana sedifolia](../Fichas/5380%20Nolana%20sedifolia.md) · 5380
 - ⬜ [Nolana sessiliflora](../Fichas/5381%20Nolana%20sessiliflora.md) · 5381
@@ -164,7 +164,7 @@
 - ⬜ [Solanum argenteum](../Fichas/5414%20Solanum%20argenteum.md) · 5414
 - ✅ [Solanum brachyantherum](../Fichas/5415%20Solanum%20brachyantherum.md) · 5415
 - ⬜ [Solanum chenopodioides](../Fichas/5856%20Solanum%20chenopodioides.md) · 5856
-- ⬜ [Solanum chilense](../Fichas/5416%20Solanum%20chilense.md) · 5416
+- ✅ [Solanum chilense](../Fichas/5416%20Solanum%20chilense.md) · 5416
 - ⬜ [Solanum coquimbense](../Fichas/5417%20Solanum%20coquimbense.md) · 5417
 - ⬜ [Solanum crispum](../Fichas/5418%20Solanum%20crispum.md) · 5418
 - ⬜ [Solanum echegarayi](../Fichas/5419%20Solanum%20echegarayi.md) · 5419
@@ -175,7 +175,7 @@
 - ⬜ [Solanum furcatum](../Fichas/5424%20Solanum%20furcatum.md) · 5424
 - ⬜ [Solanum gaudichaudii](../Fichas/5425%20Solanum%20gaudichaudii.md) · 5425
 - ✅ [Solanum herba-bona](../Fichas/5426%20Solanum%20herba-bona.md) · 5426
-- ⬜ [Solanum heterantherum](../Fichas/5427%20Solanum%20heterantherum.md) · 5427
+- ✅ [Solanum heterantherum](../Fichas/5427%20Solanum%20heterantherum.md) · 5427
 - ⬜ [Solanum indivisum](../Fichas/5428%20Solanum%20indivisum.md) · 5428
 - ⬜ [Solanum infundibuliforme](../Fichas/5429%20Solanum%20infundibuliforme.md) · 5429
 - ⬜ [Solanum ligustrinum](../Fichas/5855%20Solanum%20ligustrinum.md) · 5855

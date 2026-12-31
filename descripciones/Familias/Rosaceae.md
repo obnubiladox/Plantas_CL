@@ -1,6 +1,6 @@
 # Rosaceae
 
-[← Índice](../INDICE.md) · 7 de 60 especies con descripción.
+[← Índice](../INDICE.md) · 8 de 60 especies con descripción.
 
 - ⬜ [Acaena alpina](../Fichas/5115%20Acaena%20alpina.md) · 5115
 - ⬜ [Acaena antarctica](../Fichas/5116%20Acaena%20antarctica.md) · 5116
@@ -38,7 +38,7 @@
 - ⬜ [Geum magellanicum](../Fichas/5148%20Geum%20magellanicum.md) · 5148
 - ⬜ [Geum quellyon](../Fichas/5149%20Geum%20quellyon.md) · 5149
 - ✅ [Kageneckia angustifolia](../Fichas/5150%20Kageneckia%20angustifolia.md) · 5150
-- ⬜ [Kageneckia oblonga](../Fichas/5151%20Kageneckia%20oblonga.md) · 5151
+- ✅ [Kageneckia oblonga](../Fichas/5151%20Kageneckia%20oblonga.md) · 5151
 - ⬜ [Lachemilla diplophylla](../Fichas/5152%20Lachemilla%20diplophylla.md) · 5152
 - ⬜ [Lachemilla pinnata](../Fichas/5153%20Lachemilla%20pinnata.md) · 5153
 - ⬜ [Lachemilla sandiensis](../Fichas/5154%20Lachemilla%20sandiensis.md) · 5154

@@ -1,6 +1,6 @@
 # Amaryllidaceae
 
-[← Índice](../INDICE.md) · 19 de 97 especies con descripción.
+[← Índice](../INDICE.md) · 21 de 97 especies con descripción.
 
 - ⬜ [Allium roseum](../Fichas/5810%20Allium%20roseum.md) · 5810
 - ⬜ [Allium triquetrum](../Fichas/5809%20Allium%20triquetrum.md) · 5809
@@ -25,11 +25,11 @@
 - ✅ [Leucocoryne conferta](../Fichas/504%20Leucocoryne%20conferta.md) · 504
 - ⬜ [Leucocoryne coquimbensis var. alba](../Fichas/505%20Leucocoryne%20coquimbensis%20var.%20alba.md) · 505
 - ⬜ [Leucocoryne coquimbensis var. coquimbensis](../Fichas/506%20Leucocoryne%20coquimbensis%20var.%20coquimbensis.md) · 506
-- ⬜ [Leucocoryne coronata](../Fichas/507%20Leucocoryne%20coronata.md) · 507
+- ✅ [Leucocoryne coronata](../Fichas/507%20Leucocoryne%20coronata.md) · 507
 - ✅ [Leucocoryne dimorphopetala](../Fichas/508%20Leucocoryne%20dimorphopetala.md) · 508
 - ✅ [Leucocoryne foetida](../Fichas/509%20Leucocoryne%20foetida.md) · 509
 - ⬜ [Leucocoryne gilliesioides](../Fichas/510%20Leucocoryne%20gilliesioides.md) · 510
-- ⬜ [Leucocoryne ixioides](../Fichas/511%20Leucocoryne%20ixioides.md) · 511
+- ✅ [Leucocoryne ixioides](../Fichas/511%20Leucocoryne%20ixioides.md) · 511
 - ⬜ [Leucocoryne macropetala](../Fichas/512%20Leucocoryne%20macropetala.md) · 512
 - ⬜ [Leucocoryne purpurea](../Fichas/513%20Leucocoryne%20purpurea.md) · 513
 - ⬜ [Leucocoryne talinensis](../Fichas/514%20Leucocoryne%20talinensis.md) · 514

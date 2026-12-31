@@ -1,6 +1,6 @@
 # Asteraceae
 
-[← Índice](../INDICE.md) · 56 de 1.020 especies con descripción.
+[← Índice](../INDICE.md) · 99 de 1.020 especies con descripción.
 
 - ⬜ [Abrotanella emarginata](../Fichas/1811%20Abrotanella%20emarginata.md) · 1811
 - ⬜ [Abrotanella linearifolia](../Fichas/1812%20Abrotanella%20linearifolia.md) · 1812
@@ -28,7 +28,7 @@
 - ⬜ [Amblyopappus pusillus](../Fichas/1834%20Amblyopappus%20pusillus.md) · 1834
 - ⬜ [Ambrosia arborescens](../Fichas/1835%20Ambrosia%20arborescens.md) · 1835
 - ⬜ [Ambrosia artemisiifolia](../Fichas/1838%20Ambrosia%20artemisiifolia.md) · 1838
-- ⬜ [Ambrosia artemisioides](../Fichas/1836%20Ambrosia%20artemisioides.md) · 1836
+- ✅ [Ambrosia artemisioides](../Fichas/1836%20Ambrosia%20artemisioides.md) · 1836
 - ⬜ [Ambrosia chamissonis](../Fichas/1837%20Ambrosia%20chamissonis.md) · 1837
 - ⬜ [Ambrosia cumanensis](../Fichas/1839%20Ambrosia%20cumanensis.md) · 1839
 - ⬜ [Ambrosia tenuifolia](../Fichas/1840%20Ambrosia%20tenuifolia.md) · 1840
@@ -44,7 +44,7 @@
 - ⬜ [Arctium minus](../Fichas/1850%20Arctium%20minus.md) · 1850
 - ⬜ [Arctotheca calendula](../Fichas/1851%20Arctotheca%20calendula.md) · 1851
 - ⬜ [Argyranthemum frutescens](../Fichas/1852%20Argyranthemum%20frutescens.md) · 1852
-- ⬜ [Aristeguietia salvia](../Fichas/2085%20Aristeguietia%20salvia.md) · 2085
+- ✅ [Aristeguietia salvia](../Fichas/2085%20Aristeguietia%20salvia.md) · 2085
 - ⬜ [Arnica angustifolia](../Fichas/1853%20Arnica%20angustifolia.md) · 1853
 - ⬜ [Artemisia absinthium](../Fichas/1854%20Artemisia%20absinthium.md) · 1854
 - ⬜ [Artemisia copa var. copa](../Fichas/1855%20Artemisia%20copa%20var.%20copa.md) · 1855
@@ -52,12 +52,12 @@
 - ⬜ [Artemisia magellanica](../Fichas/1857%20Artemisia%20magellanica.md) · 1857
 - ⬜ [Artemisia tridentata](../Fichas/5731%20Artemisia%20tridentata.md) · 5731
 - ⬜ [Artemisia verlotorum](../Fichas/1858%20Artemisia%20verlotorum.md) · 1858
-- ⬜ [Austroflourensia thurifera](../Fichas/2090%20Austroflourensia%20thurifera.md) · 2090
+- ✅ [Austroflourensia thurifera](../Fichas/2090%20Austroflourensia%20thurifera.md) · 2090
 - ⬜ [Baccharis acaulis](../Fichas/1859%20Baccharis%20acaulis.md) · 1859
-- ⬜ [Baccharis alnifolia](../Fichas/1860%20Baccharis%20alnifolia.md) · 1860
+- ✅ [Baccharis alnifolia](../Fichas/1860%20Baccharis%20alnifolia.md) · 1860
 - ⬜ [Baccharis alpina](../Fichas/5684%20Baccharis%20alpina.md) · 5684
 - ⬜ [Baccharis austropedicellata](../Fichas/1885%20Baccharis%20austropedicellata.md) · 1885
-- ⬜ [Baccharis boliviensis](../Fichas/1861%20Baccharis%20boliviensis.md) · 1861
+- ✅ [Baccharis boliviensis](../Fichas/1861%20Baccharis%20boliviensis.md) · 1861
 - ⬜ [Baccharis caespitosa](../Fichas/1862%20Baccharis%20caespitosa.md) · 1862
 - ⬜ [Baccharis calliprinos](../Fichas/1863%20Baccharis%20calliprinos.md) · 1863
 - ⬜ [Baccharis chrysophylla](../Fichas/1897%20Baccharis%20chrysophylla.md) · 1897
@@ -72,7 +72,7 @@
 - ⬜ [Baccharis incarum](../Fichas/1898%20Baccharis%20incarum.md) · 1898
 - ⬜ [Baccharis intermedia](../Fichas/1870%20Baccharis%20intermedia.md) · 1870
 - ⬜ [Baccharis juncea](../Fichas/1871%20Baccharis%20juncea.md) · 1871
-- ⬜ [Baccharis linearis](../Fichas/1872%20Baccharis%20linearis.md) · 1872
+- ✅ [Baccharis linearis](../Fichas/1872%20Baccharis%20linearis.md) · 1872
 - ⬜ [Baccharis lycioides](../Fichas/1874%20Baccharis%20lycioides.md) · 1874
 - ⬜ [Baccharis macraei](../Fichas/1875%20Baccharis%20macraei.md) · 1875
 - ⬜ [Baccharis magellanica](../Fichas/1876%20Baccharis%20magellanica.md) · 1876
@@ -99,7 +99,7 @@
 - ⬜ [Baccharis scandens](../Fichas/5907%20Baccharis%20scandens.md) · 5907
 - ⬜ [Baccharis sessilifolia](../Fichas/1893%20Baccharis%20sessilifolia.md) · 1893
 - ⬜ [Baccharis spartioides](../Fichas/1894%20Baccharis%20spartioides.md) · 1894
-- ⬜ [Baccharis sphaerocephala](../Fichas/1895%20Baccharis%20sphaerocephala.md) · 1895
+- ✅ [Baccharis sphaerocephala](../Fichas/1895%20Baccharis%20sphaerocephala.md) · 1895
 - ⬜ [Baccharis taltalensis](../Fichas/1896%20Baccharis%20taltalensis.md) · 1896
 - ⬜ [Baccharis tola](../Fichas/1899%20Baccharis%20tola.md) · 1899
 - ⬜ [Baccharis vernalis](../Fichas/1901%20Baccharis%20vernalis.md) · 1901
@@ -123,7 +123,7 @@
 - ⬜ [Calendula arvensis](../Fichas/1919%20Calendula%20arvensis.md) · 1919
 - ⬜ [Calendula officinalis](../Fichas/1920%20Calendula%20officinalis.md) · 1920
 - ⬜ [Calendula tripterocarpa](../Fichas/1921%20Calendula%20tripterocarpa.md) · 1921
-- ⬜ [Calopappus acerosus](../Fichas/1922%20Calopappus%20acerosus.md) · 1922
+- ✅ [Calopappus acerosus](../Fichas/1922%20Calopappus%20acerosus.md) · 1922
 - ⬜ [Calyptocarpus vialis](../Fichas/1923%20Calyptocarpus%20vialis.md) · 1923
 - ⬜ [Carduus nutans](../Fichas/1924%20Carduus%20nutans.md) · 1924
 - ⬜ [Carduus pycnocephalus](../Fichas/1925%20Carduus%20pycnocephalus.md) · 1925
@@ -152,7 +152,7 @@
 - ⬜ [Chaetanthera flabellata](../Fichas/1959%20Chaetanthera%20flabellata.md) · 1959
 - ⬜ [Chaetanthera flabellifolia](../Fichas/1960%20Chaetanthera%20flabellifolia.md) · 1960
 - ⬜ [Chaetanthera frayjorgensis](../Fichas/1961%20Chaetanthera%20frayjorgensis.md) · 1961
-- ⬜ [Chaetanthera glabrata](../Fichas/1962%20Chaetanthera%20glabrata.md) · 1962
+- ✅ [Chaetanthera glabrata](../Fichas/1962%20Chaetanthera%20glabrata.md) · 1962
 - ⬜ [Chaetanthera glandulosa var. glandulosa](../Fichas/1963%20Chaetanthera%20glandulosa%20var.%20glandulosa.md) · 1963
 - ⬜ [Chaetanthera glandulosa var. gracilis](../Fichas/1964%20Chaetanthera%20glandulosa%20var.%20gracilis.md) · 1964
 - ⬜ [Chaetanthera incana](../Fichas/1965%20Chaetanthera%20incana.md) · 1965
@@ -189,8 +189,8 @@
 - ⬜ [Chrysanthemum coronarium](../Fichas/1994%20Chrysanthemum%20coronarium.md) · 1994
 - ⬜ [Chrysanthemum segetum](../Fichas/1995%20Chrysanthemum%20segetum.md) · 1995
 - ⬜ [Chuquiraga atacamensis](../Fichas/1996%20Chuquiraga%20atacamensis.md) · 1996
-- ⬜ [Chuquiraga kuschelii](../Fichas/1997%20Chuquiraga%20kuschelii.md) · 1997
-- ⬜ [Chuquiraga oppositifolia](../Fichas/1998%20Chuquiraga%20oppositifolia.md) · 1998
+- ✅ [Chuquiraga kuschelii](../Fichas/1997%20Chuquiraga%20kuschelii.md) · 1997
+- ✅ [Chuquiraga oppositifolia](../Fichas/1998%20Chuquiraga%20oppositifolia.md) · 1998
 - ⬜ [Chuquiraga spinosa subsp. australis](../Fichas/1999%20Chuquiraga%20spinosa%20subsp.%20australis.md) · 1999
 - ⬜ [Chuquiraga spinosa subsp. rotundifolia](../Fichas/2000%20Chuquiraga%20spinosa%20subsp.%20rotundifolia.md) · 2000
 - ⬜ [Chuquiraga ulicina subsp. acicularis](../Fichas/2001%20Chuquiraga%20ulicina%20subsp.%20acicularis.md) · 2001
@@ -224,7 +224,7 @@
 - ⬜ [Conyza thermarum](../Fichas/2029%20Conyza%20thermarum.md) · 2029
 - ⬜ [Conyza valdiviana](../Fichas/2030%20Conyza%20valdiviana.md) · 2030
 - ⬜ [Coreopsis fasciculata](../Fichas/2031%20Coreopsis%20fasciculata.md) · 2031
-- ⬜ [Coreopsis suaveolens](../Fichas/5867%20Coreopsis%20suaveolens.md) · 5867
+- ✅ [Coreopsis suaveolens](../Fichas/5867%20Coreopsis%20suaveolens.md) · 5867
 - ⬜ [Cotula australis](../Fichas/2032%20Cotula%20australis.md) · 2032
 - ⬜ [Cotula coronopifolia](../Fichas/2033%20Cotula%20coronopifolia.md) · 2033
 - ⬜ [Cotula mexicana](../Fichas/2034%20Cotula%20mexicana.md) · 2034
@@ -255,7 +255,7 @@
 - ⬜ [Doniophyton anomalum](../Fichas/2057%20Doniophyton%20anomalum.md) · 2057
 - ⬜ [Doniophyton weddellii](../Fichas/2058%20Doniophyton%20weddellii.md) · 2058
 - ⬜ [Eclipta prostrata](../Fichas/2059%20Eclipta%20prostrata.md) · 2059
-- ⬜ [Encelia canescens](../Fichas/2060%20Encelia%20canescens.md) · 2060
+- ✅ [Encelia canescens](../Fichas/2060%20Encelia%20canescens.md) · 2060
 - ⬜ [Erechtites leptanthus](../Fichas/2063%20Erechtites%20leptanthus.md) · 2063
 - ⬜ [Eriachaenium magellanicum](../Fichas/2064%20Eriachaenium%20magellanicum.md) · 2064
 - ⬜ [Erigeron andicola](../Fichas/2065%20Erigeron%20andicola.md) · 2065
@@ -395,7 +395,7 @@
 - ⬜ [Haplosticha trifurcata](../Fichas/2735%20Haplosticha%20trifurcata.md) · 2735
 - ⬜ [Haplosticha zosterifolia](../Fichas/2752%20Haplosticha%20zosterifolia.md) · 2752
 - ⬜ [Hedypnois rhagadioloides](../Fichas/2194%20Hedypnois%20rhagadioloides.md) · 2194
-- ⬜ [Helenium aromaticum](../Fichas/2195%20Helenium%20aromaticum.md) · 2195
+- ✅ [Helenium aromaticum](../Fichas/2195%20Helenium%20aromaticum.md) · 2195
 - ⬜ [Helenium atacamense](../Fichas/2196%20Helenium%20atacamense.md) · 2196
 - ⬜ [Helenium glaucum](../Fichas/2197%20Helenium%20glaucum.md) · 2197
 - ⬜ [Helenium insulare](../Fichas/2198%20Helenium%20insulare.md) · 2198
@@ -406,7 +406,7 @@
 - ⬜ [Helianthus tuberosus](../Fichas/2203%20Helianthus%20tuberosus.md) · 2203
 - ⬜ [Helichrysum petiolare](../Fichas/5888%20Helichrysum%20petiolare.md) · 5888
 - ⬜ [Helminthotheca echioides](../Fichas/2204%20Helminthotheca%20echioides.md) · 2204
-- ⬜ [Helogyne apaloidea](../Fichas/2205%20Helogyne%20apaloidea.md) · 2205
+- ✅ [Helogyne apaloidea](../Fichas/2205%20Helogyne%20apaloidea.md) · 2205
 - ⬜ [Helogyne macrogyne](../Fichas/2206%20Helogyne%20macrogyne.md) · 2206
 - ⬜ [Heterosperma nanum](../Fichas/2207%20Heterosperma%20nanum.md) · 2207
 - ⬜ [Heterosperma ovatifolium](../Fichas/2208%20Heterosperma%20ovatifolium.md) · 2208
@@ -426,8 +426,8 @@
 - ⬜ [Hypochaeris eriolaena](../Fichas/5934%20Hypochaeris%20eriolaena.md) · 5934
 - ⬜ [Hypochaeris gayana](../Fichas/2223%20Hypochaeris%20gayana.md) · 2223
 - ⬜ [Hypochaeris glabra](../Fichas/2224%20Hypochaeris%20glabra.md) · 2224
-- ⬜ [Hypochaeris incana](../Fichas/2225%20Hypochaeris%20incana.md) · 2225
-- ⬜ [Hypochaeris laciniata](../Fichas/2226%20Hypochaeris%20laciniata.md) · 2226
+- ✅ [Hypochaeris incana](../Fichas/2225%20Hypochaeris%20incana.md) · 2225
+- ✅ [Hypochaeris laciniata](../Fichas/2226%20Hypochaeris%20laciniata.md) · 2226
 - ⬜ [Hypochaeris meyeniana](../Fichas/2227%20Hypochaeris%20meyeniana.md) · 2227
 - ⬜ [Hypochaeris nahuelvutae](../Fichas/2228%20Hypochaeris%20nahuelvutae.md) · 2228
 - ⬜ [Hypochaeris palustris](../Fichas/2229%20Hypochaeris%20palustris.md) · 2229
@@ -436,7 +436,7 @@
 - ⬜ [Hypochaeris sessiliflora](../Fichas/2222%20Hypochaeris%20sessiliflora.md) · 2222
 - ⬜ [Hypochaeris spathulata](../Fichas/2232%20Hypochaeris%20spathulata.md) · 2232
 - ⬜ [Hypochaeris taraxacoides](../Fichas/2233%20Hypochaeris%20taraxacoides.md) · 2233
-- ⬜ [Hypochaeris tenuifolia](../Fichas/2234%20Hypochaeris%20tenuifolia.md) · 2234
+- ✅ [Hypochaeris tenuifolia](../Fichas/2234%20Hypochaeris%20tenuifolia.md) · 2234
 - ⬜ [Iocenes virens](../Fichas/2491%20Iocenes%20virens.md) · 2491
 - ⬜ [Jungia polita](../Fichas/2235%20Jungia%20polita.md) · 2235
 - ⬜ [Kieslingia chilensis](../Fichas/2236%20Kieslingia%20chilensis.md) · 2236
@@ -454,8 +454,8 @@
 - ⬜ [Leontodon hirtus](../Fichas/2247%20Leontodon%20hirtus.md) · 2247
 - ⬜ [Leontodon saxatilis](../Fichas/2248%20Leontodon%20saxatilis.md) · 2248
 - ✅ [Lepidophyllum cupressiforme](../Fichas/2249%20Lepidophyllum%20cupressiforme.md) · 2249
-- ⬜ [Leptinella scariosa](../Fichas/2250%20Leptinella%20scariosa.md) · 2250
-- ⬜ [Leptocarpha rivularis](../Fichas/2251%20Leptocarpha%20rivularis.md) · 2251
+- ✅ [Leptinella scariosa](../Fichas/2250%20Leptinella%20scariosa.md) · 2250
+- ✅ [Leptocarpha rivularis](../Fichas/2251%20Leptocarpha%20rivularis.md) · 2251
 - ⬜ [Leucanthemum vulgare](../Fichas/2252%20Leucanthemum%20vulgare.md) · 2252
 - ⬜ [Leucheria achillaeifolia](../Fichas/2253%20Leucheria%20achillaeifolia.md) · 2253
 - ⬜ [Leucheria amoena](../Fichas/2254%20Leucheria%20amoena.md) · 2254
@@ -469,7 +469,7 @@
 - ⬜ [Leucheria floribunda](../Fichas/2263%20Leucheria%20floribunda.md) · 2263
 - ⬜ [Leucheria gayana](../Fichas/2265%20Leucheria%20gayana.md) · 2265
 - ⬜ [Leucheria gilliesii](../Fichas/2266%20Leucheria%20gilliesii.md) · 2266
-- ⬜ [Leucheria glacialis](../Fichas/2268%20Leucheria%20glacialis.md) · 2268
+- ✅ [Leucheria glacialis](../Fichas/2268%20Leucheria%20glacialis.md) · 2268
 - ⬜ [Leucheria graui](../Fichas/2270%20Leucheria%20graui.md) · 2270
 - ⬜ [Leucheria hieracioides](../Fichas/2272%20Leucheria%20hieracioides.md) · 2272
 - ⬜ [Leucheria integrifolia](../Fichas/2274%20Leucheria%20integrifolia.md) · 2274
@@ -491,7 +491,7 @@
 - ⬜ [Lomanthus coscayanus](../Fichas/2552%20Lomanthus%20coscayanus.md) · 2552
 - ⬜ [Lophopappus cuneatus](../Fichas/2300%20Lophopappus%20cuneatus.md) · 2300
 - ⬜ [Lophopappus foliosus](../Fichas/2301%20Lophopappus%20foliosus.md) · 2301
-- ⬜ [Lophopappus tarapacanus](../Fichas/2302%20Lophopappus%20tarapacanus.md) · 2302
+- ✅ [Lophopappus tarapacanus](../Fichas/2302%20Lophopappus%20tarapacanus.md) · 2302
 - ✅ [Lycapsus tenuifolius](../Fichas/2304%20Lycapsus%20tenuifolius.md) · 2304
 - ⬜ [Macrachaenium gracile](../Fichas/2305%20Macrachaenium%20gracile.md) · 2305
 - ⬜ [Madia chilensis](../Fichas/2306%20Madia%20chilensis.md) · 2306
@@ -528,11 +528,11 @@
 - ⬜ [Mutisia lanigera](../Fichas/2334%20Mutisia%20lanigera.md) · 2334
 - ⬜ [Mutisia latifolia](../Fichas/2336%20Mutisia%20latifolia.md) · 2336
 - ⬜ [Mutisia ledifolia](../Fichas/2337%20Mutisia%20ledifolia.md) · 2337
-- ⬜ [Mutisia linearifolia](../Fichas/2338%20Mutisia%20linearifolia.md) · 2338
+- ✅ [Mutisia linearifolia](../Fichas/2338%20Mutisia%20linearifolia.md) · 2338
 - ⬜ [Mutisia macrophylla](../Fichas/2339%20Mutisia%20macrophylla.md) · 2339
 - ⬜ [Mutisia oligodon](../Fichas/2340%20Mutisia%20oligodon.md) · 2340
 - ⬜ [Mutisia rosea](../Fichas/2341%20Mutisia%20rosea.md) · 2341
-- ⬜ [Mutisia sinuata](../Fichas/2342%20Mutisia%20sinuata.md) · 2342
+- ✅ [Mutisia sinuata](../Fichas/2342%20Mutisia%20sinuata.md) · 2342
 - ⬜ [Mutisia spectabilis](../Fichas/2343%20Mutisia%20spectabilis.md) · 2343
 - ⬜ [Mutisia spinosa var. pulchella](../Fichas/2344%20Mutisia%20spinosa%20var.%20pulchella.md) · 2344
 - ⬜ [Mutisia spinosa var. spinosa](../Fichas/2345%20Mutisia%20spinosa%20var.%20spinosa.md) · 2345
@@ -540,10 +540,10 @@
 - ⬜ [Mutisia subspinosa](../Fichas/2347%20Mutisia%20subspinosa.md) · 2347
 - ⬜ [Mutisia subulata](../Fichas/2349%20Mutisia%20subulata.md) · 2349
 - ⬜ [Mutisia tridens](../Fichas/2350%20Mutisia%20tridens.md) · 2350
-- ⬜ [Nardophyllum bryoides](../Fichas/2351%20Nardophyllum%20bryoides.md) · 2351
+- ✅ [Nardophyllum bryoides](../Fichas/2351%20Nardophyllum%20bryoides.md) · 2351
 - ⬜ [Nardophyllum chiliotrichioides](../Fichas/2352%20Nardophyllum%20chiliotrichioides.md) · 2352
 - ✅ [Nardophyllum genistoides](../Fichas/2353%20Nardophyllum%20genistoides.md) · 2353
-- ⬜ [Nardophyllum lanatum](../Fichas/2354%20Nardophyllum%20lanatum.md) · 2354
+- ✅ [Nardophyllum lanatum](../Fichas/2354%20Nardophyllum%20lanatum.md) · 2354
 - ⬜ [Nassauvia aculeata var. aculeata](../Fichas/2355%20Nassauvia%20aculeata%20var.%20aculeata.md) · 2355
 - ⬜ [Nassauvia aculeata var. azorelloides](../Fichas/2356%20Nassauvia%20aculeata%20var.%20azorelloides.md) · 2356
 - ⬜ [Nassauvia aculeata var. robusta](../Fichas/2357%20Nassauvia%20aculeata%20var.%20robusta.md) · 2357
@@ -562,14 +562,14 @@
 - ⬜ [Nassauvia lagascae var. lanata](../Fichas/2370%20Nassauvia%20lagascae%20var.%20lanata.md) · 2370
 - ⬜ [Nassauvia latissima](../Fichas/2371%20Nassauvia%20latissima.md) · 2371
 - ⬜ [Nassauvia looseri](../Fichas/2372%20Nassauvia%20looseri.md) · 2372
-- ⬜ [Nassauvia magellanica](../Fichas/2373%20Nassauvia%20magellanica.md) · 2373
+- ✅ [Nassauvia magellanica](../Fichas/2373%20Nassauvia%20magellanica.md) · 2373
 - ⬜ [Nassauvia pinnigera](../Fichas/2374%20Nassauvia%20pinnigera.md) · 2374
 - ⬜ [Nassauvia pulcherrima](../Fichas/2375%20Nassauvia%20pulcherrima.md) · 2375
 - ⬜ [Nassauvia pygmaea var. intermedia](../Fichas/2376%20Nassauvia%20pygmaea%20var.%20intermedia.md) · 2376
 - ⬜ [Nassauvia pygmaea var. pygmaea](../Fichas/2377%20Nassauvia%20pygmaea%20var.%20pygmaea.md) · 2377
 - ⬜ [Nassauvia pyramidalis](../Fichas/2378%20Nassauvia%20pyramidalis.md) · 2378
 - ⬜ [Nassauvia ramosissima](../Fichas/2379%20Nassauvia%20ramosissima.md) · 2379
-- ⬜ [Nassauvia revoluta](../Fichas/2380%20Nassauvia%20revoluta.md) · 2380
+- ✅ [Nassauvia revoluta](../Fichas/2380%20Nassauvia%20revoluta.md) · 2380
 - ⬜ [Nassauvia sprengelioides](../Fichas/2381%20Nassauvia%20sprengelioides.md) · 2381
 - ⬜ [Nassauvia uniflora](../Fichas/2382%20Nassauvia%20uniflora.md) · 2382
 - ⬜ [Noticastrum adscendens](../Fichas/2383%20Noticastrum%20adscendens.md) · 2383
@@ -589,7 +589,7 @@
 - ⬜ [Ophryosporus hoppii](../Fichas/2397%20Ophryosporus%20hoppii.md) · 2397
 - ⬜ [Ophryosporus johnstonii](../Fichas/2398%20Ophryosporus%20johnstonii.md) · 2398
 - ⬜ [Ophryosporus paradoxus](../Fichas/2399%20Ophryosporus%20paradoxus.md) · 2399
-- ⬜ [Ophryosporus pinifolius](../Fichas/2400%20Ophryosporus%20pinifolius.md) · 2400
+- ✅ [Ophryosporus pinifolius](../Fichas/2400%20Ophryosporus%20pinifolius.md) · 2400
 - ⬜ [Ophryosporus triangularis](../Fichas/2401%20Ophryosporus%20triangularis.md) · 2401
 - ⬜ [Oriastrum acerosum var. acerosum](../Fichas/2402%20Oriastrum%20acerosum%20var.%20acerosum.md) · 2402
 - ⬜ [Oriastrum achenohirsutum](../Fichas/2404%20Oriastrum%20achenohirsutum.md) · 2404
@@ -609,7 +609,7 @@
 - ⬜ [Oriastrum tarapacensis](../Fichas/2418%20Oriastrum%20tarapacensis.md) · 2418
 - ⬜ [Oriastrum werdermannii](../Fichas/2419%20Oriastrum%20werdermannii.md) · 2419
 - ✅ [Oxyphyllum ulicinum](../Fichas/2420%20Oxyphyllum%20ulicinum.md) · 2420
-- ⬜ [Pachylaena atriplicifolia](../Fichas/2421%20Pachylaena%20atriplicifolia.md) · 2421
+- ✅ [Pachylaena atriplicifolia](../Fichas/2421%20Pachylaena%20atriplicifolia.md) · 2421
 - ⬜ [Parastrephia lepidophylla](../Fichas/2422%20Parastrephia%20lepidophylla.md) · 2422
 - ⬜ [Parastrephia lucida](../Fichas/2423%20Parastrephia%20lucida.md) · 2423
 - ⬜ [Parastrephia quadrangularis](../Fichas/2424%20Parastrephia%20quadrangularis.md) · 2424
@@ -658,30 +658,30 @@
 - ⬜ [Plectocephalus monocephalus](../Fichas/1944%20Plectocephalus%20monocephalus.md) · 1944
 - ⬜ [Pleocarphus revolutus](../Fichas/2457%20Pleocarphus%20revolutus.md) · 2457
 - ⬜ [Pluchea chingoyo](../Fichas/2458%20Pluchea%20chingoyo.md) · 2458
-- ⬜ [Podanthus mitiqui](../Fichas/2459%20Podanthus%20mitiqui.md) · 2459
+- ✅ [Podanthus mitiqui](../Fichas/2459%20Podanthus%20mitiqui.md) · 2459
 - ⬜ [Podanthus ovatifolius](../Fichas/2460%20Podanthus%20ovatifolius.md) · 2460
 - ⬜ [Polyachyrus annuus](../Fichas/2461%20Polyachyrus%20annuus.md) · 2461
 - ⬜ [Polyachyrus carduoides](../Fichas/2462%20Polyachyrus%20carduoides.md) · 2462
 - ⬜ [Polyachyrus cinereus](../Fichas/2463%20Polyachyrus%20cinereus.md) · 2463
-- ⬜ [Polyachyrus fuscus](../Fichas/2464%20Polyachyrus%20fuscus.md) · 2464
+- ✅ [Polyachyrus fuscus](../Fichas/2464%20Polyachyrus%20fuscus.md) · 2464
 - ⬜ [Polyachyrus gayi](../Fichas/2465%20Polyachyrus%20gayi.md) · 2465
 - ⬜ [Polyachyrus poeppigii subsp. multifidus](../Fichas/2466%20Polyachyrus%20poeppigii%20subsp.%20multifidus.md) · 2466
 - ⬜ [Polyachyrus poeppigii subsp. poeppigii](../Fichas/2467%20Polyachyrus%20poeppigii%20subsp.%20poeppigii.md) · 2467
-- ⬜ [Polyachyrus sphaerocephalus](../Fichas/2468%20Polyachyrus%20sphaerocephalus.md) · 2468
+- ✅ [Polyachyrus sphaerocephalus](../Fichas/2468%20Polyachyrus%20sphaerocephalus.md) · 2468
 - ⬜ [Porophyllum ruderale](../Fichas/2469%20Porophyllum%20ruderale.md) · 2469
 - ⬜ [Proustia cuneifolia subsp. cinerea](../Fichas/2470%20Proustia%20cuneifolia%20subsp.%20cinerea.md) · 2470
 - ⬜ [Proustia cuneifolia subsp. cuneifolia](../Fichas/2471%20Proustia%20cuneifolia%20subsp.%20cuneifolia.md) · 2471
 - ⬜ [Proustia cuneifolia subsp. tipia](../Fichas/2472%20Proustia%20cuneifolia%20subsp.%20tipia.md) · 2472
 - ⬜ [Proustia pyrifolia](../Fichas/2473%20Proustia%20pyrifolia.md) · 2473
 - ⬜ [Pseudognaphalium aldunateoides](../Fichas/2474%20Pseudognaphalium%20aldunateoides.md) · 2474
-- ⬜ [Pseudognaphalium cabrerae](../Fichas/2475%20Pseudognaphalium%20cabrerae.md) · 2475
+- ✅ [Pseudognaphalium cabrerae](../Fichas/2475%20Pseudognaphalium%20cabrerae.md) · 2475
 - ⬜ [Pseudognaphalium cheiranthifolium](../Fichas/2476%20Pseudognaphalium%20cheiranthifolium.md) · 2476
 - ⬜ [Pseudognaphalium cymatoides](../Fichas/2477%20Pseudognaphalium%20cymatoides.md) · 2477
 - ⬜ [Pseudognaphalium gayanum](../Fichas/2478%20Pseudognaphalium%20gayanum.md) · 2478
 - ⬜ [Pseudognaphalium lacteum](../Fichas/2479%20Pseudognaphalium%20lacteum.md) · 2479
 - ⬜ [Pseudognaphalium landbeckii](../Fichas/2480%20Pseudognaphalium%20landbeckii.md) · 2480
 - ⬜ [Pseudognaphalium munoziae](../Fichas/2481%20Pseudognaphalium%20munoziae.md) · 2481
-- ⬜ [Pseudognaphalium psilophyllum](../Fichas/2482%20Pseudognaphalium%20psilophyllum.md) · 2482
+- ✅ [Pseudognaphalium psilophyllum](../Fichas/2482%20Pseudognaphalium%20psilophyllum.md) · 2482
 - ⬜ [Pseudognaphalium remyanum](../Fichas/2483%20Pseudognaphalium%20remyanum.md) · 2483
 - ⬜ [Pseudognaphalium tarapacanum](../Fichas/2484%20Pseudognaphalium%20tarapacanum.md) · 2484
 - ⬜ [Pseudognaphalium viravira](../Fichas/2485%20Pseudognaphalium%20viravira.md) · 2485
@@ -699,7 +699,7 @@
 - ⬜ [Schkuhria pinnata](../Fichas/2489%20Schkuhria%20pinnata.md) · 2489
 - ⬜ [Scolymus hispanicus](../Fichas/2490%20Scolymus%20hispanicus.md) · 2490
 - ⬜ [Senecio adenophyllus](../Fichas/2492%20Senecio%20adenophyllus.md) · 2492
-- ⬜ [Senecio adenotrichius](../Fichas/2493%20Senecio%20adenotrichius.md) · 2493
+- ✅ [Senecio adenotrichius](../Fichas/2493%20Senecio%20adenotrichius.md) · 2493
 - ⬜ [Senecio alcicornis](../Fichas/2494%20Senecio%20alcicornis.md) · 2494
 - ⬜ [Senecio algens](../Fichas/2495%20Senecio%20algens.md) · 2495
 - ⬜ [Senecio alloeophyllus](../Fichas/2496%20Senecio%20alloeophyllus.md) · 2496
@@ -814,7 +814,7 @@
 - ⬜ [Senecio johnstonianus](../Fichas/2613%20Senecio%20johnstonianus.md) · 2613
 - ⬜ [Senecio jorquerae](../Fichas/2614%20Senecio%20jorquerae.md) · 2614
 - ✅ [Senecio jungei](../Fichas/2615%20Senecio%20jungei.md) · 2615
-- ⬜ [Senecio keshua](../Fichas/2751%20Senecio%20keshua.md) · 2751
+- ✅ [Senecio keshua](../Fichas/2751%20Senecio%20keshua.md) · 2751
 - ⬜ [Senecio kingii](../Fichas/2616%20Senecio%20kingii.md) · 2616
 - ⬜ [Senecio laetevirens](../Fichas/2617%20Senecio%20laetevirens.md) · 2617
 - ⬜ [Senecio laevicaulis](../Fichas/2618%20Senecio%20laevicaulis.md) · 2618
@@ -856,7 +856,7 @@
 - ⬜ [Senecio nigrescens](../Fichas/2658%20Senecio%20nigrescens.md) · 2658
 - ⬜ [Senecio nivalis](../Fichas/2592%20Senecio%20nivalis.md) · 2592
 - ⬜ [Senecio nublensis](../Fichas/2659%20Senecio%20nublensis.md) · 2659
-- ⬜ [Senecio nutans](../Fichas/2660%20Senecio%20nutans.md) · 2660
+- ✅ [Senecio nutans](../Fichas/2660%20Senecio%20nutans.md) · 2660
 - ⬜ [Senecio obtectus](../Fichas/2661%20Senecio%20obtectus.md) · 2661
 - ⬜ [Senecio oreinus](../Fichas/2662%20Senecio%20oreinus.md) · 2662
 - ⬜ [Senecio oreophyton](../Fichas/2663%20Senecio%20oreophyton.md) · 2663
@@ -895,7 +895,7 @@
 - ✅ [Senecio pycnanthus](../Fichas/2700%20Senecio%20pycnanthus.md) · 2700
 - ⬜ [Senecio pygmophyllus](../Fichas/2701%20Senecio%20pygmophyllus.md) · 2701
 - ⬜ [Senecio rahmeri var. rahmeri](../Fichas/2702%20Senecio%20rahmeri%20var.%20rahmeri.md) · 2702
-- ⬜ [Senecio reicheanus](../Fichas/2703%20Senecio%20reicheanus.md) · 2703
+- ✅ [Senecio reicheanus](../Fichas/2703%20Senecio%20reicheanus.md) · 2703
 - ⬜ [Senecio renjifoanus](../Fichas/2704%20Senecio%20renjifoanus.md) · 2704
 - ✅ [Senecio ricardii](../Fichas/2705%20Senecio%20ricardii.md) · 2705
 - ⬜ [Senecio rodolfoi](../Fichas/2634%20Senecio%20rodolfoi.md) · 2634
@@ -922,7 +922,7 @@
 - ⬜ [Senecio subumbellatus](../Fichas/2724%20Senecio%20subumbellatus.md) · 2724
 - ⬜ [Senecio sundtii](../Fichas/2725%20Senecio%20sundtii.md) · 2725
 - ⬜ [Senecio sylvaticus](../Fichas/2726%20Senecio%20sylvaticus.md) · 2726
-- ⬜ [Senecio tacorensis](../Fichas/2727%20Senecio%20tacorensis.md) · 2727
+- ✅ [Senecio tacorensis](../Fichas/2727%20Senecio%20tacorensis.md) · 2727
 - ⬜ [Senecio talquinus](../Fichas/2728%20Senecio%20talquinus.md) · 2728
 - ⬜ [Senecio tehuelches](../Fichas/2729%20Senecio%20tehuelches.md) · 2729
 - ⬜ [Senecio tinctolobus](../Fichas/2731%20Senecio%20tinctolobus.md) · 2731
@@ -951,7 +951,7 @@
 - ⬜ [Silybum marianum](../Fichas/2754%20Silybum%20marianum.md) · 2754
 - ⬜ [Smallanthus connatus](../Fichas/2755%20Smallanthus%20connatus.md) · 2755
 - ⬜ [Solidago argentinensis](../Fichas/2756%20Solidago%20argentinensis.md) · 2756
-- ⬜ [Solidago chilensis](../Fichas/2757%20Solidago%20chilensis.md) · 2757
+- ✅ [Solidago chilensis](../Fichas/2757%20Solidago%20chilensis.md) · 2757
 - ⬜ [Solidago patagonica](../Fichas/2758%20Solidago%20patagonica.md) · 2758
 - ⬜ [Soliva sessilis](../Fichas/2759%20Soliva%20sessilis.md) · 2759
 - ⬜ [Soliva stolonifera](../Fichas/2760%20Soliva%20stolonifera.md) · 2760
@@ -970,7 +970,7 @@
 - ⬜ [Symphyotrichum vahlii](../Fichas/2773%20Symphyotrichum%20vahlii.md) · 2773
 - ⬜ [Tagetes biflora](../Fichas/2774%20Tagetes%20biflora.md) · 2774
 - ⬜ [Tagetes minuta](../Fichas/2775%20Tagetes%20minuta.md) · 2775
-- ⬜ [Tagetes multiflora](../Fichas/2776%20Tagetes%20multiflora.md) · 2776
+- ✅ [Tagetes multiflora](../Fichas/2776%20Tagetes%20multiflora.md) · 2776
 - ⬜ [Tanacetum parthenium](../Fichas/2777%20Tanacetum%20parthenium.md) · 2777
 - ⬜ [Tanacetum vulgare](../Fichas/2778%20Tanacetum%20vulgare.md) · 2778
 - ⬜ [Taraxacum fernandezianum](../Fichas/2779%20Taraxacum%20fernandezianum.md) · 2779
@@ -984,7 +984,7 @@
 - ⬜ [Tragopogon dubius](../Fichas/2786%20Tragopogon%20dubius.md) · 2786
 - ⬜ [Tragopogon porrifolius](../Fichas/2787%20Tragopogon%20porrifolius.md) · 2787
 - ⬜ [Trichocline aurea](../Fichas/2788%20Trichocline%20aurea.md) · 2788
-- ⬜ [Trichocline caulescens](../Fichas/2789%20Trichocline%20caulescens.md) · 2789
+- ✅ [Trichocline caulescens](../Fichas/2789%20Trichocline%20caulescens.md) · 2789
 - ⬜ [Trichocline cineraria](../Fichas/2790%20Trichocline%20cineraria.md) · 2790
 - ⬜ [Trichocline dealbata](../Fichas/2791%20Trichocline%20dealbata.md) · 2791
 - ⬜ [Trichocline deserticola](../Fichas/2792%20Trichocline%20deserticola.md) · 2792

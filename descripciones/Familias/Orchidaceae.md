@@ -1,6 +1,6 @@
 # Orchidaceae
 
-[← Índice](../INDICE.md) · 23 de 59 especies con descripción.
+[← Índice](../INDICE.md) · 25 de 59 especies con descripción.
 
 - ✅ [Bipinnula apinnula](../Fichas/1001%20Bipinnula%20apinnula.md) · 1001
 - ✅ [Bipinnula fimbriata](../Fichas/948%20Bipinnula%20fimbriata.md) · 948
@@ -26,7 +26,7 @@
 - ✅ [Chloraea heteroglossa](../Fichas/967%20Chloraea%20heteroglossa.md) · 967
 - ⬜ [Chloraea lamellata](../Fichas/968%20Chloraea%20lamellata.md) · 968
 - ⬜ [Chloraea longipetala](../Fichas/969%20Chloraea%20longipetala.md) · 969
-- ⬜ [Chloraea magellanica](../Fichas/970%20Chloraea%20magellanica.md) · 970
+- ✅ [Chloraea magellanica](../Fichas/970%20Chloraea%20magellanica.md) · 970
 - ⬜ [Chloraea multiflora](../Fichas/971%20Chloraea%20multiflora.md) · 971
 - ✅ [Chloraea nudilabia](../Fichas/972%20Chloraea%20nudilabia.md) · 972
 - ✅ [Chloraea parviflora](../Fichas/973%20Chloraea%20parviflora.md) · 973
@@ -56,7 +56,7 @@
 - ✅ [Gavilea platyantha](../Fichas/994%20Gavilea%20platyantha.md) · 994
 - ⬜ [Gavilea supralabellata](../Fichas/995%20Gavilea%20supralabellata.md) · 995
 - ⬜ [Gavilea trullata](../Fichas/996%20Gavilea%20trullata.md) · 996
-- ⬜ [Gavilea venosa](../Fichas/997%20Gavilea%20venosa.md) · 997
+- ✅ [Gavilea venosa](../Fichas/997%20Gavilea%20venosa.md) · 997
 - ⬜ [Gavilea wittei](../Fichas/998%20Gavilea%20wittei.md) · 998
 - ⬜ [Habenaria pumila](../Fichas/999%20Habenaria%20pumila.md) · 999
 - ⬜ [Microtis unifolia](../Fichas/5853%20Microtis%20unifolia.md) · 5853

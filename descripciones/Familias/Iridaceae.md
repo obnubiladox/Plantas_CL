@@ -1,6 +1,6 @@
 # Iridaceae
 
-[← Índice](../INDICE.md) · 3 de 42 especies con descripción.
+[← Índice](../INDICE.md) · 4 de 42 especies con descripción.
 
 - ✅ [Calydorea xiphioides](../Fichas/849%20Calydorea%20xiphioides.md) · 849
 - ⬜ [Crocosmia crocosmiiflora](../Fichas/850%20Crocosmia%20crocosmiiflora.md) · 850
@@ -11,7 +11,7 @@
 - ⬜ [Libertia sessiliflora](../Fichas/855%20Libertia%20sessiliflora.md) · 855
 - ✅ [Libertia tricocca](../Fichas/856%20Libertia%20tricocca.md) · 856
 - ⬜ [Mastigostyla cyrtophylla](../Fichas/857%20Mastigostyla%20cyrtophylla.md) · 857
-- ⬜ [Olsynium biflorum](../Fichas/858%20Olsynium%20biflorum.md) · 858
+- ✅ [Olsynium biflorum](../Fichas/858%20Olsynium%20biflorum.md) · 858
 - ⬜ [Olsynium chrysochromum](../Fichas/859%20Olsynium%20chrysochromum.md) · 859
 - ⬜ [Olsynium frigidum](../Fichas/860%20Olsynium%20frigidum.md) · 860
 - ⬜ [Olsynium junceum subsp. colchaguense](../Fichas/861%20Olsynium%20junceum%20subsp.%20colchaguense.md) · 861

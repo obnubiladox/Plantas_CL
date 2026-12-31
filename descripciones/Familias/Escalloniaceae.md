@@ -1,6 +1,6 @@
 # Escalloniaceae
 
-[← Índice](../INDICE.md) · 3 de 24 especies con descripción.
+[← Índice](../INDICE.md) · 4 de 24 especies con descripción.
 
 - ⬜ [Escallonia alpina var. alpina](../Fichas/3742%20Escallonia%20alpina%20var.%20alpina.md) · 3742
 - ⬜ [Escallonia alpina var. carmelitana](../Fichas/3743%20Escallonia%20alpina%20var.%20carmelitana.md) · 3743
@@ -12,7 +12,7 @@
 - ⬜ [Escallonia illinita var. illinita](../Fichas/3749%20Escallonia%20illinita%20var.%20illinita.md) · 3749
 - ⬜ [Escallonia illinita var. pubicalycina](../Fichas/3750%20Escallonia%20illinita%20var.%20pubicalycina.md) · 3750
 - ⬜ [Escallonia leucantha](../Fichas/3751%20Escallonia%20leucantha.md) · 3751
-- ⬜ [Escallonia myrtoidea](../Fichas/3752%20Escallonia%20myrtoidea.md) · 3752
+- ✅ [Escallonia myrtoidea](../Fichas/3752%20Escallonia%20myrtoidea.md) · 3752
 - ⬜ [Escallonia pulverulenta var. glabra](../Fichas/3753%20Escallonia%20pulverulenta%20var.%20glabra.md) · 3753
 - ⬜ [Escallonia pulverulenta var. pulverulenta](../Fichas/3754%20Escallonia%20pulverulenta%20var.%20pulverulenta.md) · 3754
 - ⬜ [Escallonia revoluta](../Fichas/3755%20Escallonia%20revoluta.md) · 3755

@@ -1,6 +1,6 @@
 # Índice de las descripciones
 
-**665 de 5.624 especies** tienen descripción (al 28 de diciembre de 2026).
+**792 de 5.624 especies** tienen descripción (al 30 de diciembre de 2026).
 
 Busca la especie en su familia y toca su nombre. También puedes buscarla por nombre o número con la tecla `t` en la página del repo. Para proponer un texto, lee [cómo proponer una descripción](CONTRIBUTING.md).
 
@@ -12,40 +12,40 @@ Busca la especie en su familia y toca su nombre. También puedes buscarla por no
 | [Alismataceae](Familias/Alismataceae.md) | 0 | 4 |
 | [Alstroemeriaceae](Familias/Alstroemeriaceae.md) | 40 | 62 |
 | [Amaranthaceae](Familias/Amaranthaceae.md) | 0 | 14 |
-| [Amaryllidaceae](Familias/Amaryllidaceae.md) | 19 | 97 |
-| [Anacardiaceae](Familias/Anacardiaceae.md) | 2 | 10 |
-| [Apiaceae](Familias/Apiaceae.md) | 10 | 123 |
-| [Apocynaceae](Familias/Apocynaceae.md) | 0 | 21 |
+| [Amaryllidaceae](Familias/Amaryllidaceae.md) | 21 | 97 |
+| [Anacardiaceae](Familias/Anacardiaceae.md) | 4 | 10 |
+| [Apiaceae](Familias/Apiaceae.md) | 13 | 123 |
+| [Apocynaceae](Familias/Apocynaceae.md) | 4 | 21 |
 | [Aponogetonaceae](Familias/Aponogetonaceae.md) | 0 | 1 |
 | [Araceae](Familias/Araceae.md) | 0 | 11 |
 | [Araliaceae](Familias/Araliaceae.md) | 0 | 3 |
 | [Araucariaceae](Familias/Araucariaceae.md) | 1 | 1 |
 | [Arecaceae](Familias/Arecaceae.md) | 2 | 2 |
-| [Aristolochiaceae](Familias/Aristolochiaceae.md) | 1 | 7 |
+| [Aristolochiaceae](Familias/Aristolochiaceae.md) | 2 | 7 |
 | [Asparagaceae](Familias/Asparagaceae.md) | 0 | 9 |
 | [Asphodelaceae](Familias/Asphodelaceae.md) | 0 | 2 |
 | [Aspleniaceae](Familias/Aspleniaceae.md) | 9 | 12 |
 | [Asteliaceae](Familias/Asteliaceae.md) | 0 | 1 |
-| [Asteraceae](Familias/Asteraceae.md) | 56 | 1.020 |
-| [Atherospermataceae](Familias/Atherospermataceae.md) | 0 | 2 |
+| [Asteraceae](Familias/Asteraceae.md) | 99 | 1.020 |
+| [Atherospermataceae](Familias/Atherospermataceae.md) | 2 | 2 |
 | [Athyriaceae](Familias/Athyriaceae.md) | 1 | 1 |
 | [Balanophoraceae](Familias/Balanophoraceae.md) | 0 | 1 |
 | [Balsaminaceae](Familias/Balsaminaceae.md) | 0 | 1 |
 | [Basellaceae](Familias/Basellaceae.md) | 0 | 2 |
-| [Berberidaceae](Familias/Berberidaceae.md) | 5 | 19 |
+| [Berberidaceae](Familias/Berberidaceae.md) | 6 | 19 |
 | [Berberidopsidaceae](Familias/Berberidopsidaceae.md) | 1 | 2 |
 | [Betulaceae](Familias/Betulaceae.md) | 0 | 1 |
 | [Bignoniaceae](Familias/Bignoniaceae.md) | 2 | 15 |
 | [Blechnaceae](Familias/Blechnaceae.md) | 10 | 16 |
-| [Boraginaceae](Familias/Boraginaceae.md) | 4 | 112 |
-| [Brassicaceae](Familias/Brassicaceae.md) | 11 | 193 |
+| [Boraginaceae](Familias/Boraginaceae.md) | 5 | 112 |
+| [Brassicaceae](Familias/Brassicaceae.md) | 12 | 193 |
 | [Bromeliaceae](Familias/Bromeliaceae.md) | 9 | 29 |
 | [Butomaceae](Familias/Butomaceae.md) | 0 | 1 |
 | [Cactaceae](Familias/Cactaceae.md) | 87 | 169 |
-| [Calceolariaceae](Familias/Calceolariaceae.md) | 8 | 88 |
+| [Calceolariaceae](Familias/Calceolariaceae.md) | 9 | 88 |
 | [Calyceraceae](Familias/Calyceraceae.md) | 0 | 27 |
-| [Campanulaceae](Familias/Campanulaceae.md) | 6 | 20 |
-| [Caprifoliaceae](Familias/Caprifoliaceae.md) | 2 | 58 |
+| [Campanulaceae](Familias/Campanulaceae.md) | 7 | 20 |
+| [Caprifoliaceae](Familias/Caprifoliaceae.md) | 4 | 58 |
 | [Cardiopteridaceae](Familias/Cardiopteridaceae.md) | 1 | 1 |
 | [Caricaceae](Familias/Caricaceae.md) | 1 | 1 |
 | [Caryophyllaceae](Familias/Caryophyllaceae.md) | 6 | 98 |
@@ -75,11 +75,11 @@ Busca la especie en su familia y toca su nombre. También puedes buscarla por no
 | [Ephedraceae](Familias/Ephedraceae.md) | 1 | 6 |
 | [Equisetaceae](Familias/Equisetaceae.md) | 1 | 3 |
 | [Ericaceae](Familias/Ericaceae.md) | 3 | 16 |
-| [Escalloniaceae](Familias/Escalloniaceae.md) | 3 | 24 |
+| [Escalloniaceae](Familias/Escalloniaceae.md) | 4 | 24 |
 | [Euphorbiaceae](Familias/Euphorbiaceae.md) | 3 | 55 |
-| [Fabaceae](Familias/Fabaceae.md) | 32 | 388 |
+| [Fabaceae](Familias/Fabaceae.md) | 42 | 388 |
 | [Fagaceae](Familias/Fagaceae.md) | 0 | 1 |
-| [Francoaceae](Familias/Francoaceae.md) | 0 | 13 |
+| [Francoaceae](Familias/Francoaceae.md) | 1 | 13 |
 | [Frankeniaceae](Familias/Frankeniaceae.md) | 1 | 6 |
 | [Gentianaceae](Familias/Gentianaceae.md) | 0 | 15 |
 | [Geraniaceae](Familias/Geraniaceae.md) | 0 | 17 |
@@ -91,17 +91,17 @@ Busca la especie en su familia y toca su nombre. También puedes buscarla por no
 | [Grossulariaceae](Familias/Grossulariaceae.md) | 1 | 10 |
 | [Gunneraceae](Familias/Gunneraceae.md) | 3 | 9 |
 | [Haloragaceae](Familias/Haloragaceae.md) | 5 | 7 |
-| [Heliotropiaceae](Familias/Heliotropiaceae.md) | 4 | 24 |
+| [Heliotropiaceae](Familias/Heliotropiaceae.md) | 8 | 24 |
 | [Hydrangeaceae](Familias/Hydrangeaceae.md) | 0 | 1 |
 | [Hydrocharitaceae](Familias/Hydrocharitaceae.md) | 0 | 3 |
 | [Hymenophyllaceae](Familias/Hymenophyllaceae.md) | 22 | 25 |
 | [Hypericaceae](Familias/Hypericaceae.md) | 0 | 5 |
-| [Iridaceae](Familias/Iridaceae.md) | 3 | 42 |
+| [Iridaceae](Familias/Iridaceae.md) | 4 | 42 |
 | [Isoetaceae](Familias/Isoetaceae.md) | 4 | 4 |
 | [Juncaceae](Familias/Juncaceae.md) | 2 | 50 |
 | [Juncaginaceae](Familias/Juncaginaceae.md) | 0 | 6 |
 | [Krameriaceae](Familias/Krameriaceae.md) | 1 | 2 |
-| [Lamiaceae](Familias/Lamiaceae.md) | 4 | 46 |
+| [Lamiaceae](Familias/Lamiaceae.md) | 8 | 46 |
 | [Lardizabalaceae](Familias/Lardizabalaceae.md) | 0 | 2 |
 | [Lauraceae](Familias/Lauraceae.md) | 4 | 4 |
 | [Lentibulariaceae](Familias/Lentibulariaceae.md) | 0 | 4 |
@@ -109,7 +109,7 @@ Busca la especie en su familia y toca su nombre. También puedes buscarla por no
 | [Linderniaceae](Familias/Linderniaceae.md) | 0 | 1 |
 | [Loasaceae](Familias/Loasaceae.md) | 3 | 56 |
 | [Loranthaceae](Familias/Loranthaceae.md) | 0 | 6 |
-| [Luzuriagaceae](Familias/Luzuriagaceae.md) | 0 | 3 |
+| [Luzuriagaceae](Familias/Luzuriagaceae.md) | 2 | 3 |
 | [Lycopodiaceae](Familias/Lycopodiaceae.md) | 3 | 7 |
 | [Lythraceae](Familias/Lythraceae.md) | 0 | 9 |
 | [Malpighiaceae](Familias/Malpighiaceae.md) | 0 | 2 |
@@ -118,11 +118,11 @@ Busca la especie en su familia y toca su nombre. También puedes buscarla por no
 | [Meliaceae](Familias/Meliaceae.md) | 0 | 1 |
 | [Misodendraceae](Familias/Misodendraceae.md) | 0 | 8 |
 | [Molluginaceae](Familias/Molluginaceae.md) | 0 | 1 |
-| [Monimiaceae](Familias/Monimiaceae.md) | 0 | 1 |
+| [Monimiaceae](Familias/Monimiaceae.md) | 1 | 1 |
 | [Montiaceae](Familias/Montiaceae.md) | 2 | 82 |
 | [Moraceae](Familias/Moraceae.md) | 0 | 2 |
 | [Myricaceae](Familias/Myricaceae.md) | 1 | 1 |
-| [Myrtaceae](Familias/Myrtaceae.md) | 11 | 31 |
+| [Myrtaceae](Familias/Myrtaceae.md) | 17 | 31 |
 | [Nothofagaceae](Familias/Nothofagaceae.md) | 3 | 11 |
 | [Nyctaginaceae](Familias/Nyctaginaceae.md) | 0 | 10 |
 | [Nymphaeaceae](Familias/Nymphaeaceae.md) | 0 | 1 |
@@ -130,11 +130,11 @@ Busca la especie en su familia y toca su nombre. También puedes buscarla por no
 | [Oleandraceae](Familias/Oleandraceae.md) | 1 | 1 |
 | [Onagraceae](Familias/Onagraceae.md) | 1 | 47 |
 | [Ophioglossaceae](Familias/Ophioglossaceae.md) | 5 | 6 |
-| [Orchidaceae](Familias/Orchidaceae.md) | 23 | 59 |
+| [Orchidaceae](Familias/Orchidaceae.md) | 25 | 59 |
 | [Orobanchaceae](Familias/Orobanchaceae.md) | 2 | 26 |
-| [Oxalidaceae](Familias/Oxalidaceae.md) | 4 | 63 |
+| [Oxalidaceae](Familias/Oxalidaceae.md) | 6 | 63 |
 | [Papaveraceae](Familias/Papaveraceae.md) | 1 | 14 |
-| [Passifloraceae](Familias/Passifloraceae.md) | 7 | 27 |
+| [Passifloraceae](Familias/Passifloraceae.md) | 8 | 27 |
 | [Philesiaceae](Familias/Philesiaceae.md) | 0 | 2 |
 | [Phrymaceae](Familias/Phrymaceae.md) | 2 | 10 |
 | [Phytolaccaceae](Familias/Phytolaccaceae.md) | 0 | 6 |
@@ -142,7 +142,7 @@ Busca la especie en su familia y toca su nombre. También puedes buscarla por no
 | [Piperaceae](Familias/Piperaceae.md) | 5 | 8 |
 | [Pittosporaceae](Familias/Pittosporaceae.md) | 0 | 2 |
 | [Plantaginaceae](Familias/Plantaginaceae.md) | 6 | 81 |
-| [Plumbaginaceae](Familias/Plumbaginaceae.md) | 0 | 4 |
+| [Plumbaginaceae](Familias/Plumbaginaceae.md) | 1 | 4 |
 | [Poaceae](Familias/Poaceae.md) | 8 | 594 |
 | [Podocarpaceae](Familias/Podocarpaceae.md) | 2 | 5 |
 | [Polemoniaceae](Familias/Polemoniaceae.md) | 0 | 11 |
@@ -153,7 +153,7 @@ Busca la especie en su familia y toca su nombre. También puedes buscarla por no
 | [Portulacaceae](Familias/Portulacaceae.md) | 0 | 2 |
 | [Potamogetonaceae](Familias/Potamogetonaceae.md) | 0 | 11 |
 | [Primulaceae](Familias/Primulaceae.md) | 0 | 12 |
-| [Proteaceae](Familias/Proteaceae.md) | 1 | 6 |
+| [Proteaceae](Familias/Proteaceae.md) | 2 | 6 |
 | [Psilotaceae](Familias/Psilotaceae.md) | 1 | 1 |
 | [Pteridaceae](Familias/Pteridaceae.md) | 27 | 35 |
 | [Quillajaceae](Familias/Quillajaceae.md) | 0 | 1 |
@@ -161,12 +161,12 @@ Busca la especie en su familia y toca su nombre. También puedes buscarla por no
 | [Ranunculaceae](Familias/Ranunculaceae.md) | 2 | 50 |
 | [Resedaceae](Familias/Resedaceae.md) | 0 | 5 |
 | [Restionaceae](Familias/Restionaceae.md) | 0 | 2 |
-| [Rhamnaceae](Familias/Rhamnaceae.md) | 1 | 12 |
-| [Rosaceae](Familias/Rosaceae.md) | 7 | 60 |
-| [Rubiaceae](Familias/Rubiaceae.md) | 4 | 40 |
+| [Rhamnaceae](Familias/Rhamnaceae.md) | 2 | 12 |
+| [Rosaceae](Familias/Rosaceae.md) | 8 | 60 |
+| [Rubiaceae](Familias/Rubiaceae.md) | 8 | 40 |
 | [Ruppiaceae](Familias/Ruppiaceae.md) | 0 | 2 |
 | [Rutaceae](Familias/Rutaceae.md) | 2 | 4 |
-| [Salicaceae](Familias/Salicaceae.md) | 2 | 17 |
+| [Salicaceae](Familias/Salicaceae.md) | 3 | 17 |
 | [Salviniaceae](Familias/Salviniaceae.md) | 0 | 2 |
 | [Santalaceae](Familias/Santalaceae.md) | 1 | 5 |
 | [Sapindaceae](Familias/Sapindaceae.md) | 0 | 5 |
@@ -174,12 +174,12 @@ Busca la especie en su familia y toca su nombre. También puedes buscarla por no
 | [Saxifragaceae](Familias/Saxifragaceae.md) | 0 | 6 |
 | [Schizaeaceae](Familias/Schizaeaceae.md) | 1 | 1 |
 | [Schoepfiaceae](Familias/Schoepfiaceae.md) | 0 | 4 |
-| [Scrophulariaceae](Familias/Scrophulariaceae.md) | 0 | 10 |
+| [Scrophulariaceae](Familias/Scrophulariaceae.md) | 1 | 10 |
 | [Selaginellaceae](Familias/Selaginellaceae.md) | 0 | 1 |
 | [Simaroubaceae](Familias/Simaroubaceae.md) | 0 | 1 |
-| [Solanaceae](Familias/Solanaceae.md) | 25 | 208 |
+| [Solanaceae](Familias/Solanaceae.md) | 31 | 208 |
 | [Stylidiaceae](Familias/Stylidiaceae.md) | 0 | 2 |
-| [Tecophilaeaceae](Familias/Tecophilaeaceae.md) | 3 | 10 |
+| [Tecophilaeaceae](Familias/Tecophilaeaceae.md) | 4 | 10 |
 | [Tetrachondraceae](Familias/Tetrachondraceae.md) | 0 | 1 |
 | [Thelypteridaceae](Familias/Thelypteridaceae.md) | 2 | 3 |
 | [Thymelaeaceae](Familias/Thymelaeaceae.md) | 0 | 3 |
@@ -188,13 +188,13 @@ Busca la especie en su familia y toca su nombre. También puedes buscarla por no
 | [Typhaceae](Familias/Typhaceae.md) | 0 | 3 |
 | [Ulmaceae](Familias/Ulmaceae.md) | 0 | 1 |
 | [Urticaceae](Familias/Urticaceae.md) | 4 | 19 |
-| [Verbenaceae](Familias/Verbenaceae.md) | 4 | 68 |
-| [Violaceae](Familias/Violaceae.md) | 3 | 91 |
+| [Verbenaceae](Familias/Verbenaceae.md) | 13 | 68 |
+| [Violaceae](Familias/Violaceae.md) | 4 | 91 |
 | [Vitaceae](Familias/Vitaceae.md) | 0 | 2 |
 | [Winteraceae](Familias/Winteraceae.md) | 3 | 4 |
 | [Woodsiaceae](Familias/Woodsiaceae.md) | 0 | 1 |
 | [Zosteraceae](Familias/Zosteraceae.md) | 1 | 1 |
-| [Zygophyllaceae](Familias/Zygophyllaceae.md) | 3 | 8 |
+| [Zygophyllaceae](Familias/Zygophyllaceae.md) | 4 | 8 |
 
 ## Fichas de especies que ya no están en el catálogo
 

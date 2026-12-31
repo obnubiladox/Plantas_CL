@@ -1,18 +1,18 @@
 # Verbenaceae
 
-[← Índice](../INDICE.md) · 4 de 68 especies con descripción.
+[← Índice](../INDICE.md) · 13 de 68 especies con descripción.
 
-- ⬜ [Aloysia deserticola](../Fichas/5515%20Aloysia%20deserticola.md) · 5515
+- ✅ [Aloysia deserticola](../Fichas/5515%20Aloysia%20deserticola.md) · 5515
 - ⬜ [Aloysia gratissima](../Fichas/5516%20Aloysia%20gratissima.md) · 5516
 - ⬜ [Aloysia salviifolia](../Fichas/5517%20Aloysia%20salviifolia.md) · 5517
-- ⬜ [Aloysia tarapacana](../Fichas/5518%20Aloysia%20tarapacana.md) · 5518
+- ✅ [Aloysia tarapacana](../Fichas/5518%20Aloysia%20tarapacana.md) · 5518
 - ⬜ [Aloysia trifida](../Fichas/5519%20Aloysia%20trifida.md) · 5519
-- ⬜ [Diostea juncea](../Fichas/5520%20Diostea%20juncea.md) · 5520
+- ✅ [Diostea juncea](../Fichas/5520%20Diostea%20juncea.md) · 5520
 - ⬜ [Glandularia araucana](../Fichas/5521%20Glandularia%20araucana.md) · 5521
 - ⬜ [Glandularia atacamensis](../Fichas/5522%20Glandularia%20atacamensis.md) · 5522
 - ⬜ [Glandularia berteroi](../Fichas/5523%20Glandularia%20berteroi.md) · 5523
 - ⬜ [Glandularia corymbosa](../Fichas/5524%20Glandularia%20corymbosa.md) · 5524
-- ⬜ [Glandularia gynobasis](../Fichas/5525%20Glandularia%20gynobasis.md) · 5525
+- ✅ [Glandularia gynobasis](../Fichas/5525%20Glandularia%20gynobasis.md) · 5525
 - ⬜ [Glandularia laciniata](../Fichas/5526%20Glandularia%20laciniata.md) · 5526
 - ⬜ [Glandularia landbeckii](../Fichas/5527%20Glandularia%20landbeckii.md) · 5527
 - ⬜ [Glandularia lipozygioides](../Fichas/5528%20Glandularia%20lipozygioides.md) · 5528
@@ -20,7 +20,7 @@
 - ⬜ [Glandularia multiglandulosa](../Fichas/5530%20Glandularia%20multiglandulosa.md) · 5530
 - ⬜ [Glandularia porrigens](../Fichas/5531%20Glandularia%20porrigens.md) · 5531
 - ⬜ [Glandularia ribifolia](../Fichas/5532%20Glandularia%20ribifolia.md) · 5532
-- ⬜ [Glandularia sulphurea](../Fichas/5534%20Glandularia%20sulphurea.md) · 5534
+- ✅ [Glandularia sulphurea](../Fichas/5534%20Glandularia%20sulphurea.md) · 5534
 - ⬜ [Junellia aretioides](../Fichas/5535%20Junellia%20aretioides.md) · 5535
 - ⬜ [Junellia bryoides](../Fichas/5536%20Junellia%20bryoides.md) · 5536
 - ⬜ [Junellia caespitosa](../Fichas/5537%20Junellia%20caespitosa.md) · 5537
@@ -31,8 +31,8 @@
 - ⬜ [Junellia lavandulifolia](../Fichas/5542%20Junellia%20lavandulifolia.md) · 5542
 - ⬜ [Junellia micrantha](../Fichas/5543%20Junellia%20micrantha.md) · 5543
 - ⬜ [Junellia minima](../Fichas/5544%20Junellia%20minima.md) · 5544
-- ⬜ [Junellia odonellii](../Fichas/5545%20Junellia%20odonellii.md) · 5545
-- ⬜ [Junellia origenes](../Fichas/5546%20Junellia%20origenes.md) · 5546
+- ✅ [Junellia odonellii](../Fichas/5545%20Junellia%20odonellii.md) · 5545
+- ✅ [Junellia origenes](../Fichas/5546%20Junellia%20origenes.md) · 5546
 - ⬜ [Junellia pappigera](../Fichas/5547%20Junellia%20pappigera.md) · 5547
 - ⬜ [Junellia pseudojuncea](../Fichas/5548%20Junellia%20pseudojuncea.md) · 5548
 - ⬜ [Junellia selaginoides var. illapelina](../Fichas/5549%20Junellia%20selaginoides%20var.%20illapelina.md) · 5549
@@ -45,13 +45,13 @@
 - ⬜ [Junellia tridactylites](../Fichas/5556%20Junellia%20tridactylites.md) · 5556
 - ⬜ [Junellia trifurcata](../Fichas/5557%20Junellia%20trifurcata.md) · 5557
 - ⬜ [Junellia ulicina](../Fichas/5558%20Junellia%20ulicina.md) · 5558
-- ⬜ [Junellia uniflora](../Fichas/5559%20Junellia%20uniflora.md) · 5559
+- ✅ [Junellia uniflora](../Fichas/5559%20Junellia%20uniflora.md) · 5559
 - ✅ [Lampayo hieronymi](../Fichas/5560%20Lampayo%20hieronymi.md) · 5560
 - ⬜ [Lampayo medicinalis](../Fichas/5561%20Lampayo%20medicinalis.md) · 5561
 - ⬜ [Lantana camara](../Fichas/5562%20Lantana%20camara.md) · 5562
 - ⬜ [Lippia fragrans](../Fichas/5563%20Lippia%20fragrans.md) · 5563
 - ⬜ [Lippia turbinata](../Fichas/5564%20Lippia%20turbinata.md) · 5564
-- ⬜ [Mulguraea arequipensis](../Fichas/5565%20Mulguraea%20arequipensis.md) · 5565
+- ✅ [Mulguraea arequipensis](../Fichas/5565%20Mulguraea%20arequipensis.md) · 5565
 - ⬜ [Mulguraea asparagoides](../Fichas/5566%20Mulguraea%20asparagoides.md) · 5566
 - ⬜ [Mulguraea cinerascens](../Fichas/5567%20Mulguraea%20cinerascens.md) · 5567
 - ✅ [Mulguraea hystrix](../Fichas/5568%20Mulguraea%20hystrix.md) · 5568

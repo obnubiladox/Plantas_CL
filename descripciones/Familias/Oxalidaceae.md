@@ -1,8 +1,8 @@
 # Oxalidaceae
 
-[← Índice](../INDICE.md) · 4 de 63 especies con descripción.
+[← Índice](../INDICE.md) · 6 de 63 especies con descripción.
 
-- ⬜ [Oxalis adenophylla](../Fichas/4741%20Oxalis%20adenophylla.md) · 4741
+- ✅ [Oxalis adenophylla](../Fichas/4741%20Oxalis%20adenophylla.md) · 4741
 - ⬜ [Oxalis arbuscula](../Fichas/4742%20Oxalis%20arbuscula.md) · 4742
 - ⬜ [Oxalis arenaria](../Fichas/4743%20Oxalis%20arenaria.md) · 4743
 - ⬜ [Oxalis articulata](../Fichas/4744%20Oxalis%20articulata.md) · 4744
@@ -27,7 +27,7 @@
 - ✅ [Oxalis eremobia](../Fichas/4760%20Oxalis%20eremobia.md) · 4760
 - ⬜ [Oxalis ericoides](../Fichas/4761%20Oxalis%20ericoides.md) · 4761
 - ⬜ [Oxalis erythrorhiza](../Fichas/4762%20Oxalis%20erythrorhiza.md) · 4762
-- ⬜ [Oxalis gigantea](../Fichas/4763%20Oxalis%20gigantea.md) · 4763
+- ✅ [Oxalis gigantea](../Fichas/4763%20Oxalis%20gigantea.md) · 4763
 - ⬜ [Oxalis gyrorhiza](../Fichas/4764%20Oxalis%20gyrorhiza.md) · 4764
 - ⬜ [Oxalis holosericea](../Fichas/4765%20Oxalis%20holosericea.md) · 4765
 - ⬜ [Oxalis hypsophila](../Fichas/4766%20Oxalis%20hypsophila.md) · 4766

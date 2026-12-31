@@ -1,6 +1,6 @@
 # Caprifoliaceae
 
-[← Índice](../INDICE.md) · 2 de 58 especies con descripción.
+[← Índice](../INDICE.md) · 4 de 58 especies con descripción.
 
 - ⬜ [Centranthus ruber](../Fichas/3425%20Centranthus%20ruber.md) · 3425
 - ⬜ [Dipsacus sativus](../Fichas/3426%20Dipsacus%20sativus.md) · 3426
@@ -20,7 +20,7 @@
 - ⬜ [Valeriana clarionifolia](../Fichas/3440%20Valeriana%20clarionifolia.md) · 3440
 - ⬜ [Valeriana corynodes](../Fichas/5686%20Valeriana%20corynodes.md) · 5686
 - ⬜ [Valeriana crispa](../Fichas/3441%20Valeriana%20crispa.md) · 3441
-- ⬜ [Valeriana fonkii](../Fichas/3442%20Valeriana%20fonkii.md) · 3442
+- ✅ [Valeriana fonkii](../Fichas/3442%20Valeriana%20fonkii.md) · 3442
 - ⬜ [Valeriana fragilis](../Fichas/3443%20Valeriana%20fragilis.md) · 3443
 - ⬜ [Valeriana graciliceps](../Fichas/3444%20Valeriana%20graciliceps.md) · 3444
 - ⬜ [Valeriana grandifolia](../Fichas/3445%20Valeriana%20grandifolia.md) · 3445
@@ -28,7 +28,7 @@
 - ⬜ [Valeriana hornschuchiana](../Fichas/3447%20Valeriana%20hornschuchiana.md) · 3447
 - ⬜ [Valeriana hyalinorrhiza](../Fichas/3448%20Valeriana%20hyalinorrhiza.md) · 3448
 - ⬜ [Valeriana interrupta](../Fichas/3449%20Valeriana%20interrupta.md) · 3449
-- ⬜ [Valeriana lapathifolia](../Fichas/3450%20Valeriana%20lapathifolia.md) · 3450
+- ✅ [Valeriana lapathifolia](../Fichas/3450%20Valeriana%20lapathifolia.md) · 3450
 - ⬜ [Valeriana laxiflora](../Fichas/3451%20Valeriana%20laxiflora.md) · 3451
 - ⬜ [Valeriana lepidota](../Fichas/3452%20Valeriana%20lepidota.md) · 3452
 - ⬜ [Valeriana leucocarpa](../Fichas/3453%20Valeriana%20leucocarpa.md) · 3453

@@ -1,6 +1,6 @@
 # Boraginaceae
 
-[← Índice](../INDICE.md) · 4 de 112 especies con descripción.
+[← Índice](../INDICE.md) · 5 de 112 especies con descripción.
 
 - ⬜ [Amsinckia calycina](../Fichas/2869%20Amsinckia%20calycina.md) · 2869
 - ⬜ [Amsinckia tessellata](../Fichas/2870%20Amsinckia%20tessellata.md) · 2870
@@ -35,7 +35,7 @@
 - ⬜ [Cryptantha gnaphalioides](../Fichas/2899%20Cryptantha%20gnaphalioides.md) · 2899
 - ✅ [Cryptantha haplostachya](../Fichas/2900%20Cryptantha%20haplostachya.md) · 2900
 - ⬜ [Cryptantha hispida](../Fichas/2901%20Cryptantha%20hispida.md) · 2901
-- ⬜ [Cryptantha involucrata](../Fichas/2902%20Cryptantha%20involucrata.md) · 2902
+- ✅ [Cryptantha involucrata](../Fichas/2902%20Cryptantha%20involucrata.md) · 2902
 - ⬜ [Cryptantha limensis](../Fichas/2904%20Cryptantha%20limensis.md) · 2904
 - ⬜ [Cryptantha linearis](../Fichas/2905%20Cryptantha%20linearis.md) · 2905
 - ⬜ [Cryptantha longifolia](../Fichas/2906%20Cryptantha%20longifolia.md) · 2906

@@ -1,6 +1,6 @@
 # Campanulaceae
 
-[← Índice](../INDICE.md) · 6 de 20 especies con descripción.
+[← Índice](../INDICE.md) · 7 de 20 especies con descripción.
 
 - ⬜ [Campanula rapunculoides](../Fichas/3406%20Campanula%20rapunculoides.md) · 3406
 - ⬜ [Cyphocarpus innocuus](../Fichas/3407%20Cyphocarpus%20innocuus.md) · 3407
@@ -11,7 +11,7 @@
 - ⬜ [Legenere valdiviana](../Fichas/3411%20Legenere%20valdiviana.md) · 3411
 - ⬜ [Lobelia anceps](../Fichas/3412%20Lobelia%20anceps.md) · 3412
 - ✅ [Lobelia bridgesii](../Fichas/3413%20Lobelia%20bridgesii.md) · 3413
-- ⬜ [Lobelia excelsa](../Fichas/3414%20Lobelia%20excelsa.md) · 3414
+- ✅ [Lobelia excelsa](../Fichas/3414%20Lobelia%20excelsa.md) · 3414
 - ⬜ [Lobelia oligophylla](../Fichas/3415%20Lobelia%20oligophylla.md) · 3415
 - ⬜ [Lobelia polyphylla](../Fichas/3416%20Lobelia%20polyphylla.md) · 3416
 - ⬜ [Lobelia tupa](../Fichas/3417%20Lobelia%20tupa.md) · 3417

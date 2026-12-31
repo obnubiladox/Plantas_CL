@@ -1,12 +1,12 @@
 # Salicaceae
 
-[← Índice](../INDICE.md) · 2 de 17 especies con descripción.
+[← Índice](../INDICE.md) · 3 de 17 especies con descripción.
 
 - ⬜ [Azara alpina](../Fichas/5218%20Azara%20alpina.md) · 5218
 - ⬜ [Azara celastrina](../Fichas/5219%20Azara%20celastrina.md) · 5219
 - ⬜ [Azara dentata](../Fichas/5220%20Azara%20dentata.md) · 5220
 - ⬜ [Azara integrifolia](../Fichas/5221%20Azara%20integrifolia.md) · 5221
-- ⬜ [Azara lanceolata](../Fichas/5222%20Azara%20lanceolata.md) · 5222
+- ✅ [Azara lanceolata](../Fichas/5222%20Azara%20lanceolata.md) · 5222
 - ⬜ [Azara microphylla](../Fichas/5223%20Azara%20microphylla.md) · 5223
 - ⬜ [Azara petiolaris](../Fichas/5224%20Azara%20petiolaris.md) · 5224
 - ✅ [Azara serrata var. fernandeziana](../Fichas/5225%20Azara%20serrata%20var.%20fernandeziana.md) · 5225
