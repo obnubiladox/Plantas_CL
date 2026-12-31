@@ -198,18 +198,9 @@ Busca la especie en su familia y toca su nombre. También puedes buscarla por no
 
 ## Fichas de especies que ya no están en el catálogo
 
-- [3164 Austrocactus patagonicus.md](Fichas/3164%20Austrocactus%20patagonicus.md)
-- [3165 Austrocactus philippii.md](Fichas/3165%20Austrocactus%20philippii.md)
-- [3179 Copiapoa echinata.md](Fichas/3179%20Copiapoa%20echinata.md)
 - [3198 Copiapoa rarissima.md](Fichas/3198%20Copiapoa%20rarissima.md)
 - [3211 Echinopsis coquimbana.md](Fichas/3211%20Echinopsis%20coquimbana.md)
-- [3215 Echinopsis glauca.md](Fichas/3215%20Echinopsis%20glauca.md)
 - [3216 Echinopsis nigripilis.md](Fichas/3216%20Echinopsis%20nigripilis.md)
-- [3227 Eriosyce curvispina subsp. curvispina var. tuberisulcata.md](Fichas/3227%20Eriosyce%20curvispina%20subsp.%20curvispina%20var.%20tuberisulcata.md)
-- [3251 Eriosyce rodentiophila.md](Fichas/3251%20Eriosyce%20rodentiophila.md)
-- [3257 Eriosyce subgibbosa subsp. subgibbosa var. subgibbosa.md](Fichas/3257%20Eriosyce%20subgibbosa%20subsp.%20subgibbosa%20var.%20subgibbosa.md)
-- [3267 Eulychnia iquiquensis.md](Fichas/3267%20Eulychnia%20iquiquensis.md)
-- [3280 Maihueniopsis glomerata.md](Fichas/3280%20Maihueniopsis%20glomerata.md)
 - [3284 Maihueniopsis rahmeri.md](Fichas/3284%20Maihueniopsis%20rahmeri.md)
 - [4535 Urocarpidium mathewsii.md](Fichas/4535%20Urocarpidium%20mathewsii.md)
 - [4721 Euphrasia chrysantha.md](Fichas/4721%20Euphrasia%20chrysantha.md)
